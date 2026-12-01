@@ -183,8 +183,8 @@ def main() -> None:
         txt = rp.read_text(encoding="utf-8", errors="ignore")
         if local_pat.search(txt):
             offenders.append(str(p.relative_to(ROOT)))
-    assert not offenders, f"Found local machine paths or  links in repo files: {offenders}"
-    print(f"[OK] Zero local machine paths or  links across {len(seen)} scanned repository files.")
+    assert not offenders, f"Found local machine paths or file-URI links in repo files: {offenders}"
+    print(f"[OK] Zero local machine paths or file-URI links across {len(seen)} scanned repository files.")
 
 
 if __name__ == "__main__":
