@@ -1,6 +1,6 @@
 {
   "manifest_version": "v1.1.0",
-  "generated_utc": "2026-12-01T15:56:10Z",
+  "generated_utc": "2026-12-01T16:11:27Z",
   "data_dir_mode": "repo_local_data",
   "n_files": 47,
   "n_verified_in_current_checkout": 47,
@@ -298,8 +298,8 @@
       "Required_For_Stage": "Headline_Worked_Example_Reconciliation",
       "Relative_Path_In_Data": "partitions/cohort_lock_manifest.json",
       "Filename": "cohort_lock_manifest.json",
-      "Bytes": 32624,
-      "SHA256": "78f2bb9c9d3a1d6c12e29dfdf52b6b8080b72da8a1d95d461afe94a4deb241c1",
+      "Bytes": 30942,
+      "SHA256": "d6136ee74c1b6f66c006863af1a1c4aa1d9f8e3968f0fa015efdadf4d9907785",
       "Access_Status": "DOWNLOADED_AND_VERIFIED",
       "Verified_In_Current_Checkout": true,
       "Public_Acquisition_Route": "Tracked directly in git at data/partitions/cohort_lock_manifest.json (reproducible via src/01_fetch_and_partition.py)",

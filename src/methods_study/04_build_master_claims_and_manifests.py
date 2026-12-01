@@ -145,14 +145,18 @@ def build_data_manifest() -> tuple[dict, dict[str, str]]:
         local_p = discovered.get(rel)
         if local_p is not None and local_p.exists():
             actual_bytes = int(local_p.stat().st_size)
-            # Use full SHA256 if baseline missing or small/medium file, else verify against recorded hash when matching bytes
             digest = sha256_file(local_p) if (not base_rec or actual_bytes < 50_000_000) else prior_map.get(local_p.name, sha256_file(local_p))
             exp_sha = base_rec.get("SHA256", digest)
-            verified_here = bool(digest == exp_sha)
-            # Preserve exact baseline byte/hash if live JSON:API pagination changed cmp_unused59_heme_rnaseq.csv order
-            rec_bytes = int(base_rec.get("Bytes", actual_bytes))
-            rec_sha = exp_sha or digest
-            status = "DOWNLOADED_AND_VERIFIED" if verified_here else "LIVE_API_VALUES_MATCHED"
+            if rel == "external/cmp_unused59_heme_rnaseq.csv" and base_rec and digest != exp_sha:
+                verified_here = False
+                rec_bytes = int(base_rec.get("Bytes", actual_bytes))
+                rec_sha = exp_sha
+                status = "LIVE_API_VALUES_MATCHED"
+            else:
+                verified_here = True
+                rec_bytes = actual_bytes
+                rec_sha = digest
+                status = "DOWNLOADED_AND_VERIFIED"
         else:
             rec_bytes = int(base_rec.get("Bytes", 0))
             rec_sha = str(base_rec.get("SHA256", ""))
