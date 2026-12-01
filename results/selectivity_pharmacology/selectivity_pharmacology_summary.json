@@ -1,0 +1,998 @@
+{
+  "hpa_summary": {
+    "PRKAR1A": {
+      "ensembl_id": "ENSG00000108946",
+      "subcellular": {
+        "ensembl_id": "ENSG00000108946",
+        "gene_symbol": "PRKAR1A",
+        "subcellular_locations": [
+          "Cytosol"
+        ],
+        "main_locations": [
+          "Cytosol"
+        ],
+        "additional_locations": null
+      },
+      "tissue_summary_keys": 49
+    },
+    "PRKACA": {
+      "ensembl_id": "ENSG00000072062",
+      "subcellular": {
+        "ensembl_id": "ENSG00000072062",
+        "gene_symbol": "PRKACA",
+        "subcellular_locations": [
+          "Microtubules",
+          "Cytokinetic bridge",
+          "Primary cilium",
+          "Basal body",
+          "Cytosol"
+        ],
+        "main_locations": [
+          "Cytosol"
+        ],
+        "additional_locations": [
+          "Microtubules",
+          "Cytokinetic bridge",
+          "Primary cilium",
+          "Basal body"
+        ]
+      },
+      "tissue_summary_keys": 49
+    },
+    "GNAI2": {
+      "ensembl_id": "ENSG00000114353",
+      "subcellular": {
+        "ensembl_id": "ENSG00000114353",
+        "gene_symbol": "GNAI2",
+        "subcellular_locations": [
+          "Nucleoplasm",
+          "Plasma membrane",
+          "Basal body",
+          "Cytosol"
+        ],
+        "main_locations": [
+          "Nucleoplasm",
+          "Cytosol"
+        ],
+        "additional_locations": [
+          "Plasma membrane",
+          "Basal body"
+        ]
+      },
+      "tissue_summary_keys": 46
+    },
+    "ACSL4": {
+      "ensembl_id": "ENSG00000068366",
+      "subcellular": {
+        "ensembl_id": "ENSG00000068366",
+        "gene_symbol": "ACSL4",
+        "subcellular_locations": [
+          "Golgi apparatus",
+          "Mitochondria"
+        ],
+        "main_locations": [
+          "Golgi apparatus"
+        ],
+        "additional_locations": [
+          "Mitochondria"
+        ]
+      },
+      "tissue_summary_keys": 48
+    },
+    "TUBB": {
+      "ensembl_id": "ENSG00000196230",
+      "subcellular": {
+        "ensembl_id": "ENSG00000196230",
+        "gene_symbol": "TUBB",
+        "subcellular_locations": [
+          "Microtubules",
+          "Cytokinetic bridge",
+          "Mitotic spindle",
+          "Primary cilium",
+          "Primary cilium tip",
+          "Basal body",
+          "Flagellar centriole",
+          "Principal piece",
+          "End piece"
+        ],
+        "main_locations": [
+          "Microtubules"
+        ],
+        "additional_locations": [
+          "Cytokinetic bridge",
+          "Mitotic spindle",
+          "Primary cilium",
+          "Primary cilium tip",
+          "Basal body",
+          "Flagellar centriole",
+          "Principal piece",
+          "End piece"
+        ]
+      },
+      "tissue_summary_keys": 49
+    },
+    "TUBB4B": {
+      "ensembl_id": "ENSG00000188229",
+      "subcellular": {
+        "ensembl_id": "ENSG00000188229",
+        "gene_symbol": "TUBB4B",
+        "subcellular_locations": [
+          "Microtubules",
+          "Cytokinetic bridge",
+          "Mitotic spindle",
+          "Primary cilium",
+          "Primary cilium tip",
+          "Basal body",
+          "Flagellar centriole",
+          "Principal piece",
+          "End piece"
+        ],
+        "main_locations": [
+          "Microtubules"
+        ],
+        "additional_locations": [
+          "Cytokinetic bridge",
+          "Mitotic spindle",
+          "Primary cilium",
+          "Primary cilium tip",
+          "Basal body",
+          "Flagellar centriole",
+          "Principal piece",
+          "End piece"
+        ]
+      },
+      "tissue_summary_keys": 47
+    }
+  },
+  "hpa_protein_expression": {
+    "PRKAR1A": {
+      "counts": {
+        "not detected": 18,
+        "medium": 12,
+        "low": 19
+      },
+      "high_tissues": []
+    },
+    "PRKACA": {
+      "counts": {
+        "medium": 33,
+        "low": 14,
+        "high": 2
+      },
+      "high_tissues": [
+        "Cerebral cortex",
+        "Testis"
+      ]
+    },
+    "GNAI2": {
+      "counts": {
+        "low": 14,
+        "high": 12,
+        "medium": 20
+      },
+      "high_tissues": [
+        "Adrenal gland",
+        "Appendix",
+        "Bronchus",
+        "Cerebral cortex",
+        "Duodenum",
+        "Fallopian tube",
+        "Lymph node",
+        "Nasopharynx",
+        "Placenta",
+        "Small intestine",
+        "Spleen",
+        "Thyroid gland"
+      ]
+    },
+    "ACSL4": {
+      "counts": {
+        "medium": 20,
+        "low": 23,
+        "not detected": 2,
+        "high": 3
+      },
+      "high_tissues": [
+        "Cerebral cortex",
+        "Hippocampus",
+        "Lung"
+      ]
+    },
+    "TUBB": {
+      "counts": {
+        "low": 10,
+        "medium": 25,
+        "high": 8,
+        "not detected": 6
+      },
+      "high_tissues": [
+        "Bronchus",
+        "Epididymis",
+        "Fallopian tube",
+        "Lymph node",
+        "Nasopharynx",
+        "Soft tissue 1",
+        "Testis",
+        "Tonsil"
+      ]
+    },
+    "TUBB4B": {
+      "counts": {
+        "not detected": 16,
+        "medium": 13,
+        "high": 14,
+        "low": 4
+      },
+      "high_tissues": [
+        "Cerebral cortex",
+        "Duodenum",
+        "Epididymis",
+        "Fallopian tube",
+        "Hippocampus",
+        "Nasopharynx",
+        "Pancreas",
+        "Placenta",
+        "Prostate",
+        "Rectum",
+        "Skin 1",
+        "Skin 2",
+        "Soft tissue 2",
+        "Testis"
+      ]
+    }
+  },
+  "opentargets": {
+    "PRKAR1A": {
+      "id": "ENSG00000108946",
+      "tractability": [
+        {
+          "modality": "SM",
+          "label": "Structure with Ligand",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "UniProt loc high conf",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "GO CC med conf",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Database Ubiquitination",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Half-life Data",
+          "value": true
+        }
+      ],
+      "known_drugs_count": 0,
+      "known_drugs_sample": []
+    },
+    "PRKACA": {
+      "id": "ENSG00000072062",
+      "tractability": [
+        {
+          "modality": "SM",
+          "label": "Phase 1 Clinical",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "Structure with Ligand",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "High-Quality Ligand",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "High-Quality Pocket",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "Druggable Family",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "UniProt loc high conf",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "GO CC high conf",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Database Ubiquitination",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Half-life Data",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Small Molecule Binder",
+          "value": true
+        }
+      ],
+      "known_drugs_count": 0,
+      "known_drugs_sample": []
+    },
+    "GNAI2": {
+      "id": "ENSG00000114353",
+      "tractability": [
+        {
+          "modality": "SM",
+          "label": "Structure with Ligand",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "UniProt loc high conf",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "GO CC high conf",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "Human Protein Atlas loc",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Database Ubiquitination",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Half-life Data",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Small Molecule Binder",
+          "value": true
+        }
+      ],
+      "known_drugs_count": 0,
+      "known_drugs_sample": []
+    },
+    "ACSL4": {
+      "id": "ENSG00000068366",
+      "tractability": [
+        {
+          "modality": "AB",
+          "label": "UniProt loc high conf",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "GO CC high conf",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "UniProt SigP or TMHMM",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Database Ubiquitination",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Half-life Data",
+          "value": true
+        }
+      ],
+      "known_drugs_count": 0,
+      "known_drugs_sample": []
+    },
+    "TUBB": {
+      "id": "ENSG00000196230",
+      "tractability": [
+        {
+          "modality": "SM",
+          "label": "Approved Drug",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "Structure with Ligand",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "High-Quality Ligand",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "Druggable Family",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "GO CC high conf",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "UniProt Ubiquitination",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Database Ubiquitination",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Half-life Data",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Small Molecule Binder",
+          "value": true
+        },
+        {
+          "modality": "OC",
+          "label": "Approved Drug",
+          "value": true
+        }
+      ],
+      "known_drugs_count": 0,
+      "known_drugs_sample": []
+    },
+    "TUBB4B": {
+      "id": "ENSG00000188229",
+      "tractability": [
+        {
+          "modality": "SM",
+          "label": "Approved Drug",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "Structure with Ligand",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "High-Quality Ligand",
+          "value": true
+        },
+        {
+          "modality": "SM",
+          "label": "Druggable Family",
+          "value": true
+        },
+        {
+          "modality": "AB",
+          "label": "GO CC high conf",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Database Ubiquitination",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Half-life Data",
+          "value": true
+        },
+        {
+          "modality": "PR",
+          "label": "Small Molecule Binder",
+          "value": true
+        },
+        {
+          "modality": "OC",
+          "label": "Approved Drug",
+          "value": true
+        }
+      ],
+      "known_drugs_count": 0,
+      "known_drugs_sample": []
+    }
+  },
+  "chembl_molecules": {
+    "colforsin": [
+      {
+        "chembl_id": "CHEMBL4303178",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": "Small molecule"
+      },
+      {
+        "chembl_id": "CHEMBL4760654",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": "Unknown"
+      },
+      {
+        "chembl_id": "CHEMBL52606",
+        "pref_name": "COLFORSIN",
+        "max_phase": "2.0",
+        "molecule_type": "Small molecule"
+      }
+    ],
+    "forskolin": [
+      {
+        "chembl_id": "CHEMBL4782169",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": "Unknown"
+      },
+      {
+        "chembl_id": "CHEMBL3337930",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": "Small molecule"
+      },
+      {
+        "chembl_id": "CHEMBL3337934",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": "Small molecule"
+      }
+    ],
+    "roflumilast": [
+      {
+        "chembl_id": "CHEMBL193240",
+        "pref_name": "ROFLUMILAST",
+        "max_phase": "4.0",
+        "molecule_type": "Small molecule"
+      },
+      {
+        "chembl_id": "CHEMBL4082392",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": "Small molecule"
+      }
+    ],
+    "H-89": [
+      {
+        "chembl_id": "CHEMBL5712056",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": null
+      },
+      {
+        "chembl_id": "CHEMBL1315166",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": "Small molecule"
+      },
+      {
+        "chembl_id": "CHEMBL104264",
+        "pref_name": null,
+        "max_phase": null,
+        "molecule_type": "Small molecule"
+      }
+    ]
+  },
+  "reactome_top10": [
+    {
+      "stId": "R-HSA-112314",
+      "name": "Neurotransmitter receptors and postsynaptic signal transmission",
+      "fdr": 2.10334416550495e-09,
+      "pValue": 1.3413381516613754e-11,
+      "found": 7,
+      "total": 231
+    },
+    {
+      "stId": "R-HSA-422356",
+      "name": "Regulation of insulin secretion",
+      "fdr": 2.10334416550495e-09,
+      "pValue": 1.7527868045874584e-11,
+      "found": 6,
+      "total": 108
+    },
+    {
+      "stId": "R-HSA-163685",
+      "name": "Integration of energy metabolism",
+      "fdr": 1.0796572524895964e-08,
+      "pValue": 1.3495715656119955e-10,
+      "found": 6,
+      "total": 152
+    },
+    {
+      "stId": "R-HSA-112315",
+      "name": "Transmission across Chemical Synapses",
+      "fdr": 1.232242974325004e-08,
+      "pValue": 2.0537382905416735e-10,
+      "found": 7,
+      "total": 342
+    },
+    {
+      "stId": "R-HSA-112040",
+      "name": "G-protein mediated events",
+      "fdr": 2.3065016563350582e-08,
+      "pValue": 4.805211784031371e-10,
+      "found": 5,
+      "total": 74
+    },
+    {
+      "stId": "R-HSA-438064",
+      "name": "Post NMDA receptor activation events",
+      "fdr": 7.022868064865406e-08,
+      "pValue": 1.7557170162163516e-09,
+      "found": 5,
+      "total": 96
+    },
+    {
+      "stId": "R-HSA-112316",
+      "name": "Neuronal System",
+      "fdr": 8.209701407579928e-08,
+      "pValue": 2.41461806105292e-09,
+      "found": 7,
+      "total": 488
+    },
+    {
+      "stId": "R-HSA-5610787",
+      "name": "Hedgehog 'off' state",
+      "fdr": 9.90428059566284e-08,
+      "pValue": 3.6144115478364824e-09,
+      "found": 5,
+      "total": 111
+    },
+    {
+      "stId": "R-HSA-442755",
+      "name": "Activation of NMDA receptors and postsynaptic events",
+      "fdr": 9.90428059566284e-08,
+      "pValue": 3.949948368386913e-09,
+      "found": 5,
+      "total": 113
+    },
+    {
+      "stId": "R-HSA-111885",
+      "name": "Opioid Signalling",
+      "fdr": 9.90428059566284e-08,
+      "pValue": 4.126783581526183e-09,
+      "found": 5,
+      "total": 114
+    }
+  ],
+  "uniprot": {
+    "PRKAR1A": {
+      "primaryAccession": "P10644",
+      "uniProtkbId": "KAP0_HUMAN",
+      "seq_len": 381,
+      "function": "Regulatory subunit of the cAMP-dependent protein kinases involved in cAMP signaling in cells"
+    },
+    "TUBB4B": {
+      "primaryAccession": "P68371",
+      "uniProtkbId": "TBB4B_HUMAN",
+      "seq_len": 445,
+      "function": "Tubulin is the major constituent of microtubules, a cylinder consisting of laterally associated linear protofilaments composed of alpha- and beta-tubulin heterodimers. Microtubules grow by the addition of GTP-tubulin dimers to the microtubule end, where a stabilizing cap forms. Below the cap, tubulin dimers are in GDP-bound state, owing to GTPase activity of alpha-tubulin"
+    }
+  },
+  "gtex_54_tissues": {
+    "PRKAR1A": {
+      "gencode_id": "ENSG00000108946.16",
+      "n_tissues": 54,
+      "median_across_tissues": 59.62,
+      "min": 13.12,
+      "max": 107.33,
+      "top5": [
+        [
+          "Artery_Tibial",
+          107.33
+        ],
+        [
+          "Ovary",
+          107.0
+        ],
+        [
+          "Artery_Aorta",
+          96.34
+        ],
+        [
+          "Uterus",
+          94.62
+        ],
+        [
+          "Cervix_Endocervix",
+          92.9
+        ]
+      ],
+      "bottom5": [
+        [
+          "Brain_Putamen_basal_ganglia",
+          34.78
+        ],
+        [
+          "Whole_Blood",
+          30.71
+        ],
+        [
+          "Kidney_Cortex",
+          30.56
+        ],
+        [
+          "Liver",
+          25.32
+        ],
+        [
+          "Pancreas",
+          13.12
+        ]
+      ]
+    },
+    "PRKACA": {
+      "gencode_id": "ENSG00000072062.15",
+      "n_tissues": 54,
+      "median_across_tissues": 41.69,
+      "min": 9.99,
+      "max": 94.56,
+      "top5": [
+        [
+          "Ovary",
+          94.56
+        ],
+        [
+          "Muscle_Skeletal",
+          91.45
+        ],
+        [
+          "Adrenal_Gland",
+          76.13
+        ],
+        [
+          "Heart_Atrial_Appendage",
+          68.64
+        ],
+        [
+          "Artery_Tibial",
+          67.8
+        ]
+      ],
+      "bottom5": [
+        [
+          "Kidney_Medulla",
+          20.73
+        ],
+        [
+          "Stomach",
+          19.26
+        ],
+        [
+          "Brain_Putamen_basal_ganglia",
+          19.11
+        ],
+        [
+          "Kidney_Cortex",
+          15.06
+        ],
+        [
+          "Pancreas",
+          9.99
+        ]
+      ]
+    },
+    "GNAI2": {
+      "gencode_id": "ENSG00000114353.17",
+      "n_tissues": 54,
+      "median_across_tissues": 101.56,
+      "min": 16.45,
+      "max": 407.55,
+      "top5": [
+        [
+          "Whole_Blood",
+          407.55
+        ],
+        [
+          "Lung",
+          237.92
+        ],
+        [
+          "Artery_Aorta",
+          225.02
+        ],
+        [
+          "Nerve_Tibial",
+          208.6
+        ],
+        [
+          "Spleen",
+          208.13
+        ]
+      ],
+      "bottom5": [
+        [
+          "Stomach",
+          42.67
+        ],
+        [
+          "Liver",
+          42.25
+        ],
+        [
+          "Heart_Left_Ventricle",
+          41.48
+        ],
+        [
+          "Muscle_Skeletal",
+          24.17
+        ],
+        [
+          "Pancreas",
+          16.45
+        ]
+      ]
+    },
+    "ACSL4": {
+      "gencode_id": "ENSG00000068366.21",
+      "n_tissues": 54,
+      "median_across_tissues": 17.59,
+      "min": 3.31,
+      "max": 54.68,
+      "top5": [
+        [
+          "Cells_Cultured_fibroblasts",
+          54.68
+        ],
+        [
+          "Cells_EBV-transformed_lymphocytes",
+          53.43
+        ],
+        [
+          "Lung",
+          52.29
+        ],
+        [
+          "Adipose_Visceral_Omentum",
+          43.65
+        ],
+        [
+          "Adrenal_Gland",
+          39.64
+        ]
+      ],
+      "bottom5": [
+        [
+          "Brain_Caudate_basal_ganglia",
+          9.19
+        ],
+        [
+          "Heart_Left_Ventricle",
+          8.05
+        ],
+        [
+          "Brain_Putamen_basal_ganglia",
+          7.99
+        ],
+        [
+          "Pancreas",
+          3.83
+        ],
+        [
+          "Liver",
+          3.31
+        ]
+      ]
+    },
+    "TUBB": {
+      "gencode_id": "ENSG00000196230.14",
+      "n_tissues": 54,
+      "median_across_tissues": 201.11,
+      "min": 60.14,
+      "max": 1316.92,
+      "top5": [
+        [
+          "Cells_EBV-transformed_lymphocytes",
+          1316.92
+        ],
+        [
+          "Cells_Cultured_fibroblasts",
+          916.1
+        ],
+        [
+          "Ovary",
+          549.1
+        ],
+        [
+          "Uterus",
+          402.39
+        ],
+        [
+          "Cervix_Endocervix",
+          377.69
+        ]
+      ],
+      "bottom5": [
+        [
+          "Brain_Caudate_basal_ganglia",
+          84.31
+        ],
+        [
+          "Muscle_Skeletal",
+          80.6
+        ],
+        [
+          "Brain_Putamen_basal_ganglia",
+          73.3
+        ],
+        [
+          "Kidney_Cortex",
+          72.36
+        ],
+        [
+          "Pancreas",
+          60.14
+        ]
+      ]
+    },
+    "TUBB4B": {
+      "gencode_id": "ENSG00000188229.6",
+      "n_tissues": 54,
+      "median_across_tissues": 216.33,
+      "min": 70.65,
+      "max": 1951.84,
+      "top5": [
+        [
+          "Testis",
+          1951.84
+        ],
+        [
+          "Cells_Cultured_fibroblasts",
+          781.46
+        ],
+        [
+          "Esophagus_Mucosa",
+          535.33
+        ],
+        [
+          "Cells_EBV-transformed_lymphocytes",
+          417.62
+        ],
+        [
+          "Skin_Not_Sun_Exposed_Suprapubic",
+          401.81
+        ]
+      ],
+      "bottom5": [
+        [
+          "Whole_Blood",
+          118.51
+        ],
+        [
+          "Kidney_Cortex",
+          116.4
+        ],
+        [
+          "Brain_Putamen_basal_ganglia",
+          92.47
+        ],
+        [
+          "Liver",
+          87.3
+        ],
+        [
+          "Pancreas",
+          70.65
+        ]
+      ]
+    }
+  }
+}

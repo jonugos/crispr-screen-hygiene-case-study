@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: literature-search-europepmc
+Terms URL: https://europepmc.org/
+Notice: Please review the terms at https://europepmc.org/ and always check the license of individual papers retrieved via Europe PMC for any restrictions.

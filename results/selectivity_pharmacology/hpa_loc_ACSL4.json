@@ -1,0 +1,14 @@
+{
+  "ensembl_id": "ENSG00000068366",
+  "gene_symbol": "ACSL4",
+  "subcellular_locations": [
+    "Golgi apparatus",
+    "Mitochondria"
+  ],
+  "main_locations": [
+    "Golgi apparatus"
+  ],
+  "additional_locations": [
+    "Mitochondria"
+  ]
+}

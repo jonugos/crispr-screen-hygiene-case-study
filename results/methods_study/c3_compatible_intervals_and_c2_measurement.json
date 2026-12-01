@@ -1,0 +1,60 @@
+{
+  "C3_ALAS1_UROD_compatible_intervals": {
+    "U1_Unused_Sanger_CMP_2D_N59": {
+      "beta_std": -0.0650011027959911,
+      "beta_std_95ci": [
+        -0.4853804712780256,
+        0.3553782656860433
+      ],
+      "beta_raw_chronos": -0.0346961017611017,
+      "beta_raw_95ci": [
+        -0.2590849904359756,
+        0.1896927869137722
+      ],
+      "pct_oos_rmse_change": -1.0112312721934773,
+      "pct_oos_rmse_95ci": [
+        -3.167072104380389,
+        1.176817177442193
+      ],
+      "note": "Point estimates fail MUI (-0.005 Chronos), though wide CI [-0.4854, +0.3554] SD / [-3.17%, +1.18%] RMSE remains compatible with moderate negative or positive effects due to N=59."
+    },
+    "U2_Authentic_Sanger_3D_Organoids_N155": {
+      "beta_std": 0.0596900925921848,
+      "beta_std_95ci": [
+        -0.1263132562422441,
+        0.2456934414266139
+      ],
+      "pct_oos_rmse_change": 0.4770496503260937,
+      "pct_oos_rmse_95ci": [
+        -1.6823214611435893,
+        2.8625930330362253
+      ],
+      "note": "Reverses sign slightly (+0.0597 SD, OOS RMSE +0.48% worse); 95% CI rules out effects stronger than -0.1263 SD or -1.68% OOS RMSE improvement while remaining compatible with effects as negative as -0.126 SD."
+    },
+    "Combined_U1_U2_RE_Meta": {
+      "mu_re_std": 0.038695635280727676,
+      "se_re_std": 0.08583641190909977,
+      "ci95_std": [
+        -0.12954373206110786,
+        0.2069350026225632
+      ],
+      "p_re": 0.6521288242382068,
+      "I2": 0.0,
+      "compatible_negative_bound_note": "Pooled U1+U2 95% CI [-0.1295, +0.2069] SD excludes any strong effect (<-0.130 SD) while remaining statistically compatible with zero or weak effects up to -0.1295 SD."
+    }
+  },
+  "C2_HLA_measurement_audit": {
+    "DepMap_24Q4_Loss_HLA_definition": "-mean(OmicsCNGene['HLA-A','HLA-B','HLA-C']) continuous log2/relative total copy-number ratio; does NOT resolve parental allele ratios or copy-neutral HLA LOH (cf. LOHHLA, McGranahan et al. Cell 2017 PMC5720478).",
+    "Sanger_3D_Organoid_HLA_del_definition": "Binary homozygous/deep deletion indicator columns (HLA-A_del + HLA-B_del) in data_CNV-genes_ALL-organoids.csv (no allele-specific FACETS/LOHHLA calls provided).",
+    "Sanger_3D_HLA_del_counts_all_256": {
+      "HLA_A_del_count": 1,
+      "HLA_B_del_count": 1
+    },
+    "Sanger_3D_HLA_del_counts_paired_N155": {
+      "HLA_A_del_count": 0,
+      "HLA_B_del_count": 0,
+      "exact_interpretation": "0/155 deep/homozygous HLA-A or HLA-B deletions in binary gene-level CNV calls; this CANNOT establish 0 hemizygous or copy-neutral allele-specific HLA LOH (PMC5720478)."
+    },
+    "MSK_IMPACT_50K_FACETS_definition": "FACETS allele-specific integer copy number (minor copy number mcn == 0 across HLA-A/B/C locus: 25.35% pan-cancer), but MSK-50K lacks paired functional TUBB4B CRISPR dependency."
+  }
+}

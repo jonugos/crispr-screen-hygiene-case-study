@@ -1,0 +1,18 @@
+ModelID,CellLineName,PatientID,SangerModelID,GrowthPattern,OncotreeLineage,In_Sanger_All252,In_MixedUnknown_All57,DonorDerivativeComponent,Colliding_Retained_Cohort_Models
+ACH-000001,NIH:OVCAR-3,PT-gj46wT,SIDM00105,Adherent,Ovary/Fallopian Tube,True,False,MID:ACH-000013,Exploratory:ACH-000013
+ACH-000005,HEL 92.1.7,PT-q4K2cp,SIDM00593,Mixed,Myeloid,False,True,MID:ACH-000005,Exploratory:ACH-000004
+ACH-000017,SK-BR-3,PT-8CE6ah,SIDM00897,Mixed,Breast,False,True,MID:ACH-000248,Sanger240:ACH-000248
+ACH-000019,MCF7,PT-viJKnw,SIDM00148,Adherent,Breast,True,False,MID:ACH-000028,Holdout:ACH-000028
+ACH-000023,PA-TU-8988T,PT-lVglGI,SIDM00453,Adherent,Pancreas,True,False,MID:ACH-000023,Holdout:ACH-000022
+ACH-000026,253J-BV,PT-AR7W9o,,Mixed,Bladder/Urinary Tract,False,True,MID:ACH-000026,Exploratory:ACH-000011
+ACH-000149,SK-N-SH,PT-ombRgU,SIDM01098,Adherent,Peripheral Nervous System,True,False,MID:ACH-001188,Holdout:ACH-001188
+ACH-000219,A-375,PT-3FxmoJ,SIDM00795,Adherent,Skin,True,False,MID:ACH-002003,Exploratory:ACH-002001; Exploratory:ACH-002002; Exploratory:ACH-002003
+ACH-000232,U-251 MG,PT-88IC1n,SIDM00111,Adherent,CNS/Brain,True,False,MID:ACH-001198,Exploratory:ACH-001172
+ACH-000681,A549,PT-cqv92I,SIDM00903,Adherent,Lung,True,False,MID:ACH-003012,Exploratory:ACH-003012
+ACH-000962,OC 314,PT-3doOpy,SIDM00220,Adherent,Ovary/Fallopian Tube,True,False,MID:ACH-001145,Exploratory:ACH-001145
+ACH-000974,SNG-M,PT-cgXnS7,SIDM00373,Adherent,Uterus,True,False,MID:ACH-002026,Holdout:ACH-002026
+ACH-000997,HCT-15,PT-i0VYNQ,SIDM00789,Adherent,Bowel,True,False,MID:ACH-001091,Exploratory:ACH-001061
+ACH-001054,D458,PT-HMzBz8,,Mixed,CNS/Brain,False,True,MID:ACH-001054,Mixed2DS_41:ACH-001053
+ACH-001227,UPCI-SCC-090,PT-k3C7C0,SIDM00399,Adherent,Head and Neck,True,False,MID:ACH-001228,Exploratory:ACH-001228
+ACH-001517,HEC-1,PT-YZF57N,SIDM00596,Adherent,Uterus,True,False,MID:ACH-001517,Exploratory:ACH-000941
+ACH-002706,IS076A,PT-qcon1I,,Mixed,Esophagus/Stomach,False,True,MID:ACH-002706,Exploratory:ACH-002705

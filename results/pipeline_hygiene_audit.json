@@ -1,0 +1,135 @@
+{
+  "screen_format_checks": [
+    {
+      "cohort": "Exploratory_Broad2D",
+      "expected_format": "2D",
+      "n_models": 567,
+      "n_screens": 577,
+      "screen_types": {
+        "2DS": 577
+      },
+      "growth_patterns": {
+        "Adherent": 472,
+        "Suspension": 95
+      },
+      "n_nextgen_true": 0,
+      "n_traditional2d_true": 558,
+      "status": "PASS"
+    },
+    {
+      "cohort": "Holdout_Broad2D",
+      "expected_format": "2D",
+      "n_models": 238,
+      "n_screens": 246,
+      "screen_types": {
+        "2DS": 246
+      },
+      "growth_patterns": {
+        "Adherent": 194,
+        "Suspension": 44
+      },
+      "n_nextgen_true": 0,
+      "n_traditional2d_true": 235,
+      "status": "PASS"
+    },
+    {
+      "cohort": "Confirm_Sanger_StrictDisjoint",
+      "expected_format": "2D",
+      "n_models": 240,
+      "n_screens": 435,
+      "screen_types": {
+        "2DS": 435
+      },
+      "growth_patterns": {
+        "Adherent": 212,
+        "Suspension": 17,
+        "Mixed": 11
+      },
+      "n_nextgen_true": 0,
+      "n_traditional2d_true": 240,
+      "status": "PASS"
+    },
+    {
+      "cohort": "Confirm_MixedUnknown_2DS_Disjoint",
+      "expected_format": "2D",
+      "n_models": 41,
+      "n_screens": 43,
+      "screen_types": {
+        "2DS": 43
+      },
+      "growth_patterns": {
+        "Mixed": 37,
+        "Unknown": 4
+      },
+      "n_nextgen_true": 0,
+      "n_traditional2d_true": 41,
+      "status": "PASS"
+    },
+    {
+      "cohort": "Confirm_3D_Organoids_DepMap24Q4",
+      "expected_format": "3D_Organoid",
+      "n_models": 0,
+      "n_screens": 0,
+      "screen_types": {},
+      "n_nextgen_true": 0,
+      "n_traditional2d_true": 0,
+      "status": "EMPTY_PASS"
+    }
+  ],
+  "overlap_checks": [
+    {
+      "Cohort_A": "Exploratory_Broad2D",
+      "N_A": 567,
+      "Cohort_B": "Holdout_Broad2D",
+      "N_B": 238,
+      "ModelID_Overlap": 0,
+      "DonorDerivativeComponent_Overlap": 0,
+      "Status": "PASS"
+    },
+    {
+      "Cohort_A": "Exploratory_Broad2D",
+      "N_A": 567,
+      "Cohort_B": "Confirm_Sanger_StrictDisjoint",
+      "N_B": 240,
+      "ModelID_Overlap": 0,
+      "DonorDerivativeComponent_Overlap": 0,
+      "Status": "PASS"
+    },
+    {
+      "Cohort_A": "Exploratory_Broad2D",
+      "N_A": 567,
+      "Cohort_B": "Confirm_MixedUnknown_2DS_Disjoint",
+      "N_B": 41,
+      "ModelID_Overlap": 0,
+      "DonorDerivativeComponent_Overlap": 0,
+      "Status": "PASS"
+    },
+    {
+      "Cohort_A": "Holdout_Broad2D",
+      "N_A": 238,
+      "Cohort_B": "Confirm_Sanger_StrictDisjoint",
+      "N_B": 240,
+      "ModelID_Overlap": 0,
+      "DonorDerivativeComponent_Overlap": 0,
+      "Status": "PASS"
+    },
+    {
+      "Cohort_A": "Holdout_Broad2D",
+      "N_A": 238,
+      "Cohort_B": "Confirm_MixedUnknown_2DS_Disjoint",
+      "N_B": 41,
+      "ModelID_Overlap": 0,
+      "DonorDerivativeComponent_Overlap": 0,
+      "Status": "PASS"
+    },
+    {
+      "Cohort_A": "Confirm_Sanger_StrictDisjoint",
+      "N_A": 240,
+      "Cohort_B": "Confirm_MixedUnknown_2DS_Disjoint",
+      "N_B": 41,
+      "ModelID_Overlap": 0,
+      "DonorDerivativeComponent_Overlap": 0,
+      "Status": "PASS"
+    }
+  ]
+}

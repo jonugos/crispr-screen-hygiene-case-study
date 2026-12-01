@@ -1,0 +1,10 @@
+{
+  "gene_symbol": "PRKAR1A",
+  "ensembl_id": "ENSG00000108946",
+  "synonyms": [
+    "CNC1",
+    "PRKAR1",
+    "TSE1"
+  ],
+  "description": "Protein kinase cAMP-dependent type I regulatory subunit alpha"
+}

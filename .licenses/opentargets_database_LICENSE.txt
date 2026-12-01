@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: opentargets-database
+Terms URL: https://platform-docs.opentargets.org/licence
+Notice: Please review the Open Targets Platform license terms at https://platform-docs.opentargets.org/licence.

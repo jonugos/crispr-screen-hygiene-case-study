@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: literature-search-biorxiv
+Terms URLs: https://api.biorxiv.org/ and https://www.biorxiv.org/content/about-biorxiv
+Notice: Please review the terms at https://api.biorxiv.org/ and https://www.biorxiv.org/content/about-biorxiv and always check the license of preprints retrieved for any restrictions.

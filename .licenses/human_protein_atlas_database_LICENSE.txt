@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: human-protein-atlas-database
+Terms URL: https://www.proteinatlas.org/about/licence
+Notice: Please review the Human Protein Atlas license terms at https://www.proteinatlas.org/about/licence.

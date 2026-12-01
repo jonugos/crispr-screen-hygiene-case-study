@@ -1,0 +1,3827 @@
+{
+  "hitCount": 22,
+  "nextCursorMark": "AoIIP8LrBig0NjYzNTYxNw==",
+  "results": [
+    {
+      "id": "39915876",
+      "source": "MED",
+      "pmid": "39915876",
+      "pmcid": "PMC11803981",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11803981"
+        ]
+      },
+      "doi": "10.1186/s40246-024-00705-6",
+      "title": "Sideroflexin family genes were dysregulated and associated with tumor progression in prostate cancers.",
+      "authorString": "Huang H, Lian H, Liu W, Li B, Zhu R, Shao H.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Huang H",
+            "lastName": "Huang",
+            "firstName": "Hua",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Urology & Nephrology Center, Department of Urology, Zhejiang Provincial People's Hospital, The Affiliated People's Hospital, Hangzhou Medical College, Hangzhou, 310014, Zhejiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lian H",
+            "lastName": "Lian",
+            "firstName": "Huibo",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Urology & Nephrology Center, Department of Urology, Zhejiang Provincial People's Hospital, The Affiliated People's Hospital, Hangzhou Medical College, Hangzhou, 310014, Zhejiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu W",
+            "lastName": "Liu",
+            "firstName": "Wang",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Urology, The University of Kansas Medical Center, Kansas City, KS, 66160, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li B",
+            "lastName": "Li",
+            "firstName": "Benyi",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Urology, The University of Kansas Medical Center, Kansas City, KS, 66160, USA. bli@kumc.edu."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhu R",
+            "lastName": "Zhu",
+            "firstName": "Runzhi",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Children's Hospital, Zhejiang University School of Medicine, Hangzhou, 310052, Zhejiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shao H",
+            "lastName": "Shao",
+            "firstName": "Haiyan",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Urology & Nephrology Center, Department of Urology, Zhejiang Provincial People's Hospital, The Affiliated People's Hospital, Hangzhou Medical College, Hangzhou, 310014, Zhejiang, China. Shaoh838@126.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "19",
+        "journalIssueId": 3897815,
+        "dateOfPublication": "2025 Feb",
+        "monthOfPublication": 2,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Hum Genomics",
+          "title": "Human genomics",
+          "essn": "1479-7364",
+          "issn": "1473-9542",
+          "nlmid": "101202210",
+          "isoabbreviation": "Hum Genomics"
+        },
+        "printPublicationDate": "2025-02-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "10",
+      "abstractText": "Sideroflexin (SFXN) family genes encode for a group of mitochondrial proteins involved in cellular processes such as iron homeostasis, amino acid metabolism, and energy production. Recent studies showed that they were aberrantly expressed in certain human cancers. However, there is a paucity of information about their expression in prostate cancer. In this study, we took a comprehensive approach to investigate their expression profiles in benign prostate tissue, prostate-derived cell lines, and prostate cancer tissues using multiple transcriptome datasets. Our results showed that SFXN1/3/4 genes were predominantly expressed in prostate tissue and cell lines. SFXN2/4 genes were significantly upregulated while the SFXN3 expression was significantly downregulated in malignant tissues compared to benign tissues. SFXN4 expression was identified as a diagnostic biomarker and prognostic factor for unfavorite survival outcomes. In advanced prostate cancers, SFXN2/4 expressions were positively correlated with the androgen receptor signaling activity but negatively correlated with the neuroendocrinal features. Further analysis discovered that SFXN5 expression was significantly elevated in neuroendocrinal prostate cancers. In conclusion, SFXN2/4 expressions are novel biomarkers in prostate cancer diagnosis and prognosis.",
+      "affiliation": "Urology & Nephrology Center, Department of Urology, Zhejiang Provincial People's Hospital, The Affiliated People's Hospital, Hangzhou Medical College, Hangzhou, 310014, Zhejiang, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Hangzhou Zijingang Science &amp; Technology City High-level Talent Plan",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Prostatic Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Disease Progression"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mitochondrial Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prognosis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Profiling"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Gene Expression Regulation, Neoplastic"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Transcriptome",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Biomarkers, Tumor",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "prostate cancer",
+          "Castration-resistance",
+          "Androgen Receptor Modulation",
+          "Neuroendocrinal Progression",
+          "Sideroflexin Family Genes"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Mitochondrial Proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Biomarkers, Tumor",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1186/s40246-024-00705-6"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s40246-024-00705-6"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11803981"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11803981?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR952341",
+            "type": "Preprint in",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 3,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-05-06",
+      "dateOfCreation": "2025-02-06",
+      "dateOfRevision": "2026-06-26",
+      "electronicPublicationDate": "2025-02-07",
+      "firstPublicationDate": "2025-02-07",
+      "firstIndexDate": "2025-02-07",
+      "fullTextReceivedDate": "2025-11-27",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38372588",
+      "source": "MED",
+      "pmid": "38372588",
+      "pmcid": "PMC10910544",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10910544"
+        ]
+      },
+      "doi": "10.1107/s205979832400086x",
+      "title": "Using cryo-EM to understand the assembly pathway of respiratory complex I.",
+      "authorString": "Laube E, Schiller J, Zickermann V, Vonck J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Laube E",
+            "lastName": "Laube",
+            "firstName": "Eike",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1096-5178"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Structural Biology, Max Planck Institute of Biophysics, 60438 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schiller J",
+            "lastName": "Schiller",
+            "firstName": "Jonathan",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0098-7787"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biochemistry II, University Hospital, Goethe University, 60590 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zickermann V",
+            "lastName": "Zickermann",
+            "firstName": "Volker",
+            "initials": "V",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8461-8817"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Biochemistry II, University Hospital, Goethe University, 60590 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vonck J",
+            "lastName": "Vonck",
+            "firstName": "Janet",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5659-8863"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Structural Biology, Max Planck Institute of Biophysics, 60438 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5659-8863"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8461-8817"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0098-7787"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1096-5178"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "plain_english",
+          "related_data",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "Pt 3",
+        "volume": "80",
+        "journalIssueId": 3733594,
+        "dateOfPublication": "2024 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Acta Crystallogr D Struct Biol",
+          "title": "Acta crystallographica. Section D, Structural biology",
+          "essn": "2059-7983",
+          "issn": "2059-7983",
+          "nlmid": "101676043",
+          "isoabbreviation": "Acta Crystallogr D Struct Biol"
+        },
+        "printPublicationDate": "2024-03-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "159-173",
+      "abstractText": "Complex I (proton-pumping NADH:ubiquinone oxidoreductase) is the first component of the mitochondrial respiratory chain. In recent years, high-resolution cryo-EM studies of complex I from various species have greatly enhanced the understanding of the structure and function of this important membrane-protein complex. Less well studied is the structural basis of complex I biogenesis. The assembly of this complex of more than 40 subunits, encoded by nuclear or mitochondrial DNA, is an intricate process that requires at least 20 different assembly factors in humans. These are proteins that are transiently associated with building blocks of the complex and are involved in the assembly process, but are not part of mature complex I. Although the assembly pathways have been studied extensively, there is limited information on the structure and molecular function of the assembly factors. Here, the insights that have been gained into the assembly process using cryo-EM are reviewed.",
+      "affiliation": "Department of Structural Biology, Max Planck Institute of Biophysics, 60438 Frankfurt am Main, Germany.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Deutsche Forschungsgemeinschaft",
+            "grantId": "CRC1507 P14",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Electron Transport Complex I",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cryoelectron Microscopy"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Assembly Factors",
+          "Respiratory Complex I",
+          "Single-particle Cryo-em",
+          "Complex I Assembly",
+          "Proton-pumping Nadh Ubiquinone Oxidoreductase"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Electron Transport Complex I",
+            "registryNumber": "EC 7.1.1.2"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1107/S205979832400086X"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10910544"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10910544?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 9,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "doi",
+          "pdb"
+        ]
+      },
+      "dateOfCompletion": "2024-03-05",
+      "dateOfCreation": "2024-02-19",
+      "dateOfRevision": "2026-09-22",
+      "electronicPublicationDate": "2024-02-19",
+      "firstPublicationDate": "2024-02-19",
+      "firstIndexDate": "2024-02-19",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "35333655",
+      "source": "MED",
+      "pmid": "35333655",
+      "pmcid": "PMC9060475",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9060475"
+        ]
+      },
+      "doi": "10.1073/pnas.2115566119",
+      "title": "Sideroflexin 4 is a complex I assembly factor that interacts with the MCIA complex and is required for the assembly of the ND2 module.",
+      "authorString": "Jackson TD, Crameri JJ, Muellner-Wong L, Frazier AE, Palmer CS, Formosa LE, Hock DH, Fujihara KM, Stait T, Sharpe AJ, Thorburn DR, Ryan MT, Stroud DA, Stojanovski D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Jackson TD",
+            "lastName": "Jackson",
+            "firstName": "Thomas D",
+            "initials": "TD",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Parkville, VIC 3010, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Crameri JJ",
+            "lastName": "Crameri",
+            "firstName": "Jordan J",
+            "initials": "JJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8550-2231"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Parkville, VIC 3010, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Muellner-Wong L",
+            "lastName": "Muellner-Wong",
+            "firstName": "Linden",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0348-6408"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Murdoch Children's Research Institute, Royal Children's Hospital, Melbourne, VIC 3052, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Frazier AE",
+            "lastName": "Frazier",
+            "firstName": "Ann E",
+            "initials": "AE",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Murdoch Children's Research Institute, Royal Children's Hospital, Melbourne, VIC 3052, Australia."
+                },
+                {
+                  "affiliation": "Department of Paediatrics, University of Melbourne, Melbourne, VIC 3052, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Palmer CS",
+            "lastName": "Palmer",
+            "firstName": "Catherine S",
+            "initials": "CS",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5124-2400"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Parkville, VIC 3010, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Formosa LE",
+            "lastName": "Formosa",
+            "firstName": "Luke E",
+            "initials": "LE",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7740-6151"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Molecular Biology, Monash Biomedicine Discovery Institute, Monash University, Clayton, VIC 3168, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hock DH",
+            "lastName": "Hock",
+            "firstName": "Daniella H",
+            "initials": "DH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Parkville, VIC 3010, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fujihara KM",
+            "lastName": "Fujihara",
+            "firstName": "Kenji M",
+            "initials": "KM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8387-4912"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Cancer Research, Peter MacCallum Cancer Centre, Melbourne, VIC 3000, Australia."
+                },
+                {
+                  "affiliation": "Sir Peter MacCallum Department of Oncology, The University of Melbourne, Parkville, VIC 3010, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Stait T",
+            "lastName": "Stait",
+            "firstName": "Tegan",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Murdoch Children's Research Institute, Royal Children's Hospital, Melbourne, VIC 3052, Australia."
+                },
+                {
+                  "affiliation": "Victorian Clinical Genetic Services, Royal Children's Hospital, Melbourne, VIC 3052, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sharpe AJ",
+            "lastName": "Sharpe",
+            "firstName": "Alice J",
+            "initials": "AJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4162-2303"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Molecular Biology, Monash Biomedicine Discovery Institute, Monash University, Clayton, VIC 3168, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Thorburn DR",
+            "lastName": "Thorburn",
+            "firstName": "David R",
+            "initials": "DR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7725-9470"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Murdoch Children's Research Institute, Royal Children's Hospital, Melbourne, VIC 3052, Australia."
+                },
+                {
+                  "affiliation": "Department of Paediatrics, University of Melbourne, Melbourne, VIC 3052, Australia."
+                },
+                {
+                  "affiliation": "Victorian Clinical Genetic Services, Royal Children's Hospital, Melbourne, VIC 3052, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ryan MT",
+            "lastName": "Ryan",
+            "firstName": "Michael T",
+            "initials": "MT",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2586-8829"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Molecular Biology, Monash Biomedicine Discovery Institute, Monash University, Clayton, VIC 3168, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Stroud DA",
+            "lastName": "Stroud",
+            "firstName": "David A",
+            "initials": "DA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2048-3383"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Murdoch Children's Research Institute, Royal Children's Hospital, Melbourne, VIC 3052, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Stojanovski D",
+            "lastName": "Stojanovski",
+            "firstName": "Diana",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0199-3222"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, The University of Melbourne, Parkville, VIC 3010, Australia."
+                },
+                {
+                  "affiliation": "Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Parkville, VIC 3010, Australia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0199-3222"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2048-3383"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4162-2303"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5124-2400"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7725-9470"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7740-6151"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8387-4912"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8550-2231"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0348-6408"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2586-8829"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "13",
+        "volume": "119",
+        "journalIssueId": 3329021,
+        "dateOfPublication": "2022 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+          "title": "Proceedings of the National Academy of Sciences of the United States of America",
+          "essn": "1091-6490",
+          "issn": "0027-8424",
+          "nlmid": "7505876",
+          "isoabbreviation": "Proc Natl Acad Sci U S A"
+        },
+        "printPublicationDate": "2022-03-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "e2115566119",
+      "abstractText": "SignificanceMitochondria are double-membraned eukaryotic organelles that house the proteins required for generation of ATP, the energy currency of cells. ATP generation within mitochondria is performed by five multisubunit complexes (complexes I to V), the assembly of which is an intricate process. Mutations in subunits of these complexes, or the suite of proteins that help them assemble, lead to a severe multisystem condition called mitochondrial disease. We show that SFXN4, a protein that causes mitochondrial disease when mutated, assists with the assembly of complex I. This finding explains why mutations in <i>SFXN4</i> cause mitochondrial disease and is surprising because SFXN4 belongs to a family of amino acid transporter proteins, suggesting that it has undergone a dramatic shift in function through evolution.",
+      "affiliation": "Department of Biochemistry and Pharmacology, The University of Melbourne, Parkville, VIC 3010, Australia.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Mito Foundation",
+            "grantId": "N/A",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mitochondrial Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Electron Transport Complex I",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Membrane Proteins"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondrial Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adenosine Triphosphate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mutation"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mitochondria",
+          "Respiratory chain",
+          "Complex Assembly",
+          "Sideroflexins"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Membrane Proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Mitochondrial Proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "SFXN4 protein, human",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Adenosine Triphosphate",
+            "registryNumber": "8L70Q75FXE"
+          },
+          {
+            "name": "Electron Transport Complex I",
+            "registryNumber": "EC 7.1.1.2"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Unpaywall",
+            "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/9060475"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1073/pnas.2115566119"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9060475"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9060475?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 31,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "omim",
+          "hpa",
+          "pdb",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-05-02",
+      "dateOfCreation": "2022-03-25",
+      "dateOfRevision": "2023-09-16",
+      "electronicPublicationDate": "2022-03-25",
+      "firstPublicationDate": "2022-03-25",
+      "firstIndexDate": "2022-03-28",
+      "fullTextReceivedDate": "2022-09-26",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38139332",
+      "source": "MED",
+      "pmid": "38139332",
+      "pmcid": "PMC10743472",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10743472"
+        ]
+      },
+      "doi": "10.3390/ijms242417503",
+      "title": "Translation Fidelity and Respiration Deficits in CLPP-Deficient Tissues: Mechanistic Insights from Mitochondrial Complexome Profiling.",
+      "authorString": "Key J, Gispert S, Koepf G, Steinhoff-Wagner J, Reichlmeir M, Auburger G.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Key J",
+            "lastName": "Key",
+            "firstName": "Jana",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Goethe University Frankfurt, University Hospital, Clinic of Neurology, Exp. Neurology, Heinrich Hoffmann Str. 7, 60590 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gispert S",
+            "lastName": "Gispert",
+            "firstName": "Suzana",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Goethe University Frankfurt, University Hospital, Clinic of Neurology, Exp. Neurology, Heinrich Hoffmann Str. 7, 60590 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Koepf G",
+            "lastName": "Koepf",
+            "firstName": "Gabriele",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Goethe University Frankfurt, University Hospital, Clinic of Neurology, Exp. Neurology, Heinrich Hoffmann Str. 7, 60590 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Steinhoff-Wagner J",
+            "lastName": "Steinhoff-Wagner",
+            "firstName": "Julia",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0180-9859"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "TUM School of Life Sciences, Animal Nutrition and Metabolism, Technical University of Munich, Liesel-Beckmann-Str. 2, 85354 Freising-Weihenstephan, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Reichlmeir M",
+            "lastName": "Reichlmeir",
+            "firstName": "Marina",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1551-6865"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Goethe University Frankfurt, University Hospital, Clinic of Neurology, Exp. Neurology, Heinrich Hoffmann Str. 7, 60590 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Auburger G",
+            "lastName": "Auburger",
+            "firstName": "Georg",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Goethe University Frankfurt, University Hospital, Clinic of Neurology, Exp. Neurology, Heinrich Hoffmann Str. 7, 60590 Frankfurt am Main, Germany."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1551-6865"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0180-9859"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "24",
+        "volume": "24",
+        "journalIssueId": 3685467,
+        "dateOfPublication": "2023 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Int J Mol Sci",
+          "title": "International journal of molecular sciences",
+          "essn": "1422-0067",
+          "issn": "1422-0067",
+          "nlmid": "101092791",
+          "isoabbreviation": "Int J Mol Sci"
+        },
+        "printPublicationDate": "2023-12-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "17503",
+      "abstractText": "The mitochondrial matrix peptidase CLPP is crucial during cell stress. Its loss causes Perrault syndrome type 3 (PRLTS3) with infertility, neurodegeneration, and a growth deficit. Its target proteins are disaggregated by CLPX, which also regulates heme biosynthesis via unfolding ALAS enzymes, providing access for pyridoxal-5'-phosphate (PLP). Despite efforts in diverse organisms with multiple techniques, CLPXP substrates remain controversial. Here, avoiding recombinant overexpression, we employed complexomics in mitochondria from three mouse tissues to identify endogenous targets. A CLPP absence caused the accumulation and dispersion of CLPX-VWA8 as AAA+ unfoldases, and of PLPBP. Similar changes and CLPX-VWA8 co-migration were evident for mitoribosomal central protuberance clusters, translation factors like GFM1-HARS2, the RNA granule components LRPPRC-SLIRP, and enzymes OAT-ALDH18A1. Mitochondrially translated proteins in testes showed reductions to <30% for MTCO1-3, the mis-assembly of the complex IV supercomplex, and accumulated metal-binding assembly factors COX15-SFXN4. Indeed, heavy metal levels were increased for iron, molybdenum, cobalt, and manganese. RT-qPCR showed compensatory downregulation only for <i>Clpx</i> mRNA; most accumulated proteins appeared transcriptionally upregulated. Immunoblots validated VWA8, MRPL38, MRPL18, GFM1, and OAT accumulation. Co-immunoprecipitation confirmed CLPX binding to MRPL38, GFM1, and OAT, so excess CLPX and PLP may affect their activity. Our data mechanistically elucidate the mitochondrial translation fidelity deficits which underlie progressive hearing impairment in PRLTS3.",
+      "affiliation": "Goethe University Frankfurt, University Hospital, Clinic of Neurology, Exp. Neurology, Heinrich Hoffmann Str. 7, 60590 Frankfurt am Main, Germany.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "the core budget of J.S.-W.",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Hearing Loss",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Endopeptidase Clp",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Molecular Chaperones",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Biosynthesis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Respiration",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adenosine Triphosphatases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "ATPases Associated with Diverse Cellular Activities",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Azoospermia",
+          "Sensorineural Hearing Loss",
+          "Primary Ovarian Insufficiency",
+          "Mtlsu Quality Control",
+          "Rrna Chaperone Eral1"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Molecular Chaperones",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Endopeptidase Clp",
+            "registryNumber": "EC 3.4.21.92"
+          },
+          {
+            "name": "Adenosine Triphosphatases",
+            "registryNumber": "EC 3.6.1.-"
+          },
+          {
+            "name": "CLPP protein, mouse",
+            "registryNumber": "EC 3.4.21.92"
+          },
+          {
+            "name": "VWA8 protein, mouse",
+            "registryNumber": "EC 3.6.1.-"
+          },
+          {
+            "name": "ATPases Associated with Diverse Cellular Activities",
+            "registryNumber": "EC 3.6.4.-"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/1422-0067/24/24/17503/pdf?version=1702629467"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/ijms242417503"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10743472"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10743472?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR734469",
+            "type": "Preprint in",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 6,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "pxd",
+          "doi",
+          "pdb"
+        ]
+      },
+      "dateOfCompletion": "2024-01-11",
+      "dateOfCreation": "2023-12-23",
+      "dateOfRevision": "2024-01-11",
+      "electronicPublicationDate": "2023-12-15",
+      "firstPublicationDate": "2023-12-15",
+      "firstIndexDate": "2023-12-24",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41952995",
+      "source": "MED",
+      "pmid": "41952995",
+      "pmcid": "PMC13053701",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13053701"
+        ]
+      },
+      "doi": "10.1016/j.isci.2026.115256",
+      "title": "Regulatory networks of iron sulfur cluster biology in cancer mechanisms and therapeutic perspectives.",
+      "authorString": "Yao S, Guan H, Chai J, Liu X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Yao S",
+            "lastName": "Yao",
+            "firstName": "Shenshen",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Obstetrics and Gynecology, Shengjing Hospital of China Medical University, Shenyang, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guan H",
+            "lastName": "Guan",
+            "firstName": "Hongbo",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Obstetrics and Gynecology, Shengjing Hospital of China Medical University, Shenyang, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chai J",
+            "lastName": "Chai",
+            "firstName": "Jun",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Shengjing Hospital of China Medical University, Shenyang, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu X",
+            "lastName": "Liu",
+            "firstName": "Xiaomei",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Obstetrics and Gynecology, Shengjing Hospital of China Medical University, Shenyang, P.R. China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "4",
+        "volume": "29",
+        "journalIssueId": 4153112,
+        "dateOfPublication": "2026 Apr",
+        "monthOfPublication": 4,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "iScience",
+          "title": "iScience",
+          "essn": "2589-0042",
+          "issn": "2589-0042",
+          "nlmid": "101724038",
+          "isoabbreviation": "iScience"
+        },
+        "printPublicationDate": "2026-04-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "115256",
+      "abstractText": "Iron-sulfur (Fe/S) clusters are essential cofactors required for mitochondrial metabolism, redox regulation, DNA synthesis, and cellular viability. Defects in their biogenesis or function compromise mitochondrial homeostasis, iron balance, and genome stability, alterations frequently observed in cancer. Growing evidence indicates that Fe/S proteins participate in tumor cell proliferation, metabolic adaptation, oxidative stress tolerance, and therapeutic resistance. This review summarizes current knowledge on the mechanisms of Fe/S cluster assembly in distinct cellular compartments, including the mitochondria, cytosol, and nucleus, and outlines their physiological roles in normal and malignant cells. It further discusses the molecular mechanisms by which dysregulation of Fe/S cluster homeostasis contributes to tumorigenesis. In addition, we highlight emerging therapeutic strategies that exploit Fe/S cluster dependencies, including small-molecule approaches, regulated cell death pathways, and nanomedicine-based interventions. Collectively, these insights underscore the relevance of Fe/S cluster biology to cancer pathogenesis and its potential for therapeutic exploitation.",
+      "affiliation": "Department of Obstetrics and Gynecology, Shengjing Hospital of China Medical University, Shenyang, P.R. China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "82571958",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "82571959",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Cell biology",
+          "Cancer",
+          "Functional Aspects Of Cell Biology"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.isci.2026.115256"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13053701"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13053701?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-04-09",
+      "dateOfCreation": "2026-04-09",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-03-10",
+      "firstPublicationDate": "2026-03-10",
+      "firstIndexDate": "2026-04-10",
+      "fullTextReceivedDate": "2026-04-08",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40301572",
+      "source": "MED",
+      "pmid": "40301572",
+      "pmcid": "PMC12187934",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12187934"
+        ]
+      },
+      "doi": "10.1038/s44319-025-00459-9",
+      "title": "Time-resolved mitochondrial screen identifies regulatory components of oxidative metabolism.",
+      "authorString": "Zamora-Dorta M, Laine-Men\u00e9ndez S, Abia D, Gonz\u00e1lez-Garc\u00eda P, L\u00f3pez LC, Fern\u00e1ndez-Montes P, Calvo E, V\u00e1zquez J, Enr\u00edquez JA, Balsa E.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zamora-Dorta M",
+            "lastName": "Zamora-Dorta",
+            "firstName": "Marcos",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0003-0260-3227"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departamento de Biolog\u00eda Molecular and Centro de Biolog\u00eda Molecular Severo Ochoa (UAM-CSIC), Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Laine-Men\u00e9ndez S",
+            "lastName": "Laine-Men\u00e9ndez",
+            "firstName": "Sara",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departamento de Biolog\u00eda Molecular and Centro de Biolog\u00eda Molecular Severo Ochoa (UAM-CSIC), Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Abia D",
+            "lastName": "Abia",
+            "firstName": "David",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0401-7590"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departamento de Biolog\u00eda Molecular and Centro de Biolog\u00eda Molecular Severo Ochoa (UAM-CSIC), Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gonz\u00e1lez-Garc\u00eda P",
+            "lastName": "Gonz\u00e1lez-Garc\u00eda",
+            "firstName": "Pilar",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9560-2957"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Instituto de Investigaci\u00f3n Biosanitaria Ibs, 18016, Granada, Spain."
+                },
+                {
+                  "affiliation": "Departamento de Fisiolog\u00eda, Facultad de Medicina, Universidad de Granada, 18016, Granada, Spain."
+                },
+                {
+                  "affiliation": "Instituto de Biotecnolog\u00eda, Centro de Investigaci\u00f3n Biom\u00e9dica, Universidad de Granada, 18016, Granada, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "L\u00f3pez LC",
+            "lastName": "L\u00f3pez",
+            "firstName": "Luis C",
+            "initials": "LC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3355-0298"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Instituto de Investigaci\u00f3n Biosanitaria Ibs, 18016, Granada, Spain."
+                },
+                {
+                  "affiliation": "Departamento de Fisiolog\u00eda, Facultad de Medicina, Universidad de Granada, 18016, Granada, Spain."
+                },
+                {
+                  "affiliation": "Instituto de Biotecnolog\u00eda, Centro de Investigaci\u00f3n Biom\u00e9dica, Universidad de Granada, 18016, Granada, Spain."
+                },
+                {
+                  "affiliation": "Centro de Investigaci\u00f3n Biom\u00e9dica en Red Fragilidad y Envejecimiento Saludable (CIBERFES), 18016, Granada, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fern\u00e1ndez-Montes P",
+            "lastName": "Fern\u00e1ndez-Montes",
+            "firstName": "Paula",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0001-3432-595X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Functional Genetics of the Oxidative Phosphorylation System, Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), 28029, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Calvo E",
+            "lastName": "Calvo",
+            "firstName": "Enrique",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Functional Genetics of the Oxidative Phosphorylation System, Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), 28029, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "V\u00e1zquez J",
+            "lastName": "V\u00e1zquez",
+            "firstName": "Jes\u00fas",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1461-5092"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Functional Genetics of the Oxidative Phosphorylation System, Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), 28029, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Enr\u00edquez JA",
+            "lastName": "Enr\u00edquez",
+            "firstName": "Jos\u00e9 Antonio",
+            "initials": "JA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3671-2961"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Functional Genetics of the Oxidative Phosphorylation System, Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC), 28029, Madrid, Spain."
+                },
+                {
+                  "affiliation": "CIBER de Fragilidad y Envejecimiento Saludable, Instituto de Salud Carlos III, 28029, Madrid, Spain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Balsa E",
+            "lastName": "Balsa",
+            "firstName": "Eduardo",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6836-7023"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departamento de Biolog\u00eda Molecular and Centro de Biolog\u00eda Molecular Severo Ochoa (UAM-CSIC), Madrid, Spain. eduardo.balsa@uam.es."
+                },
+                {
+                  "affiliation": "Instituto Universitario de Biolog\u00eda Molecular - IUBM (Universidad Aut\u00f3noma de Madrid), Madrid, Spain. eduardo.balsa@uam.es."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3671-2961"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6836-7023"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9560-2957"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0401-7590"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1461-5092"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3355-0298"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0001-3432-595X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0003-0260-3227"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "12",
+        "volume": "26",
+        "journalIssueId": 3965781,
+        "dateOfPublication": "2025 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "EMBO Rep",
+          "title": "EMBO reports",
+          "essn": "1469-3178",
+          "issn": "1469-221X",
+          "nlmid": "100963049",
+          "isoabbreviation": "EMBO Rep"
+        },
+        "printPublicationDate": "2025-06-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "3045-3074",
+      "abstractText": "Defects in mitochondrial oxidative metabolism underlie many genetic disorders with limited treatment options. The incomplete annotation of mitochondrial proteins highlights the need for a comprehensive gene inventory, particularly for Oxidative Phosphorylation (OXPHOS). To address this, we developed a CRISPR/Cas9 loss-of-function library targeting nuclear-encoded mitochondrial genes and conducted galactose-based screenings to identify novel regulators of mitochondrial function. Our study generates a gene catalog essential for mitochondrial metabolism and maps a dynamic network of mitochondrial pathways, focusing on OXPHOS complexes. Computational analysis identifies RTN4IP1 and ECHS1 as key OXPHOS genes linked to mitochondrial diseases in humans. RTN4IP1 is found to be crucial for mitochondrial respiration, with complexome profiling revealing its role as an assembly factor required for the complete assembly of complex I. Furthermore, we discovered that ECHS1 controls oxidative metabolism independently of its canonical function in fatty acid oxidation. Its deletion impairs branched-chain amino acids (BCAA) catabolism, disrupting lipoic acid-dependent enzymes such as pyruvate dehydrogenase (PDH). This deleterious phenotype can be rescued by restricting valine intake or catabolism in ECHS1-deficient cells.",
+      "affiliation": "Departamento de Biolog\u00eda Molecular and Centro de Biolog\u00eda Molecular Severo Ochoa (UAM-CSIC), Madrid, Spain.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Centro de Investigaci\u00f3n Biom\u00e9dica en Red Fragilidad y Envejecimiento Saludable (CIBERFES)",
+            "grantId": "CB16/10/00282",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades (MCIU)",
+            "grantId": "FPU21/06416",
+            "orderIn": 0
+          },
+          {
+            "agency": "'la Caixa' Foundation ('la Caixa')",
+            "grantId": "LCF/PR/H23/52430010",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades (MCIU)",
+            "grantId": "PID2019-110766GA-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "EC | NextGenerationEU",
+            "grantId": "PRTR",
+            "orderIn": 0
+          },
+          {
+            "agency": "&apos;la Caixa&apos; Foundation",
+            "grantId": "LCF/PR/H23/52430010",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades (MCIU)",
+            "grantId": "PID2021-1279880B",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "PID2022-137404OB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "FPI-UAM PhD fellowship",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "FPU21/06416",
+            "orderIn": 0
+          },
+          {
+            "agency": "CRIS Cancer Foundation (CRIS Foundation)",
+            "grantId": "PR_EX_2022-01",
+            "orderIn": 0
+          },
+          {
+            "agency": "Centro de Investigaci\u00f3n Biom\u00e9dica en Red Fragilidad y Envejecimiento Saludable",
+            "grantId": "CB16/10/00282",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades (MCIU)",
+            "grantId": "CEX2020-001041-S",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades (MCIU)",
+            "grantId": "Margarita Salas-UAM postdoctoral fellowship CA4/RSUE/2022-00037",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Research Council",
+            "grantId": "948478",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "CEX2020-001041-S",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "PID2021-1279880B",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades (MCIU)",
+            "grantId": "PID2022-137404OB-I00",
+            "orderIn": 0
+          },
+          {
+            "agency": "EC | NextGenerationEU (NGEU)",
+            "grantId": "PRTR",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "CEX2021-001154-S",
+            "orderIn": 0
+          },
+          {
+            "agency": "CRIS Cancer Foundation",
+            "grantId": "PR_EX_2022-01",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades (MCIU)",
+            "grantId": "CEX2021-001154-S",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Research Council",
+            "grantId": "ERC-2020-STG grant agreement n{degree sign} 948478",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades (MCIU)",
+            "grantId": "FPI-UAM PhD fellowship",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "Margarita Salas-UAM postdoctoral fellowship CA4/RSUE/2022-00037",
+            "orderIn": 0
+          },
+          {
+            "agency": "Ministerio de Ciencia, Innovaci\u00f3n y Universidades",
+            "grantId": "PID2019-110766GA-I00",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondrial Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Amino Acids, Branched-Chain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mitochondrial Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oxidation-Reduction"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Oxidative Phosphorylation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "CRISPR-Cas Systems"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mitochondria",
+          "Oxphos",
+          "Echs1",
+          "Crispr Screening",
+          "Rtn4ip1"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Amino Acids, Branched-Chain",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Mitochondrial Proteins",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1038/s44319-025-00459-9"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s44319-025-00459-9"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12187934"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12187934?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 3,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "Y",
+      "dbCrossReferenceList": {
+        "dbName": [
+          "PRIDE"
+        ]
+      },
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "pxd"
+        ]
+      },
+      "dateOfCompletion": "2025-06-24",
+      "dateOfCreation": "2025-04-29",
+      "dateOfRevision": "2026-08-27",
+      "electronicPublicationDate": "2025-04-29",
+      "firstPublicationDate": "2025-04-29",
+      "firstIndexDate": "2025-04-30",
+      "fullTextReceivedDate": "2025-12-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36293464",
+      "source": "MED",
+      "pmid": "36293464",
+      "pmcid": "PMC9604038",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9604038"
+        ]
+      },
+      "doi": "10.3390/ijms232012610",
+      "title": "Stimulating Mitochondrial Biogenesis with Deoxyribonucleosides Increases Functional Capacity in ECHS1-Deficient Cells.",
+      "authorString": "Burgin HJ, Crameri JJ, Stojanovski D, Sanchez MIGL, Ziemann M, McKenzie M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Burgin HJ",
+            "lastName": "Burgin",
+            "firstName": "Harrison James",
+            "initials": "HJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8575-3551"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Life and Environmental Sciences, Faculty of Science, Engineering and Built Environment, Deakin University, Geelong, VIC 3216, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Crameri JJ",
+            "lastName": "Crameri",
+            "firstName": "Jordan James",
+            "initials": "JJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8550-2231"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Melbourne, VIC 3010, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Stojanovski D",
+            "lastName": "Stojanovski",
+            "firstName": "Diana",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0199-3222"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Pharmacology, Bio21 Molecular Science and Biotechnology Institute, The University of Melbourne, Melbourne, VIC 3010, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sanchez MIGL",
+            "lastName": "Sanchez",
+            "firstName": "M Isabel G Lopez",
+            "initials": "MIGL",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1528-5964"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Centre for Eye Research Australia, Royal Victorian Eye and Ear Hospital, Melbourne, VIC 3002, Australia."
+                },
+                {
+                  "affiliation": "Ophthalmology, Department of Surgery Melbourne, University of Melbourne, Melbourne, VIC 3000, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ziemann M",
+            "lastName": "Ziemann",
+            "firstName": "Mark",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7688-6974"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Life and Environmental Sciences, Faculty of Science, Engineering and Built Environment, Deakin University, Geelong, VIC 3216, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "McKenzie M",
+            "lastName": "McKenzie",
+            "firstName": "Matthew",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7508-1800"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Life and Environmental Sciences, Faculty of Science, Engineering and Built Environment, Deakin University, Geelong, VIC 3216, Australia."
+                },
+                {
+                  "affiliation": "Centre for Innate Immunity and Infectious Diseases, Hudson Institute of Medical Research, Melbourne, VIC 3168, Australia."
+                },
+                {
+                  "affiliation": "Department of Molecular and Translational Science, Monash University, Melbourne, VIC 3168, Australia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7508-1800"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8575-3551"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0199-3222"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1528-5964"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7688-6974"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8550-2231"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "20",
+        "volume": "23",
+        "journalIssueId": 3445469,
+        "dateOfPublication": "2022 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Int J Mol Sci",
+          "title": "International journal of molecular sciences",
+          "essn": "1422-0067",
+          "issn": "1422-0067",
+          "nlmid": "101092791",
+          "isoabbreviation": "Int J Mol Sci"
+        },
+        "printPublicationDate": "2022-10-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "12610",
+      "abstractText": "The lack of effective treatments for mitochondrial disease has seen the development of new approaches, including those that stimulate mitochondrial biogenesis to boost ATP production. Here, we examined the effects of deoxyribonucleosides (dNs) on mitochondrial biogenesis and function in Short chain enoyl-CoA hydratase 1 (ECHS1) 'knockout' (KO) cells, which exhibit combined defects in both oxidative phosphorylation (OXPHOS) and mitochondrial fatty acid \u03b2-oxidation (FAO). DNs treatment increased mitochondrial DNA (mtDNA) copy number and the expression of mtDNA-encoded transcripts in both CONTROL (CON) and ECHS1 KO cells. DNs treatment also altered global nuclear gene expression, with key gene sets including 'respiratory electron transport' and 'formation of ATP by chemiosmotic coupling' increased in both CON and ECHS1 KO cells. Genes involved in OXPHOS complex I biogenesis were also upregulated in both CON and ECHS1 KO cells following dNs treatment, with a corresponding increase in the steady-state levels of holocomplex I in ECHS1 KO cells. Steady-state levels of OXPHOS complex V, and the CIII<sub>2</sub>/CIV and CI/CIII<sub>2</sub>/CIV supercomplexes, were also increased by dNs treatment in ECHS1 KO cells. Importantly, treatment with dNs increased both basal and maximal mitochondrial oxygen consumption in ECHS1 KO cells when metabolizing either glucose or the fatty acid palmitoyl-L-carnitine. These findings highlight the ability of dNs to improve overall mitochondrial respiratory function, via the stimulation mitochondrial biogenesis, in the face of combined defects in OXPHOS and FAO due to ECHS1 deficiency.",
+      "affiliation": "School of Life and Environmental Sciences, Faculty of Science, Engineering and Built Environment, Deakin University, Geelong, VIC 3216, Australia.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Australian Government Research Training Program Scholarship",
+            "orderIn": 0
+          },
+          {
+            "agency": "Deakin University",
+            "orderIn": 0
+          },
+          {
+            "agency": "Australian Government",
+            "grantId": "NA",
+            "orderIn": 0
+          },
+          {
+            "agency": "Deakin University",
+            "grantId": "NA",
+            "orderIn": 0
+          },
+          {
+            "agency": "Australian Mitochondrial Disease Foundation",
+            "grantId": "NA",
+            "orderIn": 0
+          },
+          {
+            "agency": "Australian Mito Foundation",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Enoyl-CoA Hydratase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glucose"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Fatty Acids",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Carnitine"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "DNA, Mitochondrial",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Deoxyribonucleosides"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adenosine Triphosphate"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Organelle Biogenesis"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mitochondria",
+          "Mitochondrial Biogenesis",
+          "Mitochondrial Disease",
+          "Deoxyribonucleosides",
+          "Echs1 Deficiency"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Fatty Acids",
+            "registryNumber": "0"
+          },
+          {
+            "name": "DNA, Mitochondrial",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Deoxyribonucleosides",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Enoyl-CoA Hydratase",
+            "registryNumber": "EC 4.2.1.17"
+          },
+          {
+            "name": "Adenosine Triphosphate",
+            "registryNumber": "8L70Q75FXE"
+          },
+          {
+            "name": "Glucose",
+            "registryNumber": "IY9XDZ35W2"
+          },
+          {
+            "name": "Carnitine",
+            "registryNumber": "S7UI8SM58A"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/1422-0067/23/20/12610/pdf?version=1666314457"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/ijms232012610"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9604038"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9604038?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 5,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "Y",
+      "dbCrossReferenceList": {
+        "dbName": [
+          "EMBL"
+        ]
+      },
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "uniprot",
+          "pdb",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-10-28",
+      "dateOfCreation": "2022-10-27",
+      "dateOfRevision": "2024-09-06",
+      "electronicPublicationDate": "2022-10-20",
+      "firstPublicationDate": "2022-10-20",
+      "firstIndexDate": "2022-10-28",
+      "fullTextReceivedDate": "2022-10-29",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39846587",
+      "source": "MED",
+      "pmid": "39846587",
+      "pmcid": "PMC11755635",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11755635"
+        ]
+      },
+      "doi": "10.3390/ijns11010001",
+      "title": "Newborn Screening by DNA-First: Systematic Evaluation of the Eligibility of Inherited Metabolic Disorders Based on Treatability.",
+      "authorString": "Veldman A, Sikkema-Raddatz B, Derks TGJ, van Karnebeek CDM, Kiewiet MBG, Mulder MF, Nelen MR, Rubio-Gozalbo ME, Sinke RJ, de Sain-van der Velden MG, Visser G, de Vries MC, Westra D, Williams M, Wevers RA, Heiner-Fokkema MR, van Spronsen FJ.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Veldman A",
+            "lastName": "Veldman",
+            "firstName": "Abigail",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7754-9630"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Metabolic Diseases, Beatrix Children's Hospital, University Medical Center Groningen, University of Groningen, 9718 GZ Groningen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sikkema-Raddatz B",
+            "lastName": "Sikkema-Raddatz",
+            "firstName": "Birgit",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Genetics, University Medical Center Groningen, University of Groningen, 9713 GZ Groningen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Derks TGJ",
+            "lastName": "Derks",
+            "firstName": "Terry G J",
+            "initials": "TGJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7259-1095"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Metabolic Diseases, Beatrix Children's Hospital, University Medical Center Groningen, University of Groningen, 9718 GZ Groningen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "van Karnebeek CDM",
+            "lastName": "van Karnebeek",
+            "firstName": "Clara D M",
+            "initials": "CDM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departments of Pediatrics and Human Genetics, Emma Center for Personalized Medicine, Amsterdam Gastroenterology Endocrinology Metabolism, Amsterdam University Medical Center, 1105 AZ Amsterdam, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kiewiet MBG",
+            "lastName": "Kiewiet",
+            "firstName": "M B Gea",
+            "initials": "MBG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Metabolic Diseases, Beatrix Children's Hospital, University Medical Center Groningen, University of Groningen, 9718 GZ Groningen, The Netherlands."
+                },
+                {
+                  "affiliation": "Department of Genetics, University Medical Center Groningen, University of Groningen, 9713 GZ Groningen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mulder MF",
+            "lastName": "Mulder",
+            "firstName": "Margaretha F",
+            "initials": "MF",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departments of Pediatrics and Human Genetics, Emma Center for Personalized Medicine, Amsterdam Gastroenterology Endocrinology Metabolism, Amsterdam University Medical Center, 1105 AZ Amsterdam, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nelen MR",
+            "lastName": "Nelen",
+            "firstName": "Marcel R",
+            "initials": "MR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Human Genetics, Radboud University Medical Center, 6500 HB Nijmegen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rubio-Gozalbo ME",
+            "lastName": "Rubio-Gozalbo",
+            "firstName": "M Estela",
+            "initials": "ME",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Metabolic Diseases, Department of Pediatrics, Maastricht University Medical Center, 6229 HX Maastricht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sinke RJ",
+            "lastName": "Sinke",
+            "firstName": "Richard J",
+            "initials": "RJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0497-4780"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Genetics, University Medical Center Groningen, University of Groningen, 9713 GZ Groningen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "de Sain-van der Velden MG",
+            "lastName": "de Sain-van der Velden",
+            "firstName": "Monique G",
+            "initials": "MG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Genetics, Section Metabolic Diagnostics, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Visser G",
+            "lastName": "Visser",
+            "firstName": "Gepke",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Departments of Pediatrics and Human Genetics, Emma Center for Personalized Medicine, Amsterdam Gastroenterology Endocrinology Metabolism, Amsterdam University Medical Center, 1105 AZ Amsterdam, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "de Vries MC",
+            "lastName": "de Vries",
+            "firstName": "Maaike C",
+            "initials": "MC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4316-5481"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Metabolic Disorders, Department of Pediatrics, Radboud University Medical Center, 6525 GA Nijmegen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Westra D",
+            "lastName": "Westra",
+            "firstName": "Dineke",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5567-1704"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Human Genetics, Radboud University Medical Center, 6500 HB Nijmegen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Williams M",
+            "lastName": "Williams",
+            "firstName": "Monique",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Lysosomal and Metabolic Diseases, Department of Pediatrics, Erasmus University Medical Center, 3015 GD Rotterdam, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wevers RA",
+            "lastName": "Wevers",
+            "firstName": "Ron A",
+            "initials": "RA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2278-9746"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Human Genetics, Radboud University Medical Center, 6500 HB Nijmegen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Heiner-Fokkema MR",
+            "lastName": "Heiner-Fokkema",
+            "firstName": "M Rebecca",
+            "initials": "MR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3477-0770"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Metabolic Diseases, Department of Laboratory Medicine, University Medical Center Groningen, University of Groningen, 9718 GZ Groningen, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "van Spronsen FJ",
+            "lastName": "van Spronsen",
+            "firstName": "Francjan J",
+            "initials": "FJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3773-1929"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Metabolic Diseases, Beatrix Children's Hospital, University Medical Center Groningen, University of Groningen, 9718 GZ Groningen, The Netherlands."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7754-9630"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0497-4780"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3477-0770"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3773-1929"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5567-1704"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7259-1095"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2278-9746"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4316-5481"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "11",
+        "journalIssueId": 3890899,
+        "dateOfPublication": "2024 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Int J Neonatal Screen",
+          "title": "International journal of neonatal screening",
+          "essn": "2409-515X",
+          "issn": "2409-515X",
+          "nlmid": "101665400",
+          "isoabbreviation": "Int J Neonatal Screen"
+        },
+        "printPublicationDate": "2024-12-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "1",
+      "abstractText": "The biomarker-based Dutch Newborn Screening (NBS) panel (as of 2024) comprises 19 inherited metabolic disorders (IMDs). With the use of next-generation sequencing (NGS) as a first-tier screen, NBS could expand to include IMDs that lack a reliable biochemical footprint in dried blood spots, while also reducing secondary findings. To be eligible for inclusion in NBS, an IMD needs to fulfill the Wilson and Jungner criteria, with treatability being one of the most important criteria. In this study, we aimed to identify IMDs eligible for DNA-first NBS when considering only treatability in the context of NBS as a prerequisite. First, three independent reviewers performed a systematic literature review of the 1459 genotypic IMDs and their causative gene(s), as described in the International Classification of Inherited Metabolic Disorders (dated 1 February 2021), applying 16 criteria to exclude non-treatable disorders. Eligible disorders were then discussed in three online meetings with a project group of clinical laboratory geneticists, medical laboratory specialists specialized in IMD, and pediatricians with expertise in IMDs. Based on treatability, we identified 100 genes, causing 95 IMDs, as eligible for NBS, including 42 causal genes for the IMDs in the current biomarker-based NBS. The other 58 genes are primarily associated with treatable defects in amino acid metabolism and fatty acid oxidation. Other IMDs were excluded, most often because of insufficient literature. As the evaluation of treatability was not straightforward, we recommend the development of standardized treatability scores for the inclusion of IMDs in NBS.",
+      "affiliation": "Division of Metabolic Diseases, Beatrix Children's Hospital, University Medical Center Groningen, University of Groningen, 9718 GZ Groningen, The Netherlands.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "ZonMw",
+            "acronym": "ZONMW_",
+            "grantId": "50-54300-98-506",
+            "orderIn": 0
+          },
+          {
+            "agency": "ZonMw",
+            "acronym": "ZONMW_",
+            "grantId": "Grant No. 50-54300-98-506",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Next-generation Sequencing",
+          "Inborn Errors Of Metabolism",
+          "Inherited Metabolic Disease",
+          "Newborn Screening",
+          "Treatability",
+          "Heel Prick",
+          "Genetics-first",
+          "Wilson And Jungner Criteria"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/2409-515X/11/1/1/pdf?version=1735374752"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/ijns11010001"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11755635"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11755635?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 9,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "omim",
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-01-23",
+      "dateOfRevision": "2026-09-24",
+      "electronicPublicationDate": "2024-12-28",
+      "firstPublicationDate": "2024-12-28",
+      "firstIndexDate": "2025-01-24",
+      "fullTextReceivedDate": "2025-12-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "PPR414885",
+      "source": "PPR",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PPR414885"
+        ]
+      },
+      "doi": "10.21203/rs.3.rs-991635/v1",
+      "title": "Screening the Hub Genes and Analyzing the Mechanisms in Discharged COVID-19 Patients Retesting Positive through Bioinformatics Analysis",
+      "authorString": "Fang K, Liang G, Zhuang Z, Fang Y, Dong Y, Liang C, Chen X, Guo X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Fang K",
+            "lastName": "Fang",
+            "firstName": "Ke-Ying",
+            "initials": "K"
+          },
+          {
+            "fullName": "Liang G",
+            "lastName": "Liang",
+            "firstName": "Gui-Ning",
+            "initials": "G"
+          },
+          {
+            "fullName": "Zhuang Z",
+            "lastName": "Zhuang",
+            "firstName": "Zhuo-Qing",
+            "initials": "Z"
+          },
+          {
+            "fullName": "Fang Y",
+            "lastName": "Fang",
+            "firstName": "Yong-Xin",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Dong Y",
+            "lastName": "Dong",
+            "firstName": "Yu-Qian",
+            "initials": "Y"
+          },
+          {
+            "fullName": "Liang C",
+            "lastName": "Liang",
+            "firstName": "Chuang-Jia",
+            "initials": "C"
+          },
+          {
+            "fullName": "Chen X",
+            "lastName": "Chen",
+            "firstName": "Xin-Yan",
+            "initials": "X"
+          },
+          {
+            "fullName": "Guo X",
+            "lastName": "Guo",
+            "firstName": "Xuguang",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1302-5234"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1302-5234"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "pubYear": "2021",
+      "abstractText": "<title>Abstract</title>  <p><bold>Background: </bold>With the worldwide spread of COVID-19, people\u2019s health and social order have been exposed to enormous risks. After encountering patients who test positive again after discharge, our study analyzed the pathogenesis to further assess the risk and possibility of virus reactivation.<bold>Methods: </bold>A separate microarray was acquired from the Integrated Gene Expression System (GEO), and its samples were divided into two groups: a \u201cconvalescent-RTP\u201d group consisting of recovery and \u201cretesting-positive\u201d (RTP) patients (group CR) and a \u201chealth-RTP\u201d group consisting of healthy control and RTP patients (group HR). The enrichment analysis was performed with R software, obtaining the gene ontology (GO) and Kyoto pluripotent stem cells (KEGG) of the genes and genomes. Subsequently, the protein\u2013protein interaction (PPI) networks of each group were established and the hub genes were discovered using the cytoHubba plug-in.<bold>Results: </bold>In this study, 20 differentially expressed genes were identified, and 6622 genes were identified in the group CR, consisting of 5003 up-regulated and 1619 down-regulated genes. Meanwhile, 7335 genes were screened in the group HR, including 4323 up-regulated and 3012 down-regulated ones. The GO and KEGG analysis of the two groups revealed significant enrichment of these differentially expressed genes in pathways associated with immune response and apoptosis. In the PPI network constructed, 10 hub genes in group CR were identified, including TP53BP1, SNRPD1, SNRPD2, SF3B1, SNRNP200, MRPS16, MRPS9, CALM1, PPP2R1A, YWHAZ. Similarly, TP53BP1, RPS15, EFTUD2, MRPL16, MRPL17, MRPS14, RPL35A, MRPL32, MRPS6, POLR2G were selected as hub genes.<bold>Conclusions:</bold> Using the messenger ribonucleic acid (mRNA) expression data from GSE166253, we explore the pathogenesis of retesting positive in COVID-19 from the immune mechanism and molecular level. We found TP53BP1, SNRPD1 and SNRPD2 as hub genes in RTP patients. Hence, their regulatory pathway is vital to the management and prognostic prediction of RTP patients, rendering the further study of these hub genes necessary.</p>",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "Research Square",
+        "yearOfPublication": 2021
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.researchsquare.com/article/rs-991635/latest.pdf"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.21203/rs.3.rs-991635/v1"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/article/PPR/PPR414885"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/api/fulltextRepo?pprId=PPR414885&type=FILE&fileName=EMS137931-pdf.pdf&mimeType=application/pdf"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "35657140",
+            "reference": "Journal of clinical laboratory analysis. \n    2022 Jun;:e24495",
+            "type": "Preprint of",
+            "note": "Link created based on a title-first author match",
+            "orderIn": 10001
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "Y",
+      "nihAuthMan": "N",
+      "manuscriptId": "EMS137931",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "rfam",
+          "go"
+        ]
+      },
+      "dateOfCreation": "2021-11-03",
+      "firstPublicationDate": "2021-11-02",
+      "firstIndexDate": "2021-11-03",
+      "fullTextReceivedDate": "2021-11-23",
+      "versionList": {
+        "version": [
+          {
+            "id": "PPR414885",
+            "source": "PPR",
+            "versionNumber": 1,
+            "firstPublishDate": "2021-11-02",
+            "pubTypeList": {
+              "pubType": [
+                "preprint"
+              ]
+            },
+            "hasEvaluations": "N"
+          }
+        ]
+      },
+      "versionNumber": 1,
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36000239",
+      "source": "MED",
+      "pmid": "36000239",
+      "pmcid": "PMC9427046",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9427046"
+        ]
+      },
+      "doi": "10.1080/21623945.2022.2111053",
+      "title": "Comparative transcriptomic analysis of rabbit interscapular brown adipose tissue whitening under physiological conditions.",
+      "authorString": "Li L, Wan Q, Long Q, Nie T, Zhao S, Mao L, Cheng C, Zou C, Loomes K, Xu A, Lai L, Liu X, Duan Z, Hui X, Wu D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Li L",
+            "lastName": "Li",
+            "firstName": "Lei",
+            "initials": "L",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3776-5309"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Key Laboratory of Regenerative Biology, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                },
+                {
+                  "affiliation": "University of Chinese Academy of Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wan Q",
+            "lastName": "Wan",
+            "firstName": "Qian",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Chinese Academy of Sciences, Beijing, China."
+                },
+                {
+                  "affiliation": "Paul C. Lauterbur Research Center for Biomedical Imaging, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Long Q",
+            "lastName": "Long",
+            "firstName": "Qiaoyun",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Sciences, the Chinese University of Hong Kong, Hong Kong SAR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nie T",
+            "lastName": "Nie",
+            "firstName": "Tao",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2111-8174"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Key Laboratory of Regenerative Biology, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                },
+                {
+                  "affiliation": "China-New Zealand Joint Laboratory on Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao S",
+            "lastName": "Zhao",
+            "firstName": "Shiting",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Key Laboratory of Regenerative Biology, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                },
+                {
+                  "affiliation": "University of Chinese Academy of Sciences, Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mao L",
+            "lastName": "Mao",
+            "firstName": "Liufeng",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Clinical Department of Guangdong Metabolic Disease Research Center of Integrated Chinese and Western Medicine, the First Affiliated Hospital of Guangdong Pharmaceutical University, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cheng C",
+            "lastName": "Cheng",
+            "firstName": "Chuanli",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Paul C. Lauterbur Research Center for Biomedical Imaging, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zou C",
+            "lastName": "Zou",
+            "firstName": "Chao",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Paul C. Lauterbur Research Center for Biomedical Imaging, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Loomes K",
+            "lastName": "Loomes",
+            "firstName": "Kerry",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biological Sciences and Maurice Wilkins Centre, University of Auckland, New Zealand."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu A",
+            "lastName": "Xu",
+            "firstName": "Aimin",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, University of Hong Kong, Hong Kong SAR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lai L",
+            "lastName": "Lai",
+            "firstName": "Liangxue",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Key Laboratory of Regenerative Biology, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                },
+                {
+                  "affiliation": "China-New Zealand Joint Laboratory on Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu X",
+            "lastName": "Liu",
+            "firstName": "Xin",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Paul C. Lauterbur Research Center for Biomedical Imaging, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Duan Z",
+            "lastName": "Duan",
+            "firstName": "Ziyuan",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Key Laboratory of Regenerative Biology, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                },
+                {
+                  "affiliation": "China-New Zealand Joint Laboratory on Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hui X",
+            "lastName": "Hui",
+            "firstName": "Xiaoyan",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7525-5812"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Biomedical Sciences, the Chinese University of Hong Kong, Hong Kong SAR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wu D",
+            "lastName": "Wu",
+            "firstName": "Donghai",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Key Laboratory of Regenerative Biology, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                },
+                {
+                  "affiliation": "China-New Zealand Joint Laboratory on Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7525-5812"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2111-8174"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3776-5309"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "11",
+        "journalIssueId": 3284509,
+        "dateOfPublication": "2022 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Adipocyte",
+          "title": "Adipocyte",
+          "essn": "2162-397X",
+          "issn": "2162-3945",
+          "nlmid": "101567863",
+          "isoabbreviation": "Adipocyte"
+        },
+        "printPublicationDate": "2022-12-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "529-549",
+      "abstractText": "Interscapular brown adipose tissue (iBAT) of both rabbits and humans exhibits a similar whitening phenomenon under physiological conditions. However, a detailed characterization of iBAT whitening in them is still lacking. Here, we chose rabbits as a model to gain a better understanding of the molecular signature changes during the whitening process of iBAT by transcriptomic analysis of rabbit iBAT at day 1, day 14, 1\u00a0month and 4\u00a0months after birth. We applied non-invasive MRI imaging to monitor the whitening process and correlated these changes with analysis of morphological, histological and molecular features. Principal component analysis (PCA) of differentially expressed genes delineated three major phases for the whitening process as Brown, Transition and Whitened BAT phases. RNA-sequencing data revealed that whitening of iBAT was an orchestrated process where multiple types of cells and tissues participated in a variety of physiological processes including neovascularization, formation of new nervous networks and immune regulation. Several key metabolic and signalling pathways contributed to whitening of iBAT, and immune cells and immune regulation appeared to play an overarching role.",
+      "affiliation": "Key Laboratory of Regenerative Biology, Guangdong Provincial Key Laboratory of Stem Cell and Regenerative Medicine, Guangzhou Institutes of Biomedicine and Health, Chinese Academy of Sciences, Guangzhou, China.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "International Partnership Program of the Chinese Academy of Sciences",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China-Excellent Young Scientists Fund",
+            "orderIn": 0
+          },
+          {
+            "agency": "Guangzhou International Collaborative Grant",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adipose Tissue"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Rabbits"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Adipose Tissue, Brown"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Transcriptome"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Rabbit",
+          "Immune cells",
+          "MRI",
+          "Whitening",
+          "Transcriptomic Analysis",
+          "Ibat"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.tandfonline.com/doi/pdf/10.1080/21623945.2022.2111053?needAccess=true"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1080/21623945.2022.2111053"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9427046"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9427046?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 6,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "go"
+        ]
+      },
+      "dateOfCompletion": "2022-08-30",
+      "dateOfCreation": "2022-08-24",
+      "dateOfRevision": "2025-07-28",
+      "firstPublicationDate": "2022-12-01",
+      "firstIndexDate": "2022-08-24",
+      "fullTextReceivedDate": "2022-09-03",
+      "hasEvaluations": "N"
+    }
+  ]
+}

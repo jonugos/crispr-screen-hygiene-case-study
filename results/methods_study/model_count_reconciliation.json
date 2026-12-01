@@ -1,0 +1,20 @@
+{
+  "total_paired_depmap24q4_models": 1103,
+  "sanger_paired_subset_inside_24q4": 252,
+  "broad_only_adherent_suspension_2d": 805,
+  "Exploratory_Broad2D": 567,
+  "Holdout_Broad2D": 238,
+  "Confirm_Sanger_SCORE_all": 252,
+  "Confirm_Sanger_StrictDisjoint": 240,
+  "Confirm_MixedUnknown_2DS_all": 57,
+  "Confirm_MixedUnknown_2DS_Disjoint": 41,
+  "overlap_SangerAll252_and_MixedAll57": 11,
+  "All2D_AdherentSusp_Core_07_07b": 1045,
+  "All2D_Full_Deduplicated_With_41_Mixed2DS": 1086,
+  "dropped_duplicate_donor_or_derivative_models": 17,
+  "sanger_dropped_252_minus_240": 12,
+  "mixed_dropped_57_minus_41": 16,
+  "arithmetic_identity_1045_plus_41_plus_17_eq_1103": true,
+  "why_41_excluded_from_All2D_1045": "src/07 and src/07b defined All2D prior to format reclassification as Exploratory (567) + Holdout (238) + Confirm_Sanger_StrictDisjoint (240) = 1,045 models, keeping the 41 reclassified Mixed/Unknown 2DS cell lines as a separate fourth mutually exclusive cohort so Confirm_MixedUnknown_2DS_Disjoint could be evaluated independently.",
+  "platform_note_on_1045": "In src/07 and src/07b, all 1,045 models were evaluated on DepMap depmap_crispr_effect.parquet (which blends Broad Avana and Sanger KY); all2d_1045_vs_1086_sensitivity.csv verifies both N=1,086 pooled (+41 2DS) and hybrid standalone sanger_crispr_effect.parquet for the 240 Sanger models."
+}

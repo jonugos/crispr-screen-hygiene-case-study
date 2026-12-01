@@ -1,0 +1,119 @@
+{
+  "python_version": "3.13.14",
+  "platform": "Windows-AMD64",
+  "git_head": "NO_COMMITS_ON_MASTER",
+  "git_untracked_or_dirty_count": 12,
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "pyarrow": "26.0.1",
+    "statsmodels": "0.15.0",
+    "scikit-learn": "1.9.1",
+    "lifelines": "0.30.3",
+    "matplotlib": "3.11.2",
+    "nbformat": "5.11.1",
+    "requests": "2.34.2"
+  },
+  "c4_raw_checksum_audit": [
+    {
+      "file": "Model.csv",
+      "url": "https://ndownloader.figshare.com/files/51065297",
+      "bytes_actual": 645696,
+      "sha256_actual": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "CRISPRGeneEffect.csv",
+      "url": "https://ndownloader.figshare.com/files/51064667",
+      "bytes_actual": 428678699,
+      "sha256_actual": "3d8f3ec6dbf2db7ff834b79b508622ec0b226f3518003fe96ecf5a4fcf167e3b",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "CRISPRGeneEffectUncorrected.csv",
+      "url": "https://ndownloader.figshare.com/files/51064880",
+      "bytes_actual": 417714039,
+      "sha256_actual": "fe543b5ba83b70f530326cca31f9438a8d645b7807234d3ed6850f00b1c8a76e",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+      "url": "https://ndownloader.figshare.com/files/51065489",
+      "bytes_actual": 506628654,
+      "sha256_actual": "2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "OmicsCNGene.csv",
+      "url": "https://ndownloader.figshare.com/files/51065324",
+      "bytes_actual": 1394554236,
+      "sha256_actual": "4851d3e939d48837a39a0f01294deb90fa507a85703586a927b77474f999134c",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "CRISPRInferredModelGrowthRate.csv",
+      "url": "https://ndownloader.figshare.com/files/51065027",
+      "bytes_actual": 41408,
+      "sha256_actual": "e47ccea8f90be1c323c120a6ebfb4ea202beec1c413fbed4a9487b0f4003ea9c",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "CRISPRInferredModelEfficacy.csv",
+      "url": "https://ndownloader.figshare.com/files/51064994",
+      "bytes_actual": 41488,
+      "sha256_actual": "bb036b5374b578f1cb316370be91112da9e2f24bd511756261f7e2bd92a58262",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "CRISPRScreenMap.csv",
+      "url": "https://ndownloader.figshare.com/files/51065159",
+      "bytes_actual": 36443,
+      "sha256_actual": "668347965c7d5283da79ef7b6d315951d0cf6c5313551305971e8eec9503b3be",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "AchillesScreenQCReport.csv",
+      "url": "https://ndownloader.figshare.com/files/51063569",
+      "bytes_actual": 327473,
+      "sha256_actual": "e48741c3f67536fa446f997cf7861cc081cd6a88ed41a48e04b2bef541b6033d",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "sanger_gene_effect.csv",
+      "url": "https://ndownloader.figshare.com/files/28340607",
+      "bytes_actual": 113806824,
+      "sha256_actual": "a4dc3a61509ed8a9bbb662bc050de5b098afd5e16b28cc5008251081814600dd",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "sanger_growth_rate.csv",
+      "url": "https://ndownloader.figshare.com/files/28340604",
+      "bytes_actual": 9473,
+      "sha256_actual": "f2983aa8e0bf548eb3ea8de315cd28227518ad6ae725c8696687774babc27ba8",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "ng3d_model_metadata.csv",
+      "url": "https://ndownloader.figshare.com/files/64494438",
+      "bytes_actual": 272338,
+      "sha256_actual": "a000a5ee1ebe2b2488a146b2a413ec4b93472488e6ad31b56126f522d652557c",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "ng3d_organoids_vs_2d_tests.csv",
+      "url": "https://ndownloader.figshare.com/files/64494534",
+      "bytes_actual": 2360446,
+      "sha256_actual": "e20ef98705e0f2e590ba5011c9683c883a3e585b6052adc1b3488502101dc40f",
+      "sha256_matches_manifest": true
+    },
+    {
+      "file": "ng3d_minipool_serum_tests.csv",
+      "url": "https://ndownloader.figshare.com/files/64494498",
+      "bytes_actual": 20125,
+      "sha256_actual": "360c55c4ce19b437bb98abcd1da95f992927819e2031f3d0312c408b5d88716a",
+      "sha256_matches_manifest": true
+    }
+  ],
+  "all_c4_checksums_verified": true
+}

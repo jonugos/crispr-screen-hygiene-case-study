@@ -1,0 +1,119 @@
+{
+  "matrix_conversions": [
+    {
+      "parquet": "depmap_crispr_effect.parquet",
+      "rows": 1178
+    },
+    {
+      "parquet": "depmap_crispr_uncorrected.parquet",
+      "rows": 1178
+    },
+    {
+      "parquet": "depmap_expr_tpm_logp1.parquet",
+      "rows": 1673
+    },
+    {
+      "parquet": "depmap_cn_gene.parquet",
+      "rows": 1929
+    },
+    {
+      "parquet": "depmap_mut_damaging.parquet",
+      "rows": 1929
+    },
+    {
+      "parquet": "depmap_mut_hotspot.parquet",
+      "rows": 1929
+    },
+    {
+      "parquet": "sanger_crispr_effect.parquet",
+      "rows": 318
+    },
+    {
+      "parquet": "prism_extended_matrix.parquet",
+      "rows": 6790
+    },
+    {
+      "parquet": "prism_lfc_collapsed.parquet",
+      "rows": 1490479
+    }
+  ],
+  "covariates_missing_counts": {
+    "ModelID": 0,
+    "PatientID": 0,
+    "CellLineName": 0,
+    "DepmapModelType": 0,
+    "OncotreeLineage": 6,
+    "OncotreePrimaryDisease": 0,
+    "OncotreeSubtype": 0,
+    "Age": 429,
+    "Sex": 23,
+    "PrimaryOrMetastasis": 344,
+    "GrowthPattern": 0,
+    "PatientSubtypeFeatures": 1949,
+    "GrowthRate_Mean": 927,
+    "Cas9Efficacy_Mean": 927,
+    "Partition": 1007,
+    "In_PRISM_Extended": 0
+  },
+  "growth_rate_missing_in_paired": 0,
+  "cas9_efficacy_missing_in_paired": 0,
+  "Exploratory_lineage_distribution": {
+    "Lung": 58,
+    "Lymphoid": 54,
+    "Skin": 47,
+    "CNS/Brain": 36,
+    "Soft Tissue": 29,
+    "Head and Neck": 29,
+    "Myeloid": 26,
+    "Biliary Tract": 24,
+    "Bladder/Urinary Tract": 23,
+    "Ovary/Fallopian Tube": 21,
+    "Kidney": 21,
+    "Bowel": 20,
+    "Bone": 18,
+    "Breast": 18,
+    "Peripheral Nervous System": 17,
+    "Uterus": 17,
+    "Esophagus/Stomach": 17,
+    "Liver": 17,
+    "Pancreas": 16,
+    "Pleura": 14,
+    "Cervix": 13,
+    "Eye": 11,
+    "Thyroid": 8,
+    "Prostate": 5,
+    "Ampulla of Vater": 3,
+    "Testis": 2,
+    "Fibroblast": 1,
+    "Adrenal Gland": 1,
+    "Vulva/Vagina": 1
+  },
+  "Holdout_lineage_distribution": {
+    "Lung": 24,
+    "Lymphoid": 23,
+    "Skin": 21,
+    "CNS/Brain": 15,
+    "Soft Tissue": 13,
+    "Head and Neck": 12,
+    "Biliary Tract": 10,
+    "Myeloid": 10,
+    "Bladder/Urinary Tract": 9,
+    "Ovary/Fallopian Tube": 9,
+    "Kidney": 9,
+    "Bowel": 9,
+    "Breast": 8,
+    "Bone": 8,
+    "Uterus": 8,
+    "Pancreas": 7,
+    "Peripheral Nervous System": 7,
+    "Esophagus/Stomach": 7,
+    "Liver": 7,
+    "Pleura": 6,
+    "Cervix": 5,
+    "Thyroid": 3,
+    "Eye": 3,
+    "Prostate": 2,
+    "Testis": 2,
+    "Vulva/Vagina": 1
+  }
+}

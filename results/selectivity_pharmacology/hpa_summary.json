@@ -1,0 +1,145 @@
+{
+  "PRKAR1A": {
+    "ensembl_id": "ENSG00000108946",
+    "subcellular": {
+      "ensembl_id": "ENSG00000108946",
+      "gene_symbol": "PRKAR1A",
+      "subcellular_locations": [
+        "Cytosol"
+      ],
+      "main_locations": [
+        "Cytosol"
+      ],
+      "additional_locations": null
+    },
+    "tissue_summary_keys": 49
+  },
+  "PRKACA": {
+    "ensembl_id": "ENSG00000072062",
+    "subcellular": {
+      "ensembl_id": "ENSG00000072062",
+      "gene_symbol": "PRKACA",
+      "subcellular_locations": [
+        "Microtubules",
+        "Cytokinetic bridge",
+        "Primary cilium",
+        "Basal body",
+        "Cytosol"
+      ],
+      "main_locations": [
+        "Cytosol"
+      ],
+      "additional_locations": [
+        "Microtubules",
+        "Cytokinetic bridge",
+        "Primary cilium",
+        "Basal body"
+      ]
+    },
+    "tissue_summary_keys": 49
+  },
+  "GNAI2": {
+    "ensembl_id": "ENSG00000114353",
+    "subcellular": {
+      "ensembl_id": "ENSG00000114353",
+      "gene_symbol": "GNAI2",
+      "subcellular_locations": [
+        "Nucleoplasm",
+        "Plasma membrane",
+        "Basal body",
+        "Cytosol"
+      ],
+      "main_locations": [
+        "Nucleoplasm",
+        "Cytosol"
+      ],
+      "additional_locations": [
+        "Plasma membrane",
+        "Basal body"
+      ]
+    },
+    "tissue_summary_keys": 46
+  },
+  "ACSL4": {
+    "ensembl_id": "ENSG00000068366",
+    "subcellular": {
+      "ensembl_id": "ENSG00000068366",
+      "gene_symbol": "ACSL4",
+      "subcellular_locations": [
+        "Golgi apparatus",
+        "Mitochondria"
+      ],
+      "main_locations": [
+        "Golgi apparatus"
+      ],
+      "additional_locations": [
+        "Mitochondria"
+      ]
+    },
+    "tissue_summary_keys": 48
+  },
+  "TUBB": {
+    "ensembl_id": "ENSG00000196230",
+    "subcellular": {
+      "ensembl_id": "ENSG00000196230",
+      "gene_symbol": "TUBB",
+      "subcellular_locations": [
+        "Microtubules",
+        "Cytokinetic bridge",
+        "Mitotic spindle",
+        "Primary cilium",
+        "Primary cilium tip",
+        "Basal body",
+        "Flagellar centriole",
+        "Principal piece",
+        "End piece"
+      ],
+      "main_locations": [
+        "Microtubules"
+      ],
+      "additional_locations": [
+        "Cytokinetic bridge",
+        "Mitotic spindle",
+        "Primary cilium",
+        "Primary cilium tip",
+        "Basal body",
+        "Flagellar centriole",
+        "Principal piece",
+        "End piece"
+      ]
+    },
+    "tissue_summary_keys": 49
+  },
+  "TUBB4B": {
+    "ensembl_id": "ENSG00000188229",
+    "subcellular": {
+      "ensembl_id": "ENSG00000188229",
+      "gene_symbol": "TUBB4B",
+      "subcellular_locations": [
+        "Microtubules",
+        "Cytokinetic bridge",
+        "Mitotic spindle",
+        "Primary cilium",
+        "Primary cilium tip",
+        "Basal body",
+        "Flagellar centriole",
+        "Principal piece",
+        "End piece"
+      ],
+      "main_locations": [
+        "Microtubules"
+      ],
+      "additional_locations": [
+        "Cytokinetic bridge",
+        "Mitotic spindle",
+        "Primary cilium",
+        "Primary cilium tip",
+        "Basal body",
+        "Flagellar centriole",
+        "Principal piece",
+        "End piece"
+      ]
+    },
+    "tissue_summary_keys": 47
+  }
+}

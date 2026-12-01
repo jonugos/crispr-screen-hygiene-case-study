@@ -1,0 +1,32 @@
+[project]
+name = "oncology-grand-challenge"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "jonugos", email = "248502828+jonugos@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "lifelines>=0.30.3",
+    "matplotlib>=3.11.2",
+    "nbformat>=5.11.1",
+    "numpy>=2.5.5",
+    "pandas>=2.3.3",
+    "polite-http>=0.1.4",
+    "pyarrow>=26.0.1",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+    "xenapython>=1.0.14",
+]
+
+[project.scripts]
+oncology-grand-challenge = "oncology_grand_challenge:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

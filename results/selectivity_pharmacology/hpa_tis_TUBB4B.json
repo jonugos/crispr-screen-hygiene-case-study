@@ -1,0 +1,237 @@
+[
+  {
+    "tissue": "Adipose tissue",
+    "organ": "Connective & soft tissue",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Adrenal gland",
+    "organ": "Endocrine tissues",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Appendix",
+    "organ": "Bone marrow & lymphoid tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Bone marrow",
+    "organ": "Bone marrow & lymphoid tissues",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Breast",
+    "organ": "Female tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Caudate",
+    "organ": "Brain",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Cerebellum",
+    "organ": "Brain",
+    "level": "medium"
+  },
+  {
+    "tissue": "Cerebral cortex",
+    "organ": "Brain",
+    "level": "high"
+  },
+  {
+    "tissue": "Cervix",
+    "organ": "Female tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Colon",
+    "organ": "Gastrointestinal tract",
+    "level": "medium"
+  },
+  {
+    "tissue": "Duodenum",
+    "organ": "Gastrointestinal tract",
+    "level": "high"
+  },
+  {
+    "tissue": "Endometrium 1",
+    "organ": "Female tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Endometrium 2",
+    "organ": "Female tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Epididymis",
+    "organ": "Male tissues",
+    "level": "high"
+  },
+  {
+    "tissue": "Esophagus",
+    "organ": "Proximal digestive tract",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Fallopian tube",
+    "organ": "Female tissues",
+    "level": "high"
+  },
+  {
+    "tissue": "Heart muscle",
+    "organ": "Muscle & vascular tissue",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Hippocampus",
+    "organ": "Brain",
+    "level": "high"
+  },
+  {
+    "tissue": "Kidney",
+    "organ": "Kidney & urinary bladder",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Liver",
+    "organ": "Liver & gallbladder",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Lung",
+    "organ": "Respiratory system",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Lymph node",
+    "organ": "Bone marrow & lymphoid tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Nasopharynx",
+    "organ": "Respiratory system",
+    "level": "high"
+  },
+  {
+    "tissue": "Oral mucosa",
+    "organ": "Proximal digestive tract",
+    "level": "low"
+  },
+  {
+    "tissue": "Ovary",
+    "organ": "Female tissues",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Pancreas",
+    "organ": "Pancreas",
+    "level": "high"
+  },
+  {
+    "tissue": "Parathyroid gland",
+    "organ": "Endocrine tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Placenta",
+    "organ": "Female tissues",
+    "level": "high"
+  },
+  {
+    "tissue": "Prostate",
+    "organ": "Male tissues",
+    "level": "high"
+  },
+  {
+    "tissue": "Rectum",
+    "organ": "Gastrointestinal tract",
+    "level": "high"
+  },
+  {
+    "tissue": "Salivary gland",
+    "organ": "Proximal digestive tract",
+    "level": "medium"
+  },
+  {
+    "tissue": "Seminal vesicle",
+    "organ": "Male tissues",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Skeletal muscle",
+    "organ": "Muscle & vascular tissue",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Skin 1",
+    "organ": "Skin",
+    "level": "high"
+  },
+  {
+    "tissue": "Skin 2",
+    "organ": "Skin",
+    "level": "high"
+  },
+  {
+    "tissue": "Small intestine",
+    "organ": "Gastrointestinal tract",
+    "level": "low"
+  },
+  {
+    "tissue": "Smooth muscle",
+    "organ": "Muscle & vascular tissue",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Soft tissue 1",
+    "organ": "Connective & soft tissue",
+    "level": "low"
+  },
+  {
+    "tissue": "Soft tissue 2",
+    "organ": "Connective & soft tissue",
+    "level": "high"
+  },
+  {
+    "tissue": "Spleen",
+    "organ": "Bone marrow & lymphoid tissues",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Stomach 1",
+    "organ": "Gastrointestinal tract",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Stomach 2",
+    "organ": "Gastrointestinal tract",
+    "level": "low"
+  },
+  {
+    "tissue": "Testis",
+    "organ": "Male tissues",
+    "level": "high"
+  },
+  {
+    "tissue": "Thyroid gland",
+    "organ": "Endocrine tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Tonsil",
+    "organ": "Bone marrow & lymphoid tissues",
+    "level": "medium"
+  },
+  {
+    "tissue": "Urinary bladder",
+    "organ": "Kidney & urinary bladder",
+    "level": "not detected"
+  },
+  {
+    "tissue": "Vagina",
+    "organ": "Female tissues",
+    "level": "medium"
+  }
+]

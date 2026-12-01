@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+
+# Virtual environments & locks
+.venv
+.locks/
+
+# Large downloaded raw/processed/external data matrices (tracked via manifests/data_manifest_sha256.*)
+data/raw/
+data/processed/
+data/external/

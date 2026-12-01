@@ -1,0 +1,3012 @@
+{
+  "hitCount": 126,
+  "nextCursorMark": "AoIIQNwfgig1NjQ4MzAwMA==",
+  "results": [
+    {
+      "id": "42213346",
+      "source": "MED",
+      "pmid": "42213346",
+      "pmcid": "PMC13375753",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13375753"
+        ]
+      },
+      "doi": "10.1007/s40257-026-01046-x",
+      "title": "Understanding the Clinical Spectrum of the Cutaneous and Acute Hepatic Porphyrias.",
+      "authorString": "Vu TN, Talasila S, Jeha GM, Nadir U, Mohammad TF, Lim HW, Abraham I, Grove D, Tolkachjov SN.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Vu TN",
+            "lastName": "Vu",
+            "firstName": "Toan N",
+            "initials": "TN",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "University of Wisconsin School of Medicine and Public Health, Madison, WI, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Talasila S",
+            "lastName": "Talasila",
+            "firstName": "Sahithi",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Transitional Year Residency, Orange Park Hospital, Orange Park, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jeha GM",
+            "lastName": "Jeha",
+            "firstName": "George M",
+            "initials": "GM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Dermatology, Baylor University Medical Center, Dallas, TX, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nadir U",
+            "lastName": "Nadir",
+            "firstName": "Umer",
+            "initials": "U",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Dermatology, Baylor University Medical Center, Dallas, TX, USA."
+                },
+                {
+                  "affiliation": "Epiphany Dermatology, Dallas, TX, USA."
+                },
+                {
+                  "affiliation": "Texas A&M College of Medicine, Dallas, TX, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mohammad TF",
+            "lastName": "Mohammad",
+            "firstName": "Tasneem F",
+            "initials": "TF",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1374-1815"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Dermatology, Henry Ford Health, Detroit, MI, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lim HW",
+            "lastName": "Lim",
+            "firstName": "Henry W",
+            "initials": "HW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Dermatology, Henry Ford Health, Detroit, MI, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Abraham I",
+            "lastName": "Abraham",
+            "firstName": "Ivo",
+            "initials": "I",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Health Outcomes and PharmacoEconomic Research, R. Ken Coit College of Pharmacy, University of Arizona, Tucson, AZ, USA."
+                },
+                {
+                  "affiliation": "University of Arizona Cancer Center, Tucson, AZ, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Grove D",
+            "lastName": "Grove",
+            "firstName": "Daniel",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Epiphany Dermatology, Charleston, SC, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tolkachjov SN",
+            "lastName": "Tolkachjov",
+            "firstName": "Stanislav N",
+            "initials": "SN",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0725-1649"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Dermatology, Baylor University Medical Center, Dallas, TX, USA. stan.tolkachjov@gmail.com."
+                },
+                {
+                  "affiliation": "Epiphany Dermatology, Dallas, TX, USA. stan.tolkachjov@gmail.com."
+                },
+                {
+                  "affiliation": "Texas A&M College of Medicine, Dallas, TX, USA. stan.tolkachjov@gmail.com."
+                },
+                {
+                  "affiliation": "Department of Dermatology, The University of Texas at Southwestern Medical Center, Dallas, TX, USA. stan.tolkachjov@gmail.com."
+                },
+                {
+                  "affiliation": ", 1640 FM 544, Suite 100, Lewisville, TX, 75056, USA. stan.tolkachjov@gmail.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1374-1815"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0725-1649"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "4",
+        "volume": "27",
+        "journalIssueId": 4230843,
+        "dateOfPublication": "2026 Jul",
+        "monthOfPublication": 7,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Am J Clin Dermatol",
+          "title": "American journal of clinical dermatology",
+          "essn": "1179-1888",
+          "issn": "1175-0561",
+          "nlmid": "100895290",
+          "isoabbreviation": "Am J Clin Dermatol"
+        },
+        "printPublicationDate": "2026-07-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "745-764",
+      "abstractText": "Porphyrias are rare metabolic disorders caused by inherited or acquired enzymatic defects in the heme biosynthesis pathway, resulting in the accumulation of heme precursors or toxic porphyrin intermediates. The cutaneous porphyrias arise from enzymatic defects in later steps of the heme biosynthesis pathway, which lead to the build-up of photoactive porphyrins in the skin and liver, such as coproporphyrins, protoporphyrins, and uroporphyrins. These photoactive porphyrins generate reactive oxygen species that drive the characteristic cutaneous manifestations, including painful photosensitivity, skin fragility, and blistering. The cutaneous porphyrias encompass both blistering and non-blistering subtypes, which include erythropoietic protoporphyria, X-linked protoporphyria, congenital erythropoietic porphyria, porphyria cutanea tarda, and hepatoerythropoietic porphyria, each distinguished by specific biochemical patterns and clinical features. Acute hepatic porphyrias, which include acute intermittent porphyria, variegate porphyria, hereditary coproporphyria, and aminolevulinic acid dehydratase deficiency porphyria, result in the accumulation of neurotoxic precursors, such as \u03b4-aminolevulinic acid and porphobilinogen. While acute neurovisceral attacks predominate in acute hepatic porphyrias, certain subtypes, such as variegate porphyria and hereditary coproporphyria, may present with blistering photosensitivity, creating a significant diagnostic overlap between cutaneous porphyrias and other photodermatoses. This overlap underscores the importance of awareness of acute hepatic porphyrias among dermatologists, who may be the first clinicians to encounter patients with these disorders. In addition, recent treatment breakthroughs will likely bring patients with porphyrias to pursue care, changing the likely underestimated disease prevalence rates. This narrative review provides a comprehensive overview of the pathobiology, clinical features, diagnostic strategies, and management approaches for the cutaneous and acute hepatic porphyrias.",
+      "affiliation": "University of Wisconsin School of Medicine and Public Health, Madison, WI, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Skin",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Porphyrias, Hepatic",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Porphyria Cutanea Tarda",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protoporphyria, Erythropoietic",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Porphyria, Erythropoietic",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Porphyrins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heme",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BI",
+                  "qualifierName": "biosynthesis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Porphobilinogen Synthase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DF",
+                  "qualifierName": "deficiency"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Porphyrins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Porphobilinogen Synthase",
+            "registryNumber": "EC 4.2.1.24"
+          },
+          {
+            "name": "Heme",
+            "registryNumber": "42VZT0U6YR"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s40257-026-01046-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13375753"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13375753?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-16",
+      "dateOfCreation": "2026-05-29",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-05-29",
+      "firstPublicationDate": "2026-05-29",
+      "firstIndexDate": "2026-05-31",
+      "fullTextReceivedDate": "2026-09-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42324463",
+      "source": "MED",
+      "pmid": "42324463",
+      "pmcid": "PMC13536863",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13536863"
+        ]
+      },
+      "doi": "10.1186/s12964-026-02986-x",
+      "title": "More than a ring: the emerging role of heme in angiogenesis.",
+      "authorString": "De Giorgio F, Munaron L, Tolosano E, Petrillo S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "De Giorgio F",
+            "lastName": "De Giorgio",
+            "firstName": "Francesco",
+            "initials": "F",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6734-6722"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Life Sciences and Systems Biology, University of Turin, Via Accademia Albertina 13, Turin, 10123, Italy."
+                },
+                {
+                  "affiliation": "Molecular Biotechnology Center (MBC) \"Guido Tarone\", University of Turin, Via Nizza, 52, Turin, 10126, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Munaron L",
+            "lastName": "Munaron",
+            "firstName": "Luca",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Life Sciences and Systems Biology, University of Turin, Via Accademia Albertina 13, Turin, 10123, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tolosano E",
+            "lastName": "Tolosano",
+            "firstName": "Emanuela",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Molecular Biotechnology Center (MBC) \"Guido Tarone\", University of Turin, Via Nizza, 52, Turin, 10126, Italy."
+                },
+                {
+                  "affiliation": "Department of Molecular Biotechnology and Health Sciences, University of Turin, Turin, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Petrillo S",
+            "lastName": "Petrillo",
+            "firstName": "Sara",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Life Sciences and Systems Biology, University of Turin, Via Accademia Albertina 13, Turin, 10123, Italy. sara.petrillo@unito.it."
+                },
+                {
+                  "affiliation": "Molecular Biotechnology Center (MBC) \"Guido Tarone\", University of Turin, Via Nizza, 52, Turin, 10126, Italy. sara.petrillo@unito.it."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6734-6722"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "24",
+        "journalIssueId": 4206122,
+        "dateOfPublication": "2026 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Cell Commun Signal",
+          "title": "Cell communication and signaling : CCS",
+          "essn": "1478-811X",
+          "issn": "1478-811X",
+          "nlmid": "101170464",
+          "isoabbreviation": "Cell Commun Signal"
+        },
+        "printPublicationDate": "2026-06-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "470",
+      "abstractText": "Heme is an essential iron-containing porphyrin of vital importance for all cells, including endothelial cell (EC). Indeed, due to its involvement in several biological processes, including gene transcription regulation, energy production, anabolic processes, heme metabolism is critically required in high-energy-demanding processes like angiogenesis. Over the past decade, growing evidence has identified heme metabolism as a central regulator of the angiogenic process. Hence, targeting heme synthesis and homeostasis could offer valuable therapeutic opportunities to modulate pathological neovascularization, as in ocular neovascularization diseases and cancer, and, potentially, to support neo-vascular growth in conditions characterized by insufficient blood supply as ischemia and stroke.The present review summarizes the literature on heme and angiogenesis, emphasizing the novel functions of heme, beyond its more canonical role as cofactor in hemoproteins and addressing how heme homeostasis can orchestrate a plethora of endothelial functions indispensable for angiogenesis.",
+      "affiliation": "Department of Life Sciences and Systems Biology, University of Turin, Via Accademia Albertina 13, Turin, 10123, Italy.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Fondazione AIRC per la ricerca sul cancro ETS",
+            "grantId": "24922",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Endothelial Cells",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neovascularization, Pathologic",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heme",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Homeostasis"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neovascularization, Physiologic"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Angiogenesis"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Metabolism",
+          "Cancer",
+          "Angiogenesis",
+          "Heme",
+          "Porphyrins",
+          "Retinopathies"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Heme",
+            "registryNumber": "42VZT0U6YR"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s12964-026-02986-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13536863"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13536863?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-09-02",
+      "dateOfCreation": "2026-06-21",
+      "dateOfRevision": "2026-09-04",
+      "electronicPublicationDate": "2026-06-22",
+      "firstPublicationDate": "2026-06-22",
+      "firstIndexDate": "2026-06-22",
+      "fullTextReceivedDate": "2026-09-11",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42714178",
+      "source": "MED",
+      "pmid": "42714178",
+      "pmcid": "PMC13564367",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13564367"
+        ]
+      },
+      "doi": "10.1021/acs.chemrev.6c00368",
+      "title": "Milestones in the Elucidation of Heme Biosynthesis.",
+      "authorString": "Dailey HA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Dailey HA Jr",
+            "lastName": "Dailey",
+            "firstName": "Harry A",
+            "initials": "HA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0008-7161-5930"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Microbiology, Department of Biochemistry & Molecular Biology, University of Georgia, Athens, Georgia30602, United States."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0008-7161-5930"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "17",
+        "volume": "126",
+        "journalIssueId": 4260052,
+        "dateOfPublication": "2026 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Chem Rev",
+          "title": "Chemical reviews",
+          "essn": "1520-6890",
+          "issn": "0009-2665",
+          "nlmid": "2985134R",
+          "isoabbreviation": "Chem Rev"
+        },
+        "printPublicationDate": "2026-09-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "10107-10144",
+      "abstractText": "Heme (protoheme IX) is an essential cofactor in biology, serving diverse roles including, but not limited to, one-electron reactions, oxygen transport, catalysis, and signaling. The elucidation of its biosynthetic pathway represents one of the more remarkable scientific accomplishments of the past century. Early 19th-century chemists first isolated, named and characterized porphyrins, while their structural determination by Fischer in the 1920s earned a Nobel Prize. The mid-20th century ushered in isotopic tracer studies which revealed glycine and succinyl-CoA as the starting substrates for the pathway to heme. Identification of porphobilinogen (PBG) as an early pathway intermediate led to the identification of 5-aminolevulinic acid (ALA) as the first committed pathway precursor. Subsequent decades brought the recognition of porphyrinogens as true pathway intermediates, the sequence of decarboxylation and oxidation steps, the identification of the glutamate-based pathway to ALA in plants and most bacteria, the characterization of all pathway enzymes, the discovery of alternate bacterial pathways, and identification of multiprotein complexes. This review traces the historical progression of discoveries, highlighting both the breakthroughs and missteps that shape the current view of heme biosynthesis, and underscores the interplay of chemistry, physiology, and molecular biology in unraveling this ancient metabolic pathway.",
+      "affiliation": "Department of Microbiology, Department of Biochemistry & Molecular Biology, University of Georgia, Athens, Georgia30602, United States.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Bacteria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heme",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BI",
+                  "qualifierName": "biosynthesis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "History, 20th Century"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Heme",
+            "registryNumber": "42VZT0U6YR"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1021/acs.chemrev.6c00368"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13564367"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13564367?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-09-09",
+      "dateOfCreation": "2026-09-09",
+      "dateOfRevision": "2026-09-13",
+      "firstPublicationDate": "2026-09-01",
+      "firstIndexDate": "2026-09-10",
+      "fullTextReceivedDate": "2026-09-13",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42705539",
+      "source": "MED",
+      "pmid": "42705539",
+      "pmcid": "PMC13676908",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13676908"
+        ]
+      },
+      "doi": "10.1016/j.jbc.2026.113518",
+      "title": "Heme as a versatile signaling molecule: Coordinating mitochondrial metabolism with global cellular responses.",
+      "authorString": "Chitrakar I, Brown BL.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Chitrakar I",
+            "lastName": "Chitrakar",
+            "firstName": "Iva",
+            "initials": "I",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry, Vanderbilt University School of Medicine, Nashville, Tennessee, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Brown BL",
+            "lastName": "Brown",
+            "firstName": "Breann L",
+            "initials": "BL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry, Vanderbilt University School of Medicine, Nashville, Tennessee, USA; Center for Structural Biology, Vanderbilt University School of Medicine, Nashville, Tennessee, USA. Electronic address: breann.brown@vanderbilt.edu."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "302",
+        "journalIssueId": 4276007,
+        "dateOfPublication": "2026 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "J Biol Chem",
+          "title": "The Journal of biological chemistry",
+          "essn": "1083-351X",
+          "issn": "0021-9258",
+          "nlmid": "2985121R",
+          "isoabbreviation": "J Biol Chem"
+        },
+        "printPublicationDate": "2026-10-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "113518",
+      "abstractText": "Heme is an essential iron-containing cofactor that supports diverse biological processes, including oxygen transport, mitochondrial respiration, and xenobiotic metabolism. Beyond these canonical functions, accumulating evidence has established heme as a dynamic signaling molecule that couples mitochondrial metabolism to cellular stress responses, gene expression, and metabolic adaptation. Heme biosynthesis is compartmentalized between mitochondria and the cytosol, requiring tightly coordinated synthesis, trafficking, sensing, and degradation to maintain cellular homeostasis and prevent heme toxicity. In this review, we examine mechanisms by which heme regulates mitochondrial protein quality control, respiratory chain assembly, and metabolic feedback to integrate organellar function with cellular energy demands. We further discuss how heme is trafficked to extramitochondrial compartments, where it modulates cytoplasmic stress signaling, iron homeostasis, transcriptional networks, and metabolic programs through interactions with proteins, including the BACH1 transcription factor, REV-ERB nuclear receptors, and the glycolytic enzyme GAPDH. We also highlight the ongoing discourse surrounding mitochondrial heme trafficking and identify critical unanswered questions regarding the identity of intracellular heme chaperones and mitochondrial heme sensors. Finally, we discuss how dysregulation of heme metabolism contributes to diverse pathologies. Collectively, recent advances establish heme as a central regulator of mitochondrial communication and cellular homeostasis, underscoring the therapeutic potential of targeting heme signaling pathways in human disease.",
+      "affiliation": "Department of Biochemistry, Vanderbilt University School of Medicine, Nashville, Tennessee, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R35 GM163617",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "DP2GM146255",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "DP2 GM146255",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R35GM163617",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mitochondria",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heme",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Signal Transduction"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mitochondria",
+          "Iron",
+          "Oxidative stress",
+          "Heme",
+          "Porphyrin",
+          "Unfolded protein response"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Heme",
+            "registryNumber": "42VZT0U6YR"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.jbc.2026.113518"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13676908"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13676908?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-10-29",
+      "dateOfCreation": "2026-09-07",
+      "dateOfRevision": "2026-10-31",
+      "electronicPublicationDate": "2026-09-07",
+      "firstPublicationDate": "2026-09-07",
+      "firstIndexDate": "2026-09-09",
+      "fullTextReceivedDate": "2026-10-19",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41236019",
+      "source": "MED",
+      "pmid": "41236019",
+      "pmcid": "PMC12614702",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12614702"
+        ]
+      },
+      "doi": "10.1097/hc9.0000000000000822",
+      "title": "Porphyrias: Pathophysiology and clinical management recommendations for hepatologists.",
+      "authorString": "Ricci A, Corradini E, Buzzetti E, Pietrangelo A, Pietrangelo A, Ventura P, Modena Centre of Rare Diseases - Porphyria Working Group.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Ricci A",
+            "lastName": "Ricci",
+            "firstName": "Andrea",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4812-3750"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical and Surgical Science for Children and Adults,-Regional Reference Centre for Diagnosing and Management of Porphyrias, Internal Medicine and Centre for Genomic Medicine and Rare Diseases, European Reference Network on Hepatological Diseases (ERN RARE-LIVER), European Reference Network on Rare Hematological Diseases (ERN EuroBloodNet), Azienda Ospedaliero-Universitaria di Modena-Policlinico, University of Modena and Reggio Emilia, Modena, Italy."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Corradini E",
+            "lastName": "Corradini",
+            "firstName": "Elena",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9477-2164"
+            }
+          },
+          {
+            "fullName": "Buzzetti E",
+            "lastName": "Buzzetti",
+            "firstName": "Elena",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4462-7935"
+            }
+          },
+          {
+            "fullName": "Pietrangelo A",
+            "lastName": "Pietrangelo",
+            "firstName": "Antonello",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7411-935X"
+            }
+          },
+          {
+            "fullName": "Pietrangelo A",
+            "lastName": "Pietrangelo",
+            "firstName": "Antonello",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7411-935"
+            }
+          },
+          {
+            "fullName": "Ventura P",
+            "lastName": "Ventura",
+            "firstName": "Paolo",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1893-1914"
+            }
+          },
+          {
+            "collectiveName": "Modena Centre of Rare Diseases - Porphyria Working Group"
+          }
+        ]
+      },
+      "investigatorList": {
+        "investigator": [
+          {
+            "fullName": "Della Corte V",
+            "lastName": "Della Corte",
+            "firstName": "Virginia",
+            "initials": "V"
+          },
+          {
+            "fullName": "Di Betto G",
+            "lastName": "Di Betto",
+            "firstName": "Giada",
+            "initials": "G"
+          },
+          {
+            "fullName": "Mariani A",
+            "lastName": "Mariani",
+            "firstName": "Alberto",
+            "initials": "A"
+          },
+          {
+            "fullName": "Fabbri FB",
+            "lastName": "Fabbri",
+            "firstName": "Filippo B",
+            "initials": "FB"
+          },
+          {
+            "fullName": "Marcacci M",
+            "lastName": "Marcacci",
+            "firstName": "Matteo",
+            "initials": "M"
+          },
+          {
+            "fullName": "Mancini C",
+            "lastName": "Mancini",
+            "firstName": "Camilla",
+            "initials": "C"
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7411-935"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9477-2164"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4462-7935"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4812-3750"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7411-935X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1893-1914"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "12",
+        "volume": "9",
+        "journalIssueId": 4048682,
+        "dateOfPublication": "2025 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Hepatol Commun",
+          "title": "Hepatology communications",
+          "essn": "2471-254X",
+          "issn": "2471-254X",
+          "nlmid": "101695860",
+          "isoabbreviation": "Hepatol Commun"
+        },
+        "printPublicationDate": "2025-12-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e0822",
+      "abstractText": "In humans, an enzyme dysfunction in heme biosynthesis results in a heterogenous group of diseases collectively known as porphyrias. From a clinical standpoint, porphyrias can be classified as erythropoietic (congenital erythropoietic porphyria-CEP, erythropoietic/X-linked protoporphyria-EPP/XLP) or hepatic (acute hepatic porphyrias-AHPs, porphyria cutanea tarda-PCT), according to the site of organ dysfunction deemed to be responsible for the disease. In terms of total heme production, the liver accounts for the second major heme-synthesizing organ, after the bone marrow. In fact, heme is necessary as a prosthetic group in countless biologic functions, to which hepatic contribution is essential. Furthermore, the pathway of heme biosynthesis is inscribed into a network of fundamental metabolic reactions largely occurring in hepatocytes. Independent of their classification, all porphyrias share some degree of involvement of the liver, either in the pathogenesis, clinical manifestations, or as a preferential target of damage. Crucially, even those types of porphyrias that have been classically defined as erythropoietic do present a hepatic involvement, which can lead to poor clinical outcomes if neglected. Therefore, hepatologists should consider porphyrias as a differential diagnosis for otherwise unexplained presentations of liver disease. At the same time, a multidisciplinary team dealing with the diagnostic workup and clinical management of all types of porphyrias must include an expert in liver diseases. In this review, we aimed to recapitulate the main aspects of liver involvement in porphyrias, while also providing practical tools to recognize and manage these conditions from the hepatologist's perspective.",
+      "affiliation": "Department of Medical and Surgical Science for Children and Adults,-Regional Reference Centre for Diagnosing and Management of Porphyrias, Internal Medicine and Centre for Genomic Medicine and Rare Diseases, European Reference Network on Hepatological Diseases (ERN RARE-LIVER), European Reference Network on Rare Hematological Diseases (ERN EuroBloodNet), Azienda Ospedaliero-Universitaria di Modena-Policlinico, University of Modena and Reggio Emilia, Modena, Italy.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Liver",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Porphyrias, Hepatic",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Porphyrias",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PP",
+                  "qualifierName": "physiopathology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heme",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BI",
+                  "qualifierName": "biosynthesis"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Hepatocellular carcinoma",
+          "Liver damage",
+          "Porphyria",
+          "Acute Intermittent Porphyria",
+          "Iron Overload",
+          "Erythropoietic Protoporphyria",
+          "Porphyria Cutanea Tarda",
+          "Porphyria Variegata"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Heme",
+            "registryNumber": "42VZT0U6YR"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1097/HC9.0000000000000822"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12614702"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12614702?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-11-14",
+      "dateOfCreation": "2025-11-14",
+      "dateOfRevision": "2026-09-15",
+      "electronicPublicationDate": "2025-11-12",
+      "firstPublicationDate": "2025-11-12",
+      "firstIndexDate": "2025-11-15",
+      "fullTextReceivedDate": "2025-12-22",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42650854",
+      "source": "MED",
+      "pmid": "42650854",
+      "pmcid": "PMC13511217",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13511217"
+        ]
+      },
+      "doi": "10.3390/biom16081188",
+      "title": "Oxidation of Uroporphyrinogens During Heme Synthesis: Role of Iron, Susceptibility and Consequences.",
+      "authorString": "Smith AG.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Smith AG",
+            "lastName": "Smith",
+            "firstName": "Andrew G",
+            "initials": "AG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Genetics and Genome Biology, University of Leicester, Leicester LE1 7RH, UK."
+                },
+                {
+                  "affiliation": "Medical Research Council Toxicology Unit, University of Cambridge, Cambridge CB2 1TN, UK."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "8",
+        "volume": "16",
+        "journalIssueId": 4250079,
+        "dateOfPublication": "2026 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Biomolecules",
+          "title": "Biomolecules",
+          "essn": "2218-273X",
+          "issn": "2218-273X",
+          "nlmid": "101596414",
+          "isoabbreviation": "Biomolecules"
+        },
+        "printPublicationDate": "2026-08-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1188",
+      "abstractText": "In the biosynthesis of heme the tetrapyrrole hydroxymethylbilane is converted enzymatically to uroporphyrinogen III whereas conversion to uroporphyrinogen I occurs spontaneously. Both are substrates for uroporphyrinogen decarboxylase (UROD) but only the III isomer is a precursor of heme. These porphyrinogens are easily oxidised to the respective uroporphyrins and trace amounts occur in the urine of healthy humans and animals. Large quantities of uroporphyrins I and III, as well as other oxidation products, occur in the liver and urine of patients with some porphyrias and after poisoning of people and animals by chemicals, such as hexachlorobenzene (HCB) and 2,3,7,8-tetrachorodibenzo-<i>p</i>-dioxin (TCDD). In the acquired disorder sporadic porphyria cutanea tarda (sPCT) and chemical-induced porphyria, hepatic UROD is inhibited, ostensibly by a partially oxidised uroporphyrinogen. The processes leading to oxidation of the uroporphyrinogens are interactions of a variety of external, internal and genetic factors. In some experimental systems, cytochrome P450 1A2 is implicated in the oxidation of uroporphyrinogens and uroporphyria and many patients and in vivo studies demonstrate the influence of iron. The article reviews the present state of knowledge of uroporphyrinogen oxidation, susceptibility and outcomes, and illustrates areas that require further exploration to explain fully the mechanisms of sPCT and the related uroporphyria caused by chemicals of toxic concern.",
+      "affiliation": "Division of Genetics and Genome Biology, University of Leicester, Leicester LE1 7RH, UK.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Porphyrias",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Iron",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heme",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BI",
+                  "qualifierName": "biosynthesis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Uroporphyrinogens",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Uroporphyrinogen Decarboxylase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oxidation-Reduction"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Iron",
+          "Susceptibility",
+          "Porphyria",
+          "Idiopathic Oxidation",
+          "Uroporphyrinogens"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Uroporphyrinogens",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Uroporphyrinogen Decarboxylase",
+            "registryNumber": "EC 4.1.1.37"
+          },
+          {
+            "name": "Heme",
+            "registryNumber": "42VZT0U6YR"
+          },
+          {
+            "name": "Iron",
+            "registryNumber": "E1UOL152H7"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/biom16081188"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13511217"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13511217?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-08-27",
+      "dateOfCreation": "2026-08-27",
+      "dateOfRevision": "2026-08-29",
+      "electronicPublicationDate": "2026-08-14",
+      "firstPublicationDate": "2026-08-14",
+      "firstIndexDate": "2026-08-30",
+      "fullTextReceivedDate": "2026-09-10",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42814003",
+      "source": "MED",
+      "pmid": "42814003",
+      "pmcid": "PMC13695413",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13695413"
+        ]
+      },
+      "doi": "10.1530/joe-25-0187",
+      "title": "TSPO deficiency uncovers a novel role for porphyrins in adipocyte lipid metabolism.",
+      "authorString": "Smith CR, Tu LN, Koganti PP, Selvaraj V.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Smith CR",
+            "lastName": "Smith",
+            "firstName": "Carmen R",
+            "initials": "CR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0007-9696-091X"
+            }
+          },
+          {
+            "fullName": "Tu LN",
+            "lastName": "Tu",
+            "firstName": "Lan N",
+            "initials": "LN",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6362-8554"
+            }
+          },
+          {
+            "fullName": "Koganti PP",
+            "lastName": "Koganti",
+            "firstName": "Prasanthi P",
+            "initials": "PP",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5452-389X"
+            }
+          },
+          {
+            "fullName": "Selvaraj V",
+            "lastName": "Selvaraj",
+            "firstName": "Vimal",
+            "initials": "V",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8728-3765"
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5452-389X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6362-8554"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8728-3765"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0007-9696-091X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "271",
+        "journalIssueId": 4286695,
+        "dateOfPublication": "2026 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "J Endocrinol",
+          "title": "The Journal of endocrinology",
+          "essn": "1479-6805",
+          "issn": "0022-0795",
+          "nlmid": "0375363",
+          "isoabbreviation": "J Endocrinol"
+        },
+        "printPublicationDate": "2026-10-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "e250187",
+      "abstractText": "The translocator protein (TSPO) is a mitochondrial outer membrane protein enriched in lipid-metabolic tissues, including white adipose tissue (WAT), but its physiological role in adipocytes remains poorly defined. Building on prior work that demonstrated a role for TSPO in mitochondrial fatty acid oxidation, we investigated whether TSPO contributes to adipocyte lipid homeostasis under metabolic stress. We employed a combination of in vivo and in vitro approaches using global Tspo knockout (Tspo-/-) mice, primary adipocyte cultures, and pharmacological TSPO-binding drugs to examine TSPO function. Our findings show that Tspo-/- mice exhibited increased gonadal and inguinal WAT mass and adipocyte hypertrophy following high-fat diet feeding in both sexes, with a modest late body weight increase in females, but no differences in feed intake. These changes were accompanied by suppression of key lipolytic genes, reduced circulating NEFA and glycerol levels, and altered expression of fatty acid oxidation genes. Lipidomic profiling showed no genotype-dependent changes, indicating impaired mobilization rather than altered lipid composition. In vitro, primary adipocytes derived from inguinal WAT of Tspo-/- mice exhibited enhanced lipid accumulation during differentiation and reduced expression of lipolytic genes. TSPO-binding drugs phenocopied this response in TSPO-expressing cells. Mechanistically, we identify protoporphyrin IX (PPIX), an endogenous TSPO ligand, as a suppressor of adipogenic and lipolytic programs. PPIX levels increase during adipogenesis, and its accrual inhibits both lipid accumulation and lipolytic programs. Our findings identify TSPO as a regulator of adipocyte lipid metabolism through a previously unrecognized TSPO-PPIX axis that influences lipid mobilization. This mechanism provides new insight into TSPO's role in adipose metabolic adaptation.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Institutes of Health - NIDDK",
+            "grantId": "DK110059",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIDDK NIH HHS",
+            "acronym": "DK",
+            "grantId": "R01 DK110059",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cells, Cultured"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Adipocytes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice, Inbred C57BL"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice, Knockout"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Receptors, GABA",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DF",
+                  "qualifierName": "deficiency"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Lipolysis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Lipid Metabolism",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adipose Tissue, White",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Diet, High-Fat"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mitochondria",
+          "Fat",
+          "Triglyceride",
+          "Adipogenesis",
+          "Lipolysis"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Bzrp protein, mouse",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Receptors, GABA",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1530/JOE-25-0187"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13695413"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13695413?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "41000793",
+            "reference": "bioRxiv. 2025 Sep 17:2025.09.14.676078. doi: 10.1101/2025.09.14.676078.",
+            "type": "Update of",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-10-13",
+      "dateOfCreation": "2026-09-30",
+      "dateOfRevision": "2026-10-26",
+      "firstPublicationDate": "2026-10-01",
+      "firstIndexDate": "2026-10-01",
+      "fullTextReceivedDate": "2026-10-26",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38649187",
+      "source": "MED",
+      "pmid": "38649187",
+      "pmcid": "PMC11035860",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11035860"
+        ]
+      },
+      "doi": "10.26508/lsa.202302547",
+      "title": "Porphyrin overdrive rewires cancer cell metabolism.",
+      "authorString": "Adapa SR, Hunter GA, Amin NE, Marinescu C, Borsky A, Sagatys EM, Sebti SM, Reuther GW, Ferreira GC, Jiang RH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Adapa SR",
+            "lastName": "Adapa",
+            "firstName": "Swamy R",
+            "initials": "SR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3313-2782"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "USF Genomics Program, Center for Global Health and Infectious Diseases, College of Public Health, University of South Florida, Tampa, FL, USA."
+                },
+                {
+                  "affiliation": "Global and Planetary Health, College of Public Health, University of South Florida, Tampa, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hunter GA",
+            "lastName": "Hunter",
+            "firstName": "Gregory A",
+            "initials": "GA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Molecular Medicine, Morsani College of Medicine, University of South Florida, Tampa, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Amin NE",
+            "lastName": "Amin",
+            "firstName": "Narmin E",
+            "initials": "NE",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Molecular Oncology, H. Lee Moffitt Cancer Center and Research Institute, Tampa, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Marinescu C",
+            "lastName": "Marinescu",
+            "firstName": "Christopher",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "USF Genomics Program, Center for Global Health and Infectious Diseases, College of Public Health, University of South Florida, Tampa, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Borsky A",
+            "lastName": "Borsky",
+            "firstName": "Andrew",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Molecular Medicine, Morsani College of Medicine, University of South Florida, Tampa, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sagatys EM",
+            "lastName": "Sagatys",
+            "firstName": "Elizabeth M",
+            "initials": "EM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, H. Lee Moffitt Cancer Center and Research Institute, Tampa, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sebti SM",
+            "lastName": "Sebti",
+            "firstName": "Said M",
+            "initials": "SM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology & Toxicology, Massey Cancer Center, Virginia Commonwealth University, Richmond, VA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Reuther GW",
+            "lastName": "Reuther",
+            "firstName": "Gary W",
+            "initials": "GW",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2317-931X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Molecular Oncology, H. Lee Moffitt Cancer Center and Research Institute, Tampa, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ferreira GC",
+            "lastName": "Ferreira",
+            "firstName": "Gloria C",
+            "initials": "GC",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9279-2217"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Molecular Medicine, Morsani College of Medicine, University of South Florida, Tampa, FL, USA."
+                },
+                {
+                  "affiliation": "Department of Chemistry, College of Arts and Sciences, University of South Florida, Tampa, FL, USA."
+                },
+                {
+                  "affiliation": "Global and Planetary Health, College of Public Health, University of South Florida, Tampa, FL, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jiang RH",
+            "lastName": "Jiang",
+            "firstName": "Rays Hy",
+            "initials": "RH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8982-4169"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "USF Genomics Program, Center for Global Health and Infectious Diseases, College of Public Health, University of South Florida, Tampa, FL, USA jiang2@usf.edu."
+                },
+                {
+                  "affiliation": "Global and Planetary Health, College of Public Health, University of South Florida, Tampa, FL, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8982-4169"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9279-2217"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2317-931X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3313-2782"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "related_data",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "7",
+        "volume": "7",
+        "journalIssueId": 3755581,
+        "dateOfPublication": "2024 Jul",
+        "monthOfPublication": 7,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Life Sci Alliance",
+          "title": "Life science alliance",
+          "essn": "2575-1077",
+          "issn": "2575-1077",
+          "nlmid": "101728869",
+          "isoabbreviation": "Life Sci Alliance"
+        },
+        "printPublicationDate": "2024-07-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "e202302547",
+      "abstractText": "All cancer cells reprogram metabolism to support aberrant growth. Here, we report that cancer cells employ and depend on imbalanced and dynamic heme metabolic pathways, to accumulate heme intermediates, that is, porphyrins. We coined this essential metabolic rewiring \"porphyrin overdrive\" and determined that it is cancer-essential and cancer-specific. Among the major drivers are genes encoding mid-step enzymes governing the production of heme intermediates. CRISPR/Cas9 editing to engineer leukemia cell lines with impaired heme biosynthetic steps confirmed our whole-genome data analyses that porphyrin overdrive is linked to oncogenic states and cellular differentiation. Although porphyrin overdrive is absent in differentiated cells or somatic stem cells, it is present in patient-derived tumor progenitor cells, demonstrated by single-cell RNAseq, and in early embryogenesis. In conclusion, we identified a dependence of cancer cells on non-homeostatic heme metabolism, and we targeted this cancer metabolic vulnerability with a novel \"bait-and-kill\" strategy to eradicate malignant cells.",
+      "affiliation": "USF Genomics Program, Center for Global Health and Infectious Diseases, College of Public Health, University of South Florida, Tampa, FL, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-Print",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Gates Foundation",
+            "grantId": "OPP1023601",
+            "orderIn": 0
+          },
+          {
+            "agency": "ACS IRG",
+            "grantId": "ACS-IRG IRG-14-189-19",
+            "orderIn": 0
+          },
+          {
+            "agency": "Florida Department of Health",
+            "grantId": "BHC 9BC14",
+            "orderIn": 0
+          },
+          {
+            "agency": "Women\u2019s Health Collaborative",
+            "orderIn": 0
+          },
+          {
+            "agency": "Women\u2019s Philanthropy and Leadership USF Tampa",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Porphyrins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heme",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Differentiation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Metabolic Networks and Pathways",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "CRISPR-Cas Systems"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Editing"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Porphyrins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Heme",
+            "registryNumber": "42VZT0U6YR"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.26508/lsa.202302547"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11035860"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11035860?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "38803226",
+            "reference": "Life Sci Alliance. 2024 May 20;7(8):e202402816. doi: 10.26508/lsa.202402816.",
+            "type": "Erratum in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 26,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "Y",
+      "dbCrossReferenceList": {
+        "dbName": [
+          "EMBL"
+        ]
+      },
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2024-04-29",
+      "dateOfCreation": "2024-04-22",
+      "dateOfRevision": "2026-04-08",
+      "electronicPublicationDate": "2024-04-22",
+      "firstPublicationDate": "2024-04-22",
+      "firstIndexDate": "2024-04-23",
+      "fullTextReceivedDate": "2026-10-13",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42197273",
+      "source": "MED",
+      "pmid": "42197273",
+      "pmcid": "PMC13209611",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13209611"
+        ]
+      },
+      "doi": "10.3390/molecules31101719",
+      "title": "The Queen and the Dark Twin: Heme, Protoporphyrin IX, and State Transitions in Liver Metabolism.",
+      "authorString": "Adapa SR, Jiang RHY.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Adapa SR",
+            "lastName": "Adapa",
+            "firstName": "Swamy R",
+            "initials": "SR",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3313-2782"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Global, Environmental, and Genomic Health Sciences, College of Public Health, University of South Florida, Tampa, FL 33612, USA."
+                },
+                {
+                  "affiliation": "Genomics Program, University of South Florida, Tampa, FL 33612, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jiang RHY",
+            "lastName": "Jiang",
+            "firstName": "Rays H Y",
+            "initials": "RHY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8982-4169"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Global, Environmental, and Genomic Health Sciences, College of Public Health, University of South Florida, Tampa, FL 33612, USA."
+                },
+                {
+                  "affiliation": "Genomics Program, University of South Florida, Tampa, FL 33612, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8982-4169"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3313-2782"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "31",
+        "journalIssueId": 4199024,
+        "dateOfPublication": "2026 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Molecules",
+          "title": "Molecules (Basel, Switzerland)",
+          "essn": "1420-3049",
+          "issn": "1420-3049",
+          "nlmid": "100964009",
+          "isoabbreviation": "Molecules"
+        },
+        "printPublicationDate": "2026-05-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1719",
+      "abstractText": "Heme metabolism in the liver has traditionally been described as a linear pathway that supports oxygen utilization, redox balance, and detoxification. Here, we synthesize recent evidence and propose a framework in which heme functions as a system-level regulator, the \"queen\" of metabolism, whereas its upstream intermediate protoporphyrin IX (PPIX) represents a chemically reactive \"dark twin\" that emerges when metabolic flux fails to resolve. In this view, metabolic state is defined not only by end products but also by the behavior of pathway intermediates. This system is spatially organized. Hepatocytes dominate heme synthesis and utilization. In contrast, liver stromal compartments, particularly Kupffer cells, play a central role in heme degradation through heme oxygenase-1 (HMOX1), linking heme turnover to iron recycling and stress adaptation. The metabolic state of the liver therefore reflects not only pathway flux but also the degree of coupling between these cellular compartments. We propose a state model of hepatic heme metabolism. In the resolution state, most evident during inflammation, coordinated hepatocyte-macrophage activity maintains flux and limits intermediate accumulation. In contrast, the expansion state, exemplified in cancer, is defined by impaired flux completion, leading to PPIX accumulation, metabolic heterogeneity, and oxidative stress. This framework reframes liver disease through intermediate behavior rather than pathway presence: porphyrias reflect direct overload, metabolic liver diseases partial expansion, and hepatocellular carcinoma a fully developed expansion state. By focusing on the \"intermediate space,\" this model links biochemistry, spatial organization, and disease pathogenesis, while suggesting new opportunities for diagnosis and therapy based on metabolic state.",
+      "affiliation": "Department of Global, Environmental, and Genomic Health Sciences, College of Public Health, University of South Florida, Tampa, FL 33612, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "University of South Florida",
+            "grantId": "Provost's CREATE Precision Medicine Award",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "R01 AI132711",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Liver",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hepatocytes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Heme",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Protoporphyrins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oxidative Stress"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Hepatocellular carcinoma",
+          "Heme",
+          "Porphyrin",
+          "Metabolic flux",
+          "Cytochrome p450",
+          "Liver Metabolism",
+          "Protoporphyrin Ix (Ppix)",
+          "Ferrochelatase (Fech)",
+          "Aminolevulinate Synthase (Alas1)"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Protoporphyrins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Heme",
+            "registryNumber": "42VZT0U6YR"
+          },
+          {
+            "name": "protoporphyrin IX",
+            "registryNumber": "C2K325S808"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/molecules31101719"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13209611"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13209611?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-17",
+      "dateOfCreation": "2026-05-27",
+      "dateOfRevision": "2026-11-22",
+      "electronicPublicationDate": "2026-05-19",
+      "firstPublicationDate": "2026-05-19",
+      "firstIndexDate": "2026-05-28",
+      "fullTextReceivedDate": "2026-05-27",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42780992",
+      "source": "MED",
+      "pmid": "42780992",
+      "pmcid": "PMC13599583",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13599583"
+        ]
+      },
+      "doi": "10.1016/j.bioactmat.2026.08.021",
+      "title": "A transferrin receptor-targeted liposome for iron metabolism regulation-augmented photodynamic therapy in glioblastoma.",
+      "authorString": "Wen R, He G, Wan Y, Guo X, Xiong S, Wu Y, Wei Y, Li D, Lin J, Huang P.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wen R",
+            "lastName": "Wen",
+            "firstName": "Rong",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "He G",
+            "lastName": "He",
+            "firstName": "Gang",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wan Y",
+            "lastName": "Wan",
+            "firstName": "Yilin",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                },
+                {
+                  "affiliation": "College of Physics and Optoelectronic Engineering, Shenzhen University, Shenzhen, 518060, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guo X",
+            "lastName": "Guo",
+            "firstName": "Xian",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xiong S",
+            "lastName": "Xiong",
+            "firstName": "Shengquan",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wu Y",
+            "lastName": "Wu",
+            "firstName": "Yumeng",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wei Y",
+            "lastName": "Wei",
+            "firstName": "Yishan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li D",
+            "lastName": "Li",
+            "firstName": "Dongdong",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lin J",
+            "lastName": "Lin",
+            "firstName": "Jing",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Huang P",
+            "lastName": "Huang",
+            "firstName": "Peng",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "journalInfo": {
+        "volume": "68",
+        "journalIssueId": 4260018,
+        "dateOfPublication": "2027 Feb",
+        "monthOfPublication": 2,
+        "yearOfPublication": 2027,
+        "journal": {
+          "medlineAbbreviation": "Bioact Mater",
+          "title": "Bioactive materials",
+          "essn": "2452-199X",
+          "issn": "2452-199X",
+          "nlmid": "101685294",
+          "isoabbreviation": "Bioact Mater"
+        },
+        "printPublicationDate": "2027-02-01"
+      },
+      "pubYear": "2027",
+      "pageInfo": "780-793",
+      "abstractText": "The clinical standard treatments for glioblastoma (GBM) present a therapeutic challenge of high recurrence. 5-aminolevulinic acid (5-ALA)-based photodynamic therapy (PDT) offers a promising alternative owing to the selective biosynthesis of protoporphyrin IX (PpIX) in tumor mitochondria with favorable phototoxicity. However, the highly elevated iron metabolism leads to low biosynthetic efficiency and insufficient accumulation of PpIX, thus limiting the PDT efficacy. Here, we developed a transferrin receptor (TfR)-targeted liposome (AD@LST) that co-delivers 5-ALA and the iron chelator deferoxamine (DFO) for tumor-targeted PpIX biosynthesis and augmented PDT in GBM. AD@LST can efficiently penetrate the blood-brain barrier, and achieve tumor-selective delivery through TfR-mediated uptake and glutathione-responsive drug release.\u00a0DFO chelates iron ions to downregulate ferrochelatase expression, while concurrently upregulating coproporphyrinogen oxidase and aminolevulinic acid synthase 1 expression, thereby increasing PpIX above physiological concentration (2.54-fold enhancement) in orthotopic GBM. Furthermore, iron deprivation by AD@LST counteracts heme-mediated antioxidant defenses and reduces mitochondrial oxygen consumption, markedly further improving PDT efficacy. In subcutaneous GBM models, AD@LST enables fluorescence imaging-guided repeated PDT with efficient tumor suppression.\u00a0This liposome demonstrates great potential in clinical translational applicability.",
+      "affiliation": "Guangdong Key Laboratory for Biomedical Measurements and Ultrasound Imaging, Marshall Laboratory of Biomedical Engineering, International Cancer Center, Laboratory of Evolutionary Theranostics (LET), School of Biomedical Engineering, Shenzhen University Medical School, Shenzhen University, Shenzhen, 518055, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Photodynamic Therapy (Pdt)",
+          "Glioblastoma (Gbm)",
+          "Redox Homeostasis Disruption",
+          "Tfr Targeting Liposome",
+          "Iron Metabolism Reprogramming"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.bioactmat.2026.08.021"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13599583"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13599583?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-09-24",
+      "dateOfCreation": "2026-09-24",
+      "dateOfRevision": "2026-09-24",
+      "electronicPublicationDate": "2026-09-16",
+      "firstPublicationDate": "2026-09-16",
+      "firstIndexDate": "2026-09-25",
+      "fullTextReceivedDate": "2026-09-25",
+      "hasEvaluations": "N"
+    }
+  ]
+}

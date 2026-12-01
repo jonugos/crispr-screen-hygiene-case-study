@@ -1,0 +1,19 @@
+{
+  "original_claimed_exploratory_BH_denominator": 251,
+  "original_HMGCS1_FDPS_q_BH_global_saved": 1.463765e-05,
+  "reactome_scan_total_unique_pairs": 76925,
+  "reactome_scan_pairs_passing_med_gt_neg060": 70414,
+  "reactome_scan_truncated_r_ge_014_count": 843,
+  "HMGCS1_FDPS_fast_partial_r_scan": -0.2807315966009873,
+  "HMGCS1_FDPS_fast_p_scan": 2.835307531864046e-11,
+  "HMGCS1_FDPS_Bonferroni_over_nonpan": 1.9964534454867495e-06,
+  "HMGCS1_FDPS_Bonferroni_over_all_76925": 2.1810603188864175e-06,
+  "HMGCS1_FDPS_true_BH_q_over_nonpan": 1.2982558888729425e-07,
+  "HMGCS1_FDPS_true_BH_q_over_all_76925": 1.0806112339840545e-07,
+  "genomewide_expr_genes_tested_against_FDPS": 19193,
+  "HMGCS1_genomewide_rank_negative_with_culture": 10,
+  "HMGCS1_genomewide_partial_r_with_culture": -0.22236825096056342,
+  "HMGCS1_genomewide_p_with_culture": 2.3762110051553935e-07,
+  "HMGCS1_genomewide_BH_q_19193": 0.00011123565322426212,
+  "note_curated_vs_posthoc": "HMGCS1 and FDPS appeared 0 times in results/hypothesis_catalogue_108.csv (10:11:48Z) and l2_curated; surfaced post-hoc from R-HSA-2426168 (SREBP) scan at 10:28:22Z."
+}

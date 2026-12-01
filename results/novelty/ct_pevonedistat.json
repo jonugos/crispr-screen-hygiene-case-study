@@ -1,0 +1,70 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03013998",
+          "briefTitle": "Study of Biomarker-Based Treatment of Acute Myeloid Leukemia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Previously Untreated Relapsed Refractory Acute Myeloid Leukemia"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04090736",
+          "briefTitle": "Study to Compare Azacitidine Plus Pevonedistat Versus Azacitidine in Patients With Acute Myeloid Leukemia Not Eligible for Standard Chemotherapy"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Leukemia, Myeloid, Acute"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03268954",
+          "briefTitle": "Pevonedistat Plus Azacitidine Versus Single-Agent Azacitidine as First-Line Treatment for Participants With Higher-Risk Myelodysplastic Syndromes (HR MDS), Chronic Myelomonocytic Leukemia (CMML), or Low-Blast Acute Myelogenous Leukemia (AML)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Myelodysplastic Syndrome",
+            "Leukemia, Myelomonocytic, Chronic",
+            "Leukemia, Myeloid, Acute"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE3"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: uniprot-database
+Terms URLs: https://www.uniprot.org/help/license and https://www.uniprot.org/help/api_queries
+Notice: Please review the UniProt license and API query guidelines at https://www.uniprot.org/help/license and https://www.uniprot.org/help/api_queries.

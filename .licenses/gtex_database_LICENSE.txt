@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: gtex-database
+Terms URLs: https://gtexportal.org/home/license and https://gtexportal.org/home/documentationPage#gtexApi
+Notice: Please review the GTEx Portal license and API documentation terms at https://gtexportal.org/home/license and https://gtexportal.org/home/documentationPage#gtexApi.

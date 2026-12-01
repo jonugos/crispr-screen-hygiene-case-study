@@ -1,0 +1,170 @@
+{
+  "n_patients": 9573,
+  "cancer_types": 33,
+  "C1_TCGA": {
+    "N": 9573,
+    "RNA_PRKAR1A_vs_PKA_Flux_beta_adj": 0.11591638145396387,
+    "RNA_PRKAR1A_vs_PKA_Flux_p_adj": 4.05979929046413e-18,
+    "PRKAR1A_deep_loss_rate_PKA_Q4": 0.019632414369256473,
+    "PRKAR1A_deep_loss_rate_PKA_Q1": 0.012949039264828738,
+    "PRKAR1A_deep_loss_Fisher_p": 0.08618722062628914,
+    "PRKAR1A_mut_rate_PKA_Q4": 0.005430242272347535,
+    "PRKAR1A_mut_rate_PKA_Q1": 0.005430242272347535,
+    "PRKAR1A_mut_Fisher_p": 1.0
+  },
+  "C2_TCGA": {
+    "N": 9573,
+    "CNA_HLA_A_vs_TUBB_Pearson_r": 0.925808566507725,
+    "CNA_HLA_A_vs_TUBB_p": 0.0,
+    "Loss_6p21_prevalence_pct": 4.794735192729552,
+    "RNA_TUBB_vs_6p21CNA_beta_adj": 1.1880311240213142,
+    "RNA_TUBB_vs_6p21CNA_p_adj": 0.0,
+    "RNA_TUBB4B_TUBB2C_vs_6p21CNA_beta_adj": -0.5348897289158493,
+    "RNA_TUBB4B_TUBB2C_vs_6p21CNA_p_adj": 8.150058455116552e-46,
+    "TUBB4B_minus_TUBB_vs_6p21CNA_beta_adj": -1.722920852937162,
+    "TUBB4B_minus_TUBB_vs_6p21CNA_p_adj": 0.0,
+    "Top_6p21_loss_cancers": {
+      "KICH": 76.9,
+      "ACC": 25.0,
+      "SARC": 13.6,
+      "OV": 11.2,
+      "CHOL": 11.1,
+      "PAAD": 9.1,
+      "LUSC": 8.1,
+      "KIRC": 7.9
+    },
+    "Immune_Subtype_6p21_loss_pct": {
+      "Lymphocyte Depleted (Immune C4)": 7.1,
+      "TGF-beta Dominant (Immune C6)": 6.2,
+      "Wound Healing (Immune C1)": 5.1,
+      "IFN-gamma Dominant (Immune C2)": 4.5,
+      "Immunologically Quiet (Immune C5)": 4.2,
+      "Inflammatory (Immune C3)": 3.9
+    }
+  },
+  "Cox_OS_PH_min_p": 0.11059699254312572,
+  "Cox_DSS_PH_min_p": 0.0011583132884707642,
+  "Cox_PFI_PH_min_p": 0.0005015651024743271,
+  "Cox_Summary": [
+    {
+      "Endpoint": "OS",
+      "N": 8394,
+      "Events": 2652,
+      "Variable": "PKA_Flux_z",
+      "HR": 1.0552247794703713,
+      "CI_low": 0.9961779274326417,
+      "CI_high": 1.1177715391446323,
+      "p_value": 0.06730639935432546
+    },
+    {
+      "Endpoint": "OS",
+      "N": 8394,
+      "Events": 2652,
+      "Variable": "PRKAR1A_low_q10",
+      "HR": 1.1494076198886676,
+      "CI_low": 1.0049086616619125,
+      "CI_high": 1.3146845350832592,
+      "p_value": 0.04221456066892386
+    },
+    {
+      "Endpoint": "OS",
+      "N": 8394,
+      "Events": 2652,
+      "Variable": "PKA_x_PRKAR1A_low",
+      "HR": 0.977827423158891,
+      "CI_low": 0.8736010677176893,
+      "CI_high": 1.094488668585903,
+      "p_value": 0.6966033206736573
+    },
+    {
+      "Endpoint": "OS",
+      "N": 8394,
+      "Events": 2652,
+      "Variable": "Loss_6p21",
+      "HR": 1.048991817858888,
+      "CI_low": 0.8827704360886214,
+      "CI_high": 1.2465118777770519,
+      "p_value": 0.5868664289425531
+    },
+    {
+      "Endpoint": "DSS",
+      "N": 7464,
+      "Events": 1705,
+      "Variable": "PKA_Flux_z",
+      "HR": 1.0240617276419905,
+      "CI_low": 0.9525018053636632,
+      "CI_high": 1.1009978313066882,
+      "p_value": 0.5200206985388015
+    },
+    {
+      "Endpoint": "DSS",
+      "N": 7464,
+      "Events": 1705,
+      "Variable": "PRKAR1A_low_q10",
+      "HR": 1.1845483648509083,
+      "CI_low": 1.0077402175957464,
+      "CI_high": 1.3923775236623874,
+      "p_value": 0.04002894560216924
+    },
+    {
+      "Endpoint": "DSS",
+      "N": 7464,
+      "Events": 1705,
+      "Variable": "PKA_x_PRKAR1A_low",
+      "HR": 1.0303872707719193,
+      "CI_low": 0.8985047420909376,
+      "CI_high": 1.181627517399736,
+      "p_value": 0.6683696857870728
+    },
+    {
+      "Endpoint": "DSS",
+      "N": 7464,
+      "Events": 1705,
+      "Variable": "Loss_6p21",
+      "HR": 1.0042215878358198,
+      "CI_low": 0.8153164564282219,
+      "CI_high": 1.2368951828758743,
+      "p_value": 0.9683950616326626
+    },
+    {
+      "Endpoint": "PFI",
+      "N": 9258,
+      "Events": 2954,
+      "Variable": "PKA_Flux_z",
+      "HR": 1.0012977369686864,
+      "CI_low": 0.9480367558296343,
+      "CI_high": 1.0575509355449328,
+      "p_value": 0.9629083826932793
+    },
+    {
+      "Endpoint": "PFI",
+      "N": 9258,
+      "Events": 2954,
+      "Variable": "PRKAR1A_low_q10",
+      "HR": 1.074277995169511,
+      "CI_low": 0.9450171953006934,
+      "CI_high": 1.2212192716114665,
+      "p_value": 0.27334914073329175
+    },
+    {
+      "Endpoint": "PFI",
+      "N": 9258,
+      "Events": 2954,
+      "Variable": "PKA_x_PRKAR1A_low",
+      "HR": 1.0128903384993004,
+      "CI_low": 0.9131275709883214,
+      "CI_high": 1.1235525795314627,
+      "p_value": 0.8086999027363244
+    },
+    {
+      "Endpoint": "PFI",
+      "N": 9258,
+      "Events": 2954,
+      "Variable": "Loss_6p21",
+      "HR": 1.0379194527435351,
+      "CI_low": 0.8825906016964692,
+      "CI_high": 1.2205849329380518,
+      "p_value": 0.6527287105597444
+    }
+  ]
+}

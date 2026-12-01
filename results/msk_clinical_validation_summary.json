@@ -1,0 +1,157 @@
+{
+  "msk_impact_50k_2026": {
+    "total_samples": 54331,
+    "facets_qc_pass_samples": 47806,
+    "hla_loh_evaluable_samples": 29799,
+    "overall_hla_loh_rate_pct": 25.35,
+    "hla_loh_metastasis_pct": 28.6,
+    "hla_loh_primary_pct": 23.74,
+    "hla_loh_met_vs_pri_fisher_p": 1.7285118379045558e-19,
+    "hla_loh_WGD_pct": 39.19,
+    "hla_loh_diploid_pct": 19.91,
+    "hla_loh_WGD_fisher_p": 4.4676651316430775e-247,
+    "top_10_hla_loh_cancers": [
+      {
+        "CANCER_TYPE": "Adrenocortical Carcinoma",
+        "N": 64,
+        "HLA_LOH_pct": 60.9375,
+        "WGD_pct": 56.25
+      },
+      {
+        "CANCER_TYPE": "Anal Cancer",
+        "N": 91,
+        "HLA_LOH_pct": 50.54945054945055,
+        "WGD_pct": 9.89010989010989
+      },
+      {
+        "CANCER_TYPE": "Cervical Cancer",
+        "N": 241,
+        "HLA_LOH_pct": 40.24896265560166,
+        "WGD_pct": 19.502074688796682
+      },
+      {
+        "CANCER_TYPE": "Germ Cell Tumor",
+        "N": 364,
+        "HLA_LOH_pct": 39.285714285714285,
+        "WGD_pct": 71.7032967032967
+      },
+      {
+        "CANCER_TYPE": "Esophagogastric Cancer",
+        "N": 1025,
+        "HLA_LOH_pct": 37.951219512195124,
+        "WGD_pct": 43.21951219512195
+      },
+      {
+        "CANCER_TYPE": "Head and Neck Cancer",
+        "N": 295,
+        "HLA_LOH_pct": 37.6271186440678,
+        "WGD_pct": 18.305084745762713
+      },
+      {
+        "CANCER_TYPE": "Ovarian Cancer",
+        "N": 1494,
+        "HLA_LOH_pct": 37.34939759036144,
+        "WGD_pct": 49.26372155287818
+      },
+      {
+        "CANCER_TYPE": "Uterine Sarcoma",
+        "N": 205,
+        "HLA_LOH_pct": 33.170731707317074,
+        "WGD_pct": 28.292682926829265
+      },
+      {
+        "CANCER_TYPE": "Pancreatic Cancer",
+        "N": 2176,
+        "HLA_LOH_pct": 32.8125,
+        "WGD_pct": 19.806985294117645
+      },
+      {
+        "CANCER_TYPE": "Colorectal Cancer",
+        "N": 2859,
+        "HLA_LOH_pct": 30.779993004547045,
+        "WGD_pct": 38.99965022735222
+      }
+    ],
+    "cox_survival_N": 26667,
+    "cox_survival_events": 9959,
+    "cox_survival": {
+      "Any_HLA_I_LOH": {
+        "HR": 1.049051395742199,
+        "CI_low": 1.0026661573839943,
+        "CI_high": 1.097582503213171,
+        "p": 0.03795321863590847
+      },
+      "WGD_bin": {
+        "HR": 1.2177026538622673,
+        "CI_low": 1.1649803579256988,
+        "CI_high": 1.27281094752825,
+        "p": 2.736036436686682e-18
+      },
+      "Is_Met": {
+        "HR": 1.9250505266667353,
+        "CI_low": 1.8454289209727515,
+        "CI_high": 2.008107431342566,
+        "p": 7.476817097889404e-203
+      }
+    },
+    "pka_pathway_mutation_counts": {
+      "PRKAR1A": 275,
+      "PRKACA": 0,
+      "GNAI2": 0
+    }
+  },
+  "msk_chord_2024": {
+    "total_samples": 25040,
+    "unique_patients": 24950,
+    "organotropism": [
+      {
+        "Met_Site": "CNS_BRAIN",
+        "Feature": "PRKAR1A_altered",
+        "N": 24781,
+        "Rate_Altered_pct": 20.17,
+        "Rate_WT_pct": 23.17,
+        "Fisher_p": 0.5134021046384566
+      },
+      {
+        "Met_Site": "LIVER",
+        "Feature": "PRKAR1A_altered",
+        "N": 24781,
+        "Rate_Altered_pct": 40.34,
+        "Rate_WT_pct": 41.64,
+        "Fisher_p": 0.8522145417753815
+      },
+      {
+        "Met_Site": "LUNG",
+        "Feature": "PRKAR1A_altered",
+        "N": 24781,
+        "Rate_Altered_pct": 46.22,
+        "Rate_WT_pct": 58.52,
+        "Fisher_p": 0.008749926026934304
+      },
+      {
+        "Met_Site": "BONE",
+        "Feature": "PRKAR1A_altered",
+        "N": 24781,
+        "Rate_Altered_pct": 35.29,
+        "Rate_WT_pct": 42.0,
+        "Fisher_p": 0.1623024660321796
+      }
+    ],
+    "cox_survival_N": 24778,
+    "cox_survival_events": 11235,
+    "cox_survival": {
+      "PDL1_treated": {
+        "HR": 0.9692735530948566,
+        "CI_low": 0.9114843606777812,
+        "CI_high": 1.0307266490349005,
+        "p": 0.31971833235170444
+      },
+      "PRKAR1A_altered": {
+        "HR": 0.7370912627960013,
+        "CI_low": 0.5603623243918804,
+        "CI_high": 0.9695575630995729,
+        "p": 0.029183161962795565
+      }
+    }
+  }
+}

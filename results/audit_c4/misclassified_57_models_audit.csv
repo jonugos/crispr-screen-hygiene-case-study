@@ -1,0 +1,58 @@
+ModelID,PatientID,CellLineName,OncotreeLineage,DepmapModelType,GrowthPattern,ModelType,IsNextGen,IsTraditional2D,IsAdherent2D,ScreenIDs,Libraries,ScreenTypes,OnboardedMedia,SerumFreeMedia,PlateCoating,Overlap_Confirm_Sanger_Disjoint,Overlap_Exploratory_Patient
+ACH-000005,PT-q4K2cp,HEL 92.1.7,Myeloid,AML,Mixed,Cell Line,False,True,False,SC-000005.AV01,Avana,2DS,MF-001-001,False,,False,True
+ACH-000017,PT-8CE6ah,SK-BR-3,Breast,BRCA,Mixed,Cell Line,False,True,False,SC-000017.AV01,Avana,2DS,MF-023-001,False,,False,False
+ACH-000025,PT-nrgozM,CH-157MN,CNS/Brain,MNG,Mixed,Cell Line,False,True,False,SC-000025.AV01|SC-000025.CD01,Avana|Humagne-CD,2DS,MF-002-001,False,,False,False
+ACH-000026,PT-AR7W9o,253J-BV,Bladder/Urinary Tract,BLCA,Mixed,Cell Line,False,True,False,SC-000026.AV01,Avana,2DS,MF-002-001,False,,False,True
+ACH-000041,PT-3yDaRJ,RD-ES,Bone,ES,Mixed,Cell Line,False,True,False,SC-000041.AV01,Avana,2DS,MF-001-017,False,,False,False
+ACH-000055,PT-xKYZGz,D283 Med,CNS/Brain,MBL,Mixed,Cell Line,False,True,False,SC-000055.AV01,Avana,2DS,MF-006-001,False,,False,False
+ACH-000078,PT-Vot01h,MHH-NB-11,Peripheral Nervous System,NBL,Mixed,Cell Line,False,True,False,SC-000078.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000087,PT-VA04Md,SK-ES-1,Bone,ES,Mixed,Cell Line,False,True,False,SC-000087.AV01|SC-000087.CD01,Avana|Humagne-CD,2DS,MF-023-002,False,,False,False
+ACH-000095,PT-nsjOrX,D341 Med,CNS/Brain,MBL,Mixed,Cell Line,False,True,False,SC-000095.AV01,Avana,2DS,MF-015-009,False,,False,False
+ACH-000111,PT-yKJqsn,HCC1187,Breast,IDC,Mixed,Cell Line,False,True,False,SC-000111.AV01|SC-000111.KY01,Avana|KY,2DS,MF-001-001,False,,True,False
+ACH-000167,PT-ghtKEp,KE-97,Lymphoid,PCM,Mixed,Cell Line,False,True,False,SC-000167.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000182,PT-n4Jzz1,SNU-869,Ampulla of Vater,AMPCA,Mixed,Cell Line,False,True,False,SC-000182.AV01,Avana,2DS,MF-001-005,False,,False,False
+ACH-000204,PT-gN5ZVQ,LP-1,Lymphoid,PCM,Mixed,Cell Line,False,True,False,SC-000204.AV01|SC-000204.KY01,Avana|KY,2DS,MF-005-001,False,,True,False
+ACH-000239,PT-dhqDHo,HuG1-N,Esophagus/Stomach,TSTAD,Mixed,Cell Line,False,True,False,SC-000239.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000247,PT-JKf5mS,OCUM-1,Esophagus/Stomach,DSTAD,Mixed,Cell Line,False,True,False,SC-000247.AV01,Avana,2DS,MF-002-001,False,,False,False
+ACH-000253,PT-BLAWlD,COLO 201,Bowel,COAD,Mixed,Cell Line,False,True,False,SC-000253.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000257,PT-7LsK3v,COR-L279,Lung,SCLC,Mixed,Cell Line,False,True,False,SC-000257.AV01,Avana,2DS,MF-001-003,False,,False,False
+ACH-000345,PT-LZIxuV,KP-N-RT-BM-1,Peripheral Nervous System,NBL,Mixed,Cell Line,False,True,False,SC-000345.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000355,PT-TQn0DO,NCI-H82,Lung,SCLC,Mixed,Cell Line,False,True,False,SC-000355.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000448,PT-3icxN1,NCI-H1666,Lung,LUAD,Mixed,Cell Line,False,True,False,SC-000448.AV01,Avana,2DS,MF-001-014,False,,False,False
+ACH-000485,PT-JcZulh,GSU,Esophagus/Stomach,STAD,Mixed,Cell Line,False,True,False,SC-000485.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000491,PT-5GhHA6,NCI-H716,Bowel,COAD,Mixed,Cell Line,False,True,False,SC-000491.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000573,PT-aOGEYV,MDA-MB-436,Breast,BRCNOS,Mixed,Cell Line,False,True,False,SC-000573.AV01|SC-000573.KY01,Avana|KY,2DS,,,,True,False
+ACH-000639,PT-PkJ80f,NCI-H211,Lung,SCLC,Mixed,Cell Line,False,True,False,SC-000639.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000651,PT-IPboWn,SW 620,Bowel,COAD,Mixed,Cell Line,False,True,False,SC-000651.AV01|SC-000651.KY01,Avana|KY,2DS,MF-021-001,False,,True,False
+ACH-000685,PT-rSVcxp,L3.3,Pancreas,PAASC,Mixed,Cell Line,False,True,False,SC-000685.AV01,Avana,2DS,MF-002-026,False,,False,False
+ACH-000722,PT-04KbrE,SNU-C1,Bowel,COAD,Mixed,Cell Line,False,True,False,SC-000722.KY01,KY,2DS,MF-001-001,False,,True,False
+ACH-000763,PT-wvxTew,MM1-S,Lymphoid,PCM,Mixed,Cell Line,False,True,False,SC-000763.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000790,PT-EI5eP1,SHP-77,Lung,SCLC,Mixed,Cell Line,False,True,False,SC-000790.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000793,PT-xOmD9v,KATO III,Esophagus/Stomach,SSRCC,Mixed,Cell Line,False,True,False,SC-000793.AV01|SC-000793.KY01,Avana|KY,2DS,MF-005-004,False,,True,False
+ACH-000817,PT-pWj35D,RPMI 8226,Lymphoid,PCM,Mixed,Cell Line,False,True,False,SC-000817.AV01|SC-000817.KY01,Avana|KY,2DS,MF-001-001,False,,True,False
+ACH-000821,PT-G4TwMh,EJM,Lymphoid,PCM,Mixed,Cell Line,False,True,False,SC-000821.AV01,Avana,2DS,MF-005-001,False,,False,False
+ACH-000871,PT-IG35r8,NCI-H510,Lung,SCLC,Mixed,Cell Line,False,True,False,SC-000871.AV01,Avana,2DS,MF-007-001,False,,False,False
+ACH-000889,PT-xlEnkN,KMM-1,Lymphoid,PCM,Mixed,Cell Line,False,True,False,SC-000889.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000898,PT-lvKDUW,SNU-719,Esophagus/Stomach,TSTAD,Mixed,Cell Line,False,True,False,SC-000898.AV01,Avana,2DS,MF-001-003,False,,False,False
+ACH-000899,PT-j60QIc,WM88,Skin,MEL,Unknown,Cell Line,False,True,False,SC-000899.AV02,Avana,2DS,MF-001-001,False,,False,False
+ACH-000905,PT-nC0LDL,5637,Bladder/Urinary Tract,BLCA,Mixed,Cell Line,False,True,False,SC-000905.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-000919,PT-Iu2j9I,IM95,Esophagus/Stomach,STAD,Mixed,Cell Line,False,True,False,SC-000919.AV02|SC-000919.KY01,Avana|KY,2DS,MF-002-001,False,,True,False
+ACH-000958,PT-EB6qeM,SW48,Bowel,COAD,Mixed,Cell Line,False,True,False,SC-000958.AV01|SC-000958.KY01,Avana|KY,2DS,MF-001-001,False,,True,False
+ACH-000961,PT-P06fLR,Ishikawa (Heraklio) 02 ER-,Uterus,UCEC,Unknown,Cell Line,False,True,False,SC-000961.AV02,Avana,2DS,MF-006-001,False,,False,False
+ACH-000969,PT-ue72rD,KM12,Bowel,COAD,Mixed,Cell Line,False,True,False,SC-000969.AV01|SC-000969.KY01,Avana|KY,2DS,MF-001-001,False,,True,False
+ACH-001028,PT-kX7CzT,CHLA-06,CNS/Brain,ATRT,Mixed,Cell Line,False,True,False,SC-001028.AV01,Avana,2DS,MF-005-005,False,,False,False
+ACH-001038,PT-Wd5HrW,COG-E-352,Bone,ES,Mixed,Cell Line,False,True,False,SC-001038.AV01,Avana,2DS,MF-005-005,False,,False,False
+ACH-001053,PT-HMzBz8,D425,CNS/Brain,MBL,Mixed,Cell Line,False,True,False,SC-001053.AV01,Avana,2DS,MF-002-006,False,,False,False
+ACH-001054,PT-HMzBz8,D458,CNS/Brain,MBL,Mixed,Cell Line,False,True,False,SC-001054.AV01,Avana,2DS,MF-007-021,False,,False,False
+ACH-001300,PT-ZhCETu,CHLA-15,Peripheral Nervous System,NBL,Mixed,Cell Line,False,True,False,SC-001300.AV01,Avana,2DS,MF-005-005,False,,False,False
+ACH-001302,PT-37DeSd,COG-N-305,Peripheral Nervous System,NBL,Mixed,Cell Line,False,True,False,SC-001302.AV01,Avana,2DS,MF-005-005,False,,False,False
+ACH-001430,PT-uuajSv,TC-138,Bone,ES,Mixed,Cell Line,False,True,False,SC-001430.AV01,Avana,2DS,MF-001-003,False,,False,False
+ACH-001460,PT-7da898,C84,Bowel,COAD,Mixed,Cell Line,False,True,False,SC-001460.AV01,Avana,2DS,MF-005-002,False,,False,False
+ACH-001496,PT-YHsN9r,ESO26,Esophagus/Stomach,GEJ,Mixed,Cell Line,False,True,False,SC-001496.AV01|SC-001496.KY01,Avana|KY,2DS,MF-001-003,False,,True,False
+ACH-001709,PT-scpPOF,WSU-NHL,Lymphoid,DLBCLNOS,Mixed,Cell Line,False,True,False,SC-001709.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-001991,PT-WTNLuu,NZOV9,Ovary/Fallopian Tube,EOV,Mixed,Cell Line,False,True,False,SC-001991.AV01,Avana,2DS,MF-003-003,False,,False,False
+ACH-002706,PT-qcon1I,IS076A,Esophagus/Stomach,ESCA,Mixed,Cell Line,False,True,False,SC-002706.AV01,Avana,2DS,MF-001-001,False,,False,True
+ACH-002926,PT-vu5jnE,UPMD1,Eye,UM,Unknown,Cell Line,False,True,False,SC-002926.AV01,Avana,2DS,MF-001-001,False,,False,False
+ACH-002928,PT-M9rUlw,MM100511,Skin,ACRM,Unknown,Cell Line,False,True,False,SC-002928.CD01,Humagne-CD,2DS,MF-001-001,False,,False,False
+ACH-003177,PT-72jDHL,NRH-UPS1,Soft Tissue,MFH,Mixed,Cell Line,False,True,False,SC-003177.CD01,Humagne-CD,2DS,MF-001-003,False,,False,False
+ACH-003180,PT-EMnXLI,NRH-UPS2,Soft Tissue,MFH,Mixed,Cell Line,False,True,False,SC-003180.CD01,Humagne-CD,2DS,MF-001-014,False,,False,False

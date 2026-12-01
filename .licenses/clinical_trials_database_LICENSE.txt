@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: clinical-trials-database
+Terms URL: https://clinicaltrials.gov/
+Notice: Please review the terms at https://clinicaltrials.gov/ regarding ClinicalTrials.gov data usage and attribution.

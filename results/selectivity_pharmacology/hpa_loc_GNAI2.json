@@ -1,0 +1,18 @@
+{
+  "ensembl_id": "ENSG00000114353",
+  "gene_symbol": "GNAI2",
+  "subcellular_locations": [
+    "Nucleoplasm",
+    "Plasma membrane",
+    "Basal body",
+    "Cytosol"
+  ],
+  "main_locations": [
+    "Nucleoplasm",
+    "Cytosol"
+  ],
+  "additional_locations": [
+    "Plasma membrane",
+    "Basal body"
+  ]
+}

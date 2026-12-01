@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: reactome-database
+Terms URLs: https://reactome.org/license and https://reactome.org/cite
+Notice: Please review the Reactome license and citation terms at https://reactome.org/license and https://reactome.org/cite.

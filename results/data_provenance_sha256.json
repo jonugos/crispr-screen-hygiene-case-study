@@ -1,0 +1,134 @@
+[
+  {
+    "file": "Model.csv",
+    "url": "https://ndownloader.figshare.com/files/51065297",
+    "bytes": 645696,
+    "sha256": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa"
+  },
+  {
+    "file": "CRISPRInferredModelGrowthRate.csv",
+    "url": "https://ndownloader.figshare.com/files/51065027",
+    "bytes": 41408,
+    "sha256": "e47ccea8f90be1c323c120a6ebfb4ea202beec1c413fbed4a9487b0f4003ea9c"
+  },
+  {
+    "file": "CRISPRInferredModelEfficacy.csv",
+    "url": "https://ndownloader.figshare.com/files/51064994",
+    "bytes": 41488,
+    "sha256": "bb036b5374b578f1cb316370be91112da9e2f24bd511756261f7e2bd92a58262"
+  },
+  {
+    "file": "CRISPRScreenMap.csv",
+    "url": "https://ndownloader.figshare.com/files/51065159",
+    "bytes": 36443,
+    "sha256": "668347965c7d5283da79ef7b6d315951d0cf6c5313551305971e8eec9503b3be"
+  },
+  {
+    "file": "AchillesScreenQCReport.csv",
+    "url": "https://ndownloader.figshare.com/files/51063569",
+    "bytes": 327473,
+    "sha256": "e48741c3f67536fa446f997cf7861cc081cd6a88ed41a48e04b2bef541b6033d"
+  },
+  {
+    "file": "OmicsSomaticMutationsMatrixHotspot.csv",
+    "url": "https://ndownloader.figshare.com/files/51065750",
+    "bytes": 4210723,
+    "sha256": "6444ce819a28d4228ff7b748e309611c5830c551620d8d2c7f86052e2675e3d8"
+  },
+  {
+    "file": "OmicsSomaticMutationsMatrixDamaging.csv",
+    "url": "https://ndownloader.figshare.com/files/51065747",
+    "bytes": 147655356,
+    "sha256": "1b33be5c3bebf30f52421384e268016afbd5e2257b75d65cfe2c09e21daba0f9"
+  },
+  {
+    "file": "CRISPRGeneEffect.csv",
+    "url": "https://ndownloader.figshare.com/files/51064667",
+    "bytes": 428678699,
+    "sha256": "3d8f3ec6dbf2db7ff834b79b508622ec0b226f3518003fe96ecf5a4fcf167e3b"
+  },
+  {
+    "file": "CRISPRGeneEffectUncorrected.csv",
+    "url": "https://ndownloader.figshare.com/files/51064880",
+    "bytes": 417714039,
+    "sha256": "fe543b5ba83b70f530326cca31f9438a8d645b7807234d3ed6850f00b1c8a76e"
+  },
+  {
+    "file": "OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+    "url": "https://ndownloader.figshare.com/files/51065489",
+    "bytes": 506628654,
+    "sha256": "2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56"
+  },
+  {
+    "file": "OmicsCNGene.csv",
+    "url": "https://ndownloader.figshare.com/files/51065324",
+    "bytes": 1394554236,
+    "sha256": "4851d3e939d48837a39a0f01294deb90fa507a85703586a927b77474f999134c"
+  },
+  {
+    "file": "ng3d_model_metadata.csv",
+    "url": "https://ndownloader.figshare.com/files/64494438",
+    "bytes": 272338,
+    "sha256": "a000a5ee1ebe2b2488a146b2a413ec4b93472488e6ad31b56126f522d652557c"
+  },
+  {
+    "file": "ng3d_organoids_vs_2d_tests.csv",
+    "url": "https://ndownloader.figshare.com/files/64494534",
+    "bytes": 2360446,
+    "sha256": "e20ef98705e0f2e590ba5011c9683c883a3e585b6052adc1b3488502101dc40f"
+  },
+  {
+    "file": "ng3d_minipool_serum_tests.csv",
+    "url": "https://ndownloader.figshare.com/files/64494498",
+    "bytes": 20125,
+    "sha256": "360c55c4ce19b437bb98abcd1da95f992927819e2031f3d0312c408b5d88716a"
+  },
+  {
+    "file": "ng3d_minipool_chronos.csv",
+    "url": "https://ndownloader.figshare.com/files/64494480",
+    "bytes": 231483,
+    "sha256": "c5c7918f80cf020ada112bb853fc5140fac63cef1b17415866108843f3443503"
+  },
+  {
+    "file": "sanger_gene_effect.csv",
+    "url": "https://ndownloader.figshare.com/files/28340607",
+    "bytes": 113806824,
+    "sha256": "a4dc3a61509ed8a9bbb662bc050de5b098afd5e16b28cc5008251081814600dd"
+  },
+  {
+    "file": "sanger_growth_rate.csv",
+    "url": "https://ndownloader.figshare.com/files/28340604",
+    "bytes": 9473,
+    "sha256": "f2983aa8e0bf548eb3ea8de315cd28227518ad6ae725c8696687774babc27ba8"
+  },
+  {
+    "file": "sanger_common_essentials.csv",
+    "url": "https://ndownloader.figshare.com/files/27676611",
+    "bytes": 30096,
+    "sha256": "56188e29b85ab4409a95cc04041df2b63f9b83e875849b9e2829355e9740983b"
+  },
+  {
+    "file": "prism_compounds.csv",
+    "url": "https://ndownloader.figshare.com/files/46630981",
+    "bytes": 719567,
+    "sha256": "7e78f5901c1a97d2baab0789ab89832e716388da4eacaa9f094e7d2f2f5a3463"
+  },
+  {
+    "file": "prism_treatment_meta.csv",
+    "url": "https://ndownloader.figshare.com/files/46631146",
+    "bytes": 1510417,
+    "sha256": "6be6422ba804ad0775e78b457677bdf088707b9354746a03e110ae63f5eb2061"
+  },
+  {
+    "file": "prism_extended_matrix.csv",
+    "url": "https://ndownloader.figshare.com/files/46630984",
+    "bytes": 72456953,
+    "sha256": "3b6554cfc6c765af53088a676edc7bce00ee7d84fe808b93bbfa892de607bc3d"
+  },
+  {
+    "file": "prism_lfc_collapsed.csv",
+    "url": "https://ndownloader.figshare.com/files/46631056",
+    "bytes": 150056831,
+    "sha256": "4e9cb6933d6cccc32f83e89383ddc79c79edccfc07aacddc64b9a680ce5bde31"
+  }
+]

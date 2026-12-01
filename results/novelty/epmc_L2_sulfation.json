@@ -1,0 +1,4855 @@
+{
+  "hitCount": 32,
+  "nextCursorMark": "AoIIP8qnwCg0Njk0ODQ3OA==",
+  "results": [
+    {
+      "id": "42882838",
+      "source": "MED",
+      "pmid": "42882838",
+      "pmcid": "PMC13664127",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13664127"
+        ]
+      },
+      "doi": "10.3390/cancers18193143",
+      "title": "Beyond Sulfation: Integrated Immunohistochemical, Genomic, and Proteomic Profiling Identifies PAPSS1 as a Potential Regulator of Breast Cancer Progression.",
+      "authorString": "Mohammed RAA, Ismaeel A, Alshaikh S, Mubarak A, Sabt S, Selvam S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mohammed RAA",
+            "lastName": "Mohammed",
+            "firstName": "Rabab Ahmed Ahmed",
+            "initials": "RAA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4088-8417"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, College of Medicine and Health Sciences, Arabian Gulf University, Manama 329, Bahrain."
+                },
+                {
+                  "affiliation": "Department of Pathology, Faculty of Medicine, Assiut University, Assiut 71515, Egypt."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ismaeel A",
+            "lastName": "Ismaeel",
+            "firstName": "Amina",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5759-6130"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, College of Medicine and Health Sciences, Arabian Gulf University, Manama 329, Bahrain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Alshaikh S",
+            "lastName": "Alshaikh",
+            "firstName": "Safa",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, Salmaniya Medical Complex, Manama 329, Bahrain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mubarak A",
+            "lastName": "Mubarak",
+            "firstName": "Aalaa",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, Salmaniya Medical Complex, Manama 329, Bahrain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sabt S",
+            "lastName": "Sabt",
+            "firstName": "Sajedah",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncology, Salmaniya Medical Complex, Manama 329, Bahrain."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Selvam S",
+            "lastName": "Selvam",
+            "firstName": "Samvel",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0003-3658-5987"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, College of Medicine and Health Sciences, Arabian Gulf University, Manama 329, Bahrain."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5759-6130"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4088-8417"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0003-3658-5987"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "19",
+        "volume": "18",
+        "journalIssueId": 4289666,
+        "dateOfPublication": "2026 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Cancers (Basel)",
+          "title": "Cancers",
+          "essn": "2072-6694",
+          "issn": "2072-6694",
+          "nlmid": "101526829",
+          "isoabbreviation": "Cancers (Basel)"
+        },
+        "printPublicationDate": "2026-09-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "3143",
+      "abstractText": "<b>Background:</b> PAPSS1 (3'-Phosphoadenosine 5'-Phosphosulfate Synthase 1) plays a central role in the sulfation process that regulates estrogen activity; however, its pattern of expression and association with clinicopathological features in breast carcinoma (BC) are not fully examined. <b>Methods:</b> A total of 150 BC specimens with clinicopathological and 10-year follow-up data were analyzed. PAPSS1 protein expression was assessed using immunohistochemistry (IHC) and correlated with clinicopathological parameters and patient outcome. Transcriptomic and promotor methylation analyses were performed using TCGA-BRCA through UALCAN. Proteomic data was evaluated using the CPTAC dataset, and the gene interaction network was analyzed using STRING. <b>Results:</b> IHC demonstrated significantly higher PAPSS1 expression in invasive carcinomas compared with non-invasive carcinoma and with normal mammary acini (<i>p</i> < 0.0001). High expression was associated with the presence of vascular invasion (VI) (<i>p</i> = 0.003), LN metastasis (<i>p</i> = 0.008), and higher PAPSS1 expression in tumor capillaries (<i>p</i> < 0.001). CPTAC analyses confirmed significantly elevated PAPSS1 in tumors versus normal tissues (<i>p</i> < 0.0001), particularly in stage II and III tumors, triple-negative BC, and basal stromal-related molecular subtypes. The transcriptomic data showed different expression patterns according to tissue type; it is higher in GIT tumors. The opposite was found in lung and pancreatic carcinoma. In BC, transcriptional expression was not different between normal and tumors; it was lower in higher nodal stages and highest in medullary carcinoma and in TP53-mutant tumors. <b>Conclusions:</b> PAPSS1 is overexpressed in BC and is associated with VI, LN metastasis, and tumor progression, suggesting a potential role in BC aggressiveness. Further studies are recommended to explore its mechanistic role.",
+      "affiliation": "Department of Pathology, College of Medicine and Health Sciences, Arabian Gulf University, Manama 329, Bahrain.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Arabian Gulf University",
+            "grantId": "G2-AGU-11-23",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Breast cancer",
+          "Progression",
+          "Clinicopathological Features",
+          "Papss1"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/cancers18193143"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13664127"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13664127?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-10-16",
+      "dateOfCreation": "2026-10-16",
+      "dateOfRevision": "2026-10-20",
+      "electronicPublicationDate": "2026-09-29",
+      "firstPublicationDate": "2026-09-29",
+      "firstIndexDate": "2026-10-19",
+      "fullTextReceivedDate": "2026-10-16",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "43027342",
+      "source": "MED",
+      "pmid": "43027342",
+      "pmcid": "PMC13761403",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13761403"
+        ]
+      },
+      "doi": "10.3390/cells15211985",
+      "title": "Recent Advances in Protein Tyrosine Sulfation and Its Emerging Roles in Human Diseases.",
+      "authorString": "Liu N, Chen X, Zhao H, He B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Liu N",
+            "lastName": "Liu",
+            "firstName": "Ning",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathophysiology, School of Preclinical Medicine, Zunyi Medical University, Zunyi 563000, China."
+                },
+                {
+                  "affiliation": "Research Center of Humanities and Medicine, School of Management, Zunyi Medical University, Zunyi 563000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen X",
+            "lastName": "Chen",
+            "firstName": "Xiaowen",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathophysiology, School of Preclinical Medicine, Zunyi Medical University, Zunyi 563000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao H",
+            "lastName": "Zhao",
+            "firstName": "Hailong",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6651-6910"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathophysiology, School of Preclinical Medicine, Zunyi Medical University, Zunyi 563000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "He B",
+            "lastName": "He",
+            "firstName": "Bo",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4313-4490"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathophysiology, School of Preclinical Medicine, Zunyi Medical University, Zunyi 563000, China."
+                },
+                {
+                  "affiliation": "West China School of Basic Medical Sciences & Forensic Medicine, Sichuan University, Chengdu 610041, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6651-6910"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4313-4490"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "21",
+        "volume": "15",
+        "journalIssueId": 4315215,
+        "dateOfPublication": "2026 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Cells",
+          "title": "Cells",
+          "essn": "2073-4409",
+          "issn": "2073-4409",
+          "nlmid": "101600052",
+          "isoabbreviation": "Cells"
+        },
+        "printPublicationDate": "2026-10-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1985",
+      "abstractText": "Protein tyrosine sulfation (PTS), an important post-translational modification (PTM), has garnered increasing attention in life sciences in recent years. Following classical and emerging PTMs such as phosphorylation, lactylation, acetylation, and palmitoylation, PTS has now emerged as a novel entry point in disease mechanistic studies. As an evolutionarily conserved modification ubiquitously present in organisms, PTS acts as a core molecular switch that modulates fundamental biological processes via specific conjugation of sulfate groups to tyrosine residues of target proteins. Accumulating evidence has revealed that PTS modifies numerous pivotal functional proteins, such as chemokine receptors, histones, and coagulation factors, and participates in multiple physiological and pathological events, including hormonal modulation, gene transcription, hemostasis, inflammatory responses, cancer progression, and viral infection. Consequently, deeper insight into the mechanisms of PTS and its targeted intervention holds promise for novel therapeutic strategies for related diseases. Nevertheless, the molecular regulatory network of PTS remains poorly understood, which is largely attributed to the limitations of current techniques for the efficient preparation and accurate detection of PTS-modified proteins. This review systematically summarizes the latest advances in the biological functions and regulatory mechanisms of PTS, aiming to provide a theoretical reference for subsequent fundamental research and offer potential therapeutic targets for the clinical treatment of PTS-related diseases.",
+      "affiliation": "Department of Pathophysiology, School of Preclinical Medicine, Zunyi Medical University, Zunyi 563000, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Science and Technology Fund of Guizhou Provincial Health Commission",
+            "grantId": "2026GZWJKJXM1379",
+            "orderIn": 0
+          },
+          {
+            "agency": "Doctoral Research Startup Fund Project of Zunyi Medical University",
+            "grantId": "ZMUDRF2025-02",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "82560390, and 82060503",
+            "orderIn": 0
+          },
+          {
+            "agency": "Guizhou Provincial Basic Research Program (Natural Science)",
+            "grantId": "QKHJC-QN [2025] 164, QKHJC-MS [2026] 902, and QKHJC-MS [2026] 900",
+            "orderIn": 0
+          },
+          {
+            "agency": "Xinjiang Second Medical College Research Project",
+            "grantId": "ZR202651",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Disease"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Tyrosine",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Protein Processing, Post-Translational"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Biological functions",
+          "Post-translational modification",
+          "Therapeutic Targets",
+          "Regulatory Mechanisms",
+          "Protein Tyrosine Sulfation"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Tyrosine",
+            "registryNumber": "42HK56048U"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/cells15211985"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13761403"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13761403?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-11-14",
+      "dateOfCreation": "2026-11-14",
+      "dateOfRevision": "2026-11-14",
+      "electronicPublicationDate": "2026-10-30",
+      "firstPublicationDate": "2026-10-30",
+      "firstIndexDate": "2026-11-14",
+      "fullTextReceivedDate": "2026-11-20",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40890110",
+      "source": "MED",
+      "pmid": "40890110",
+      "pmcid": "PMC12402223",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12402223"
+        ]
+      },
+      "doi": "10.1038/s41392-025-02373-x",
+      "title": "\"Good\" fats, bad news: HDL-delivered vitamin E shields tumors from ferroptosis.",
+      "authorString": "Choi DW, Lee EW.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Choi DW",
+            "lastName": "Choi",
+            "firstName": "Dong Wook",
+            "initials": "DW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biotechnology, College of Life Sciences and Biotechnology, Korea University, Seoul, Republic of Korea. dongwook_choi@korea.ac.kr."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lee EW",
+            "lastName": "Lee",
+            "firstName": "Eun-Woo",
+            "initials": "EW",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5156-0003"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Metabolic Regulation Research Center, Korea Research Institute of Bioscience and Biotechnology (KRIBB), Daejeon, Korea. ewlee@kribb.re.kr."
+                },
+                {
+                  "affiliation": "School of Pharmacy, Sungkyunkwan University, Suwon, Korea. ewlee@kribb.re.kr."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5156-0003"
+          }
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "10",
+        "journalIssueId": 4007365,
+        "dateOfPublication": "2025 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Signal Transduct Target Ther",
+          "title": "Signal transduction and targeted therapy",
+          "essn": "2059-3635",
+          "issn": "2095-9907",
+          "nlmid": "101676423",
+          "isoabbreviation": "Signal Transduct Target Ther"
+        },
+        "printPublicationDate": "2025-09-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "284",
+      "affiliation": "Department of Biotechnology, College of Life Sciences and Biotechnology, Korea University, Seoul, Republic of Korea. dongwook_choi@korea.ac.kr.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "brief-report",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Research Foundation of Korea (NRF)",
+            "grantId": "RS-2024-00440706",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Research Foundation of Korea",
+            "grantId": "RS-2024-00440706",
+            "orderIn": 0
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41392-025-02373-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12402223"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12402223?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2025-09-01",
+      "dateOfRevision": "2025-09-11",
+      "electronicPublicationDate": "2025-09-02",
+      "firstPublicationDate": "2025-09-02",
+      "firstIndexDate": "2025-09-04",
+      "fullTextReceivedDate": "2025-11-28",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42784577",
+      "source": "MED",
+      "pmid": "42784577",
+      "pmcid": "PMC13606954",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13606954"
+        ]
+      },
+      "doi": "10.1371/journal.pcbi.1014655",
+      "title": "Glycan reachability analysis: A bottleneck-aware framework for inferring tissue-specific glycan biosynthetic potential from transcriptomics.",
+      "authorString": "Matsui Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Matsui Y",
+            "lastName": "Matsui",
+            "firstName": "Yusuke",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3977-4313"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biomedical and Health Informatics Unit, Department of Integrated Health Sciences, Nagoya University Graduate School of Medicine, Nagoya, Aichi, Japan."
+                },
+                {
+                  "affiliation": "Institute for Glyco-core Research (iGCORE), Nagoya University, Nagoya, Aichi, Japan."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3977-4313"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "9",
+        "volume": "22",
+        "journalIssueId": 4252172,
+        "dateOfPublication": "2026 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "PLoS Comput Biol",
+          "title": "PLoS computational biology",
+          "essn": "1553-7358",
+          "issn": "1553-734X",
+          "nlmid": "101238922",
+          "isoabbreviation": "PLoS Comput Biol"
+        },
+        "printPublicationDate": "2026-09-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "e1014655",
+      "abstractText": "Glycan biosynthesis requires the coordinated expression of glycosyltransferases, modifying enzymes, and nucleotide-sugar synthesis and transport machinery. Existing computational tools predict glycan structures from gene expression using binary thresholds, losing quantitative information about relative biosynthetic capacity across tissues. Here we present glycan biosynthetic reachability analysis, which integrates expression-based Z-scores across curated pathway steps using AND/OR logic and minimum aggregation to produce continuous, tissue-comparable scores and an explicit expression-limiting step. Applied to 17,382 GTEx v8 RNA-seq samples across 54 human tissue types, reachability resolved quantitative differences hidden by presence/absence calls; for example, pancreas was 96% binary-positive for the sLeX pathway but had low median reachability (Z=-1.86). Bottleneck stability was evaluated across all 19 multi-step metrics. In independent HEK293 knockout glycomics, the minimum score contained information beyond a within-knockout permutation null but did not outperform naive mean aggregation or binary topology. Nested leave-one-knockout-out selection favored a relaxed low quantile (q\u2009=\u20090.2) rather than validating the strict minimum. Within-GTEx associations between reachability and signaling-response transcripts are reported only as transcriptomic coherence because predictors and readouts share the same RNA-seq source. The mouse tissue-glycome comparison remained null. Reachability is therefore a hypothesis-generating rank of transcriptomic potential, not a measure of enzymatic activity or glycan abundance.",
+      "affiliation": "Biomedical and Health Informatics Unit, Department of Integrated Health Sciences, Nagoya University Graduate School of Medicine, Nagoya, Aichi, Japan.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glycosyltransferases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Polysaccharides",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BI",
+                  "qualifierName": "biosynthesis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Gene Expression Profiling",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Computational Biology",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Organ Specificity",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glycomics",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "HEK293 Cells"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Transcriptome",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Polysaccharides",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Glycosyltransferases",
+            "registryNumber": "EC 2.4.-"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1371/journal.pcbi.1014655"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13606954"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13606954?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR1217489",
+            "type": "Preprint in",
+            "note": "Link created based on a title-first author match",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-09-24",
+      "dateOfCreation": "2026-09-24",
+      "dateOfRevision": "2026-09-28",
+      "electronicPublicationDate": "2026-09-24",
+      "firstPublicationDate": "2026-09-24",
+      "firstIndexDate": "2026-09-25",
+      "fullTextReceivedDate": "2026-09-25",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "35854076",
+      "source": "MED",
+      "pmid": "35854076",
+      "pmcid": "PMC9296583",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9296583"
+        ]
+      },
+      "doi": "10.1038/s42003-022-03581-9",
+      "title": "Genome-wide CRISPR screen for HSV-1 host factors reveals PAPSS1 contributes to heparan sulfate synthesis.",
+      "authorString": "Suzuki T, Sato Y, Okuno Y, Goshima F, Mikami T, Umeda M, Murata T, Watanabe T, Watashi K, Wakita T, Kitagawa H, Kimura H.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Suzuki T",
+            "lastName": "Suzuki",
+            "firstName": "Takeshi",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6291-9774"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology, Nagoya University Graduate School of Medicine, Nagoya, 466-8550, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sato Y",
+            "lastName": "Sato",
+            "firstName": "Yoshitaka",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8541-6413"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology, Nagoya University Graduate School of Medicine, Nagoya, 466-8550, Japan. yssato@med.nagoya-u.ac.jp."
+                },
+                {
+                  "affiliation": "PRESTO, Japan Science and Technology Agency (JST), Kawaguchi, 332-0012, Japan. yssato@med.nagoya-u.ac.jp."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Okuno Y",
+            "lastName": "Okuno",
+            "firstName": "Yusuke",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology, Nagoya City University Graduate School of Medical Sciences, Nagoya, 467-8601, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Goshima F",
+            "lastName": "Goshima",
+            "firstName": "Fumi",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology, Nagoya University Graduate School of Medicine, Nagoya, 466-8550, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mikami T",
+            "lastName": "Mikami",
+            "firstName": "Tadahisa",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Biochemistry, Kobe Pharmaceutical University, Kobe, 658-8558, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Umeda M",
+            "lastName": "Umeda",
+            "firstName": "Miki",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology, Nagoya University Graduate School of Medicine, Nagoya, 466-8550, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Murata T",
+            "lastName": "Murata",
+            "firstName": "Takayuki",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7228-0839"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology, Nagoya University Graduate School of Medicine, Nagoya, 466-8550, Japan."
+                },
+                {
+                  "affiliation": "Department of Virology and Parasitology, Fujita Health University School of Medicine, Toyoake, 470-1192, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Watanabe T",
+            "lastName": "Watanabe",
+            "firstName": "Takahiro",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology, Nagoya University Graduate School of Medicine, Nagoya, 466-8550, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Watashi K",
+            "lastName": "Watashi",
+            "firstName": "Koichi",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4536-9966"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology II, National Institute of Infectious Diseases, Tokyo, 162-8640, Japan."
+                },
+                {
+                  "affiliation": "Research Center for Drug and Vaccine Development, National Institute of Infectious Diseases, Tokyo, 162-8640, Japan."
+                },
+                {
+                  "affiliation": "Department of Applied Biological Sciences, Tokyo University of Science, Noda, 278-8510, Japan."
+                },
+                {
+                  "affiliation": "Institute for Frontier Life and Medical Sciences, Kyoto University, Kyoto, 606-8507, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wakita T",
+            "lastName": "Wakita",
+            "firstName": "Takaji",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology II, National Institute of Infectious Diseases, Tokyo, 162-8640, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kitagawa H",
+            "lastName": "Kitagawa",
+            "firstName": "Hiroshi",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9307-7079"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Biochemistry, Kobe Pharmaceutical University, Kobe, 658-8558, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kimura H",
+            "lastName": "Kimura",
+            "firstName": "Hiroshi",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8063-5660"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Virology, Nagoya University Graduate School of Medicine, Nagoya, 466-8550, Japan. hkimura@med.nagoya-u.ac.jp."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6291-9774"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7228-0839"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8063-5660"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4536-9966"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8541-6413"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9307-7079"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "5",
+        "journalIssueId": 3383119,
+        "dateOfPublication": "2022 Jul",
+        "monthOfPublication": 7,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Commun Biol",
+          "title": "Communications biology",
+          "essn": "2399-3642",
+          "issn": "2399-3642",
+          "nlmid": "101719179",
+          "isoabbreviation": "Commun Biol"
+        },
+        "printPublicationDate": "2022-07-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "694",
+      "abstractText": "Herpes simplex virus type 1 (HSV-1) is a ubiquitous pathogen that causes various diseases in humans, ranging from common mucocutaneous lesions to severe life-threatening encephalitis. However, our understanding of the interaction between HSV-1 and human host factors remains incomplete. Here, to identify the host factors for HSV-1 infection, we performed a human genome-wide CRISPR screen using near-haploid HAP1 cells, in which gene knockout (KO) could be efficiently achieved. Along with several already known host factors, we identified 3'-phosphoadenosine 5'-phosphosulfate synthase 1 (PAPSS1) as a host factor for HSV-1 infection. The KO of PAPSS1 in HAP1 cells reduced heparan sulfate (HepS) expression, consequently diminishing the binding of HSV-1 and several other HepS-dependent viruses (such as HSV-2, hepatitis B virus, and a human seasonal coronavirus). Hence, our findings provide further insights into the host factor requirements for HSV-1 infection and HepS biosynthesis.",
+      "affiliation": "Department of Virology, Nagoya University Graduate School of Medicine, Nagoya, 466-8550, Japan.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Japan Agency for Medical Research and Development",
+            "grantId": "JP19ck0106517",
+            "orderIn": 0
+          },
+          {
+            "agency": "Chemo-Sero-Therapeutic Research Institute",
+            "orderIn": 0
+          },
+          {
+            "agency": "Uehara Memorial Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP20H03386",
+            "orderIn": 0
+          },
+          {
+            "agency": "Hori Sciences and Arts Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "Takeda Science Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP20K06551",
+            "orderIn": 0
+          },
+          {
+            "agency": "Japan Agency for Medical Research and Development",
+            "grantId": "JP20wm0325012",
+            "orderIn": 0
+          },
+          {
+            "agency": "MSD Life Science Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP19H04829",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP16H06231",
+            "orderIn": 0
+          },
+          {
+            "agency": "Japan Agency for Medical Research and Development",
+            "grantId": "JP19jk0210023",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP21K15448",
+            "orderIn": 0
+          },
+          {
+            "agency": "Japan Agency for Medical Research and Development",
+            "grantId": "JP21wm035042",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | JST | Precursory Research for Embryonic Science and Technology",
+            "grantId": "JPMJPR19H5",
+            "orderIn": 0
+          },
+          {
+            "agency": "Aichi Health Promotion Foundation",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Herpesvirus 1, Human",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Herpes Simplex",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Knockout Techniques"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Clustered Regularly Interspaced Short Palindromic Repeats"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Heparan Sulfate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Heparan Sulfate",
+            "registryNumber": "9050-30-0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s42003-022-03581-9"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9296583"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9296583?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 13,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2022-07-21",
+      "dateOfCreation": "2022-07-19",
+      "dateOfRevision": "2026-01-27",
+      "electronicPublicationDate": "2022-07-19",
+      "firstPublicationDate": "2022-07-19",
+      "firstIndexDate": "2022-07-21",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "34552927",
+      "source": "MED",
+      "pmid": "34552927",
+      "pmcid": "PMC8450405",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8450405"
+        ]
+      },
+      "doi": "10.3389/fcell.2021.709018",
+      "title": "Novel Insight Into Glycosaminoglycan Biosynthesis Based on Gene Expression Profiles.",
+      "authorString": "Huang YF, Mizumoto S, Fujita M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Huang YF",
+            "lastName": "Huang",
+            "firstName": "Yi-Fan",
+            "initials": "YF",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0008-7676-0301"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, Wuxi, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mizumoto S",
+            "lastName": "Mizumoto",
+            "firstName": "Shuji",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathobiochemistry, Faculty of Pharmacy, Meijo University, Nagoya, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fujita M",
+            "lastName": "Fujita",
+            "firstName": "Morihisa",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, Wuxi, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0008-7676-0301"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "9",
+        "journalIssueId": 3109504,
+        "dateOfPublication": "2021 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "Front Cell Dev Biol",
+          "title": "Frontiers in cell and developmental biology",
+          "essn": "2296-634X",
+          "issn": "2296-634X",
+          "nlmid": "101630250",
+          "isoabbreviation": "Front Cell Dev Biol"
+        },
+        "printPublicationDate": "2021-01-01"
+      },
+      "pubYear": "2021",
+      "pageInfo": "709018",
+      "abstractText": "Glycosaminoglycans (GAGs) including chondroitin sulfate, dermatan sulfate, heparan sulfate, and keratan sulfate, except for hyaluronan that is a free polysaccharide, are covalently attached to core proteins to form proteoglycans. More than 50 gene products are involved in the biosynthesis of GAGs. We recently developed a comprehensive glycosylation mapping tool, GlycoMaple, for visualization and estimation of glycan structures based on gene expression profiles. Using this tool, the expression levels of GAG biosynthetic genes were analyzed in various human tissues as well as tumor tissues. In brain and pancreatic tumors, the pathways for biosynthesis of chondroitin and dermatan sulfate were predicted to be upregulated. In breast cancerous tissues, the pathways for biosynthesis of chondroitin and dermatan sulfate were predicted to be up- and down-regulated, respectively, which are consistent with biochemical findings published in the literature. In addition, the expression levels of the chondroitin sulfate-proteoglycan versican and the dermatan sulfate-proteoglycan decorin were up- and down-regulated, respectively. These findings may provide new insight into GAG profiles in various human diseases including cancerous tumors as well as neurodegenerative disease using GlycoMaple analysis.",
+      "affiliation": "Key Laboratory of Carbohydrate Chemistry and Biotechnology, Ministry of Education, School of Biotechnology, Jiangnan University, Wuxi, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "brief-report",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "32071278",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "31770853",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Glycosaminoglycan (GAG)",
+          "Hyaluronan (Ha)",
+          "Chondroitin Sulfate (Cs)",
+          "Heparan Sulfate (Hs)",
+          "Proteoglycan (Pg)",
+          "Dermatan Sulfate (Ds)",
+          "Glycomaple",
+          "Keratan Sulfate (Ks)"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fcell.2021.709018"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8450405"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8450405?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 24,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2021-09-23",
+      "dateOfRevision": "2021-09-25",
+      "electronicPublicationDate": "2021-09-06",
+      "firstPublicationDate": "2021-09-06",
+      "firstIndexDate": "2021-09-24",
+      "fullTextReceivedDate": "2025-02-02",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "32041354",
+      "source": "MED",
+      "pmid": "32041354",
+      "pmcid": "PMC7076806",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC7076806"
+        ]
+      },
+      "doi": "10.3390/toxins12020106",
+      "title": "Host-Receptor Post-Translational Modifications Refine Staphylococcal Leukocidin Cytotoxicity.",
+      "authorString": "Tromp AT, Van Gent M, Jansen JP, Scheepmaker LM, Velthuizen A, De Haas CJC, Van Kessel KPM, Bardoel BW, Boettcher M, McManus MT, Van Strijp JAG, Lebbink RJ, Haas PA, Spaan AN.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Tromp AT",
+            "lastName": "Tromp",
+            "firstName": "Angelino T",
+            "initials": "AT",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Van Gent M",
+            "lastName": "Van Gent",
+            "firstName": "Michiel",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3798-5360"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                },
+                {
+                  "affiliation": "Department of Microbiology, University of Chicago, Chicago, IL 60637, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jansen JP",
+            "lastName": "Jansen",
+            "firstName": "Joris P",
+            "initials": "JP",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Scheepmaker LM",
+            "lastName": "Scheepmaker",
+            "firstName": "Lisette M",
+            "initials": "LM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Velthuizen A",
+            "lastName": "Velthuizen",
+            "firstName": "Anneroos",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "De Haas CJC",
+            "lastName": "De Haas",
+            "firstName": "Carla J C",
+            "initials": "CJC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Van Kessel KPM",
+            "lastName": "Van Kessel",
+            "firstName": "Kok P M",
+            "initials": "KPM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bardoel BW",
+            "lastName": "Bardoel",
+            "firstName": "Bart W",
+            "initials": "BW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Boettcher M",
+            "lastName": "Boettcher",
+            "firstName": "Michael",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0986-4465"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Microbiology and Immunology, UCSF Diabetes Center, Keck Center for Noncoding RNA, University of California, San Francisco, San Francisco, CA 94143, USA."
+                },
+                {
+                  "affiliation": "Medical Faculty, Martin Luther University Halle-Wittenberg, 06120 Halle (Saale), Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "McManus MT",
+            "lastName": "McManus",
+            "firstName": "Michael T",
+            "initials": "MT",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Microbiology and Immunology, UCSF Diabetes Center, Keck Center for Noncoding RNA, University of California, San Francisco, San Francisco, CA 94143, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Van Strijp JAG",
+            "lastName": "Van Strijp",
+            "firstName": "Jos A G",
+            "initials": "JAG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lebbink RJ",
+            "lastName": "Lebbink",
+            "firstName": "Robert Jan",
+            "initials": "RJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Haas PA",
+            "lastName": "Haas",
+            "firstName": "Pieter-Jan A",
+            "initials": "PA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Spaan AN",
+            "lastName": "Spaan",
+            "firstName": "Andr\u00e1s N",
+            "initials": "AN",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands."
+                },
+                {
+                  "affiliation": "St. Giles Laboratory of Human Genetics of Infectious Diseases, Rockefeller Branch, The Rockefeller University, New York, NY 10065, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0986-4465"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3067-1940"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3798-5360"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "12",
+        "journalIssueId": 2909829,
+        "dateOfPublication": "2020 Feb",
+        "monthOfPublication": 2,
+        "yearOfPublication": 2020,
+        "journal": {
+          "medlineAbbreviation": "Toxins (Basel)",
+          "title": "Toxins",
+          "essn": "2072-6651",
+          "issn": "2072-6651",
+          "nlmid": "101530765",
+          "isoabbreviation": "Toxins (Basel)"
+        },
+        "printPublicationDate": "2020-02-01"
+      },
+      "pubYear": "2020",
+      "pageInfo": "E106",
+      "abstractText": "Staphylococcal bi-component pore-forming toxins, also known as leukocidins, target and lyse human phagocytes in a receptor-dependent manner. S-components of the leukocidins Panton-Valentine leukocidin (PVL), \u03b3-haemolysin AB (HlgAB) and CB (HlgCB), and leukocidin ED (LukED) specifically employ receptors that belong to the class of G-protein coupled receptors (GPCRs). Although these receptors share a common structural architecture, little is known about the conserved characteristics of the interaction between leukocidins and GPCRs. In this study, we investigated host cellular pathways contributing to susceptibility towards <i>S. aureus</i> leukocidin cytotoxicity. We performed a genome-wide CRISPR/Cas9 library screen for toxin-resistance in U937 cells sensitized to leukocidins by ectopic expression of different GPCRs. Our screen identifies post-translational modification (PTM) pathways involved in the sulfation and sialylation of the leukocidin-receptors. Subsequent validation experiments show differences in the impact of PTM moieties on leukocidin toxicity, highlighting an additional layer of refinement and divergence in the staphylococcal host-pathogen interface. Leukocidin receptors may serve as targets for anti-staphylococcal interventions and understanding toxin-receptor interactions will facilitate the development of innovative therapeutics. Variations in the genes encoding PTM pathways could provide insight into observed differences in susceptibility of humans to infections with <i>S. aureus</i>.",
+      "affiliation": "Department of Medical Microbiology, University Medical Center Utrecht, 3584 CX Utrecht, The Netherlands.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "KWF Kankerbestrijding",
+            "grantId": "UU 2012-5667",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "U937 Cells"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Phagocytes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MI",
+                  "qualifierName": "microbiology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Staphylococcus aureus",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PY",
+                  "qualifierName": "pathogenicity"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Staphylococcal Infections",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MI",
+                  "qualifierName": "microbiology"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Genetic Predisposition to Disease"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Receptors, G-Protein-Coupled",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Leukocidins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "TO",
+                  "qualifierName": "toxicity"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Culture Techniques"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Resistance, Bacterial",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Survival",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Protein Processing, Post-Translational"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Binding"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Genome-Wide Association Study"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "HEK293 Cells"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "CRISPR-Cas Systems"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Host Microbial Interactions",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Receptors",
+          "Staphylococcus aureus",
+          "Post-translational modifications",
+          "G-protein coupled receptors",
+          "Leukocidins",
+          "Bi-component Pore-forming Toxins"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Leukocidins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Receptors, G-Protein-Coupled",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/toxins12020106"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7076806"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7076806?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 15,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2021-02-22",
+      "dateOfCreation": "2020-02-12",
+      "dateOfRevision": "2021-02-22",
+      "electronicPublicationDate": "2020-02-06",
+      "firstPublicationDate": "2020-02-06",
+      "firstIndexDate": "2020-02-12",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40978129",
+      "source": "MED",
+      "pmid": "40978129",
+      "pmcid": "PMC12448385",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12448385"
+        ]
+      },
+      "doi": "10.1093/jbmrpl/ziaf130",
+      "title": "Sulfate biology genes are associated with mineralization in mouse and human.",
+      "authorString": "Lee KD, Dawson PA, Summers KM.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lee KD",
+            "lastName": "Lee",
+            "firstName": "Kun-Di",
+            "initials": "KD",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Mater Research Institute-University of Queensland, Translational Research Institute, Brisbane, QLD 4102, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dawson PA",
+            "lastName": "Dawson",
+            "firstName": "Paul A",
+            "initials": "PA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7318-4985"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Mater Research Institute-University of Queensland, Translational Research Institute, Brisbane, QLD 4102, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Summers KM",
+            "lastName": "Summers",
+            "firstName": "Kim M",
+            "initials": "KM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7084-4386"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Mater Research Institute-University of Queensland, Translational Research Institute, Brisbane, QLD 4102, Australia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7084-4386"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7318-4985"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "9",
+        "journalIssueId": 4012504,
+        "dateOfPublication": "2025 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "JBMR Plus",
+          "title": "JBMR plus",
+          "essn": "2473-4039",
+          "issn": "2473-4039",
+          "nlmid": "101707013",
+          "isoabbreviation": "JBMR Plus"
+        },
+        "printPublicationDate": "2025-10-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "ziaf130",
+      "abstractText": "Sulfate plays a critical role in bone health and development. More than 90 sulfate-related genes are highly conserved across mammalian species, but very few of these genes have been linked to adverse bone phenotypes in humans. To extend our knowledge of sulfate-related gene expression dynamics during mineralization, this study leveraged 6 publicly available transcriptomic datasets, covering human osteosarcoma cell line Saos-2 mineralization, 2 mouse calvarial osteoblast mineralization models, vascular smooth muscle cell (VSMC) calcification, and 2 neurogenic heterotopic ossification datasets. We focused on a total of 12 sulfate-related genes that were upregulated during mineralization of Saos-2 cells. Six of these genes (<i>Slc26a11</i>, <i>Sgsh</i>, <i>Sqor</i>, <i>Sult1a1</i>, <i>Tpst1</i>, and <i>Ust</i>) were also consistently upregulated during mouse osteoblast and VSMC mineralization. Additionally, 3 genes (<i>Cth</i>, <i>Got1</i>, and <i>Sulf1</i>) were upregulated in Saos-2 mineralization but downregulated in mouse primary osteoblasts. <i>Cbs</i>, <i>Chst3</i>, and <i>Chst13</i> were unchanged in the mouse primary cell models. <i>Cbs</i>, <i>Chst13</i>, <i>Sgsh</i>, <i>Sulf1</i>, and <i>Ust</i> also increased in models of heterotopic ossification. We have now identified several genes (<i>CHST13</i>, <i>TPST1</i>, <i>UST</i>, <i>SULF1</i>, <i>GOT1</i>, <i>SLC26A11</i>, and <i>SULT1A1</i>) that have not previously been considered for adverse bone conditions in humans, suggesting that additional sulfate biology genes may be linked with human skeletal conditions. Network analysis showed large co-expression clusters of genes, including sulfate biology and bone genes, that were upregulated across the calcification time courses. Gene ontology term enrichment analysis demonstrated significant enrichment in terms associated with mineralization, including ossification, bone mineralization, cartilage development, and extracellular matrix organization for these clusters of genes. This study provides a collated list of sulfate-related genes and networks that are associated with mineralization, which will facilitate future functional studies of sulfation pathways associated with bone pathology.",
+      "affiliation": "Mater Research Institute-University of Queensland, Translational Research Institute, Brisbane, QLD 4102, Australia.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mineralization",
+          "Sulfate",
+          "Bone",
+          "Transcriptomics",
+          "Sulfate Biology Genes"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1093/jbmrpl/ziaf130"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12448385"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12448385?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "bioproject",
+          "arrayexpress",
+          "omim",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-09-22",
+      "dateOfCreation": "2025-09-22",
+      "dateOfRevision": "2025-09-24",
+      "electronicPublicationDate": "2025-08-07",
+      "firstPublicationDate": "2025-08-07",
+      "firstIndexDate": "2025-09-24",
+      "fullTextReceivedDate": "2025-09-23",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "30283018",
+      "source": "MED",
+      "pmid": "30283018",
+      "pmcid": "PMC6170378",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC6170378"
+        ]
+      },
+      "doi": "10.1038/s41598-018-32847-8",
+      "title": "Glycerophosphatidylcholine PC(36:1) absence and 3'-phosphoadenylate (pAp) accumulation are hallmarks of the human glioma metabolome.",
+      "authorString": "Li W, Jia H, Li Q, Cui J, Li R, Zou Z, Hong X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Li W",
+            "lastName": "Li",
+            "firstName": "Wenchen",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgical Oncology, The First Hospital of Jilin University, Changchun, PC:130021, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jia H",
+            "lastName": "Jia",
+            "firstName": "Hongmei",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Medicinal Plant Development, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, PC:100191, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li Q",
+            "lastName": "Li",
+            "firstName": "Qi",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Core Laboratory for Clinical Medical Research, Beijing Tian Tan Hospital, Capital Medical University, Beijing, PC:100050, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cui J",
+            "lastName": "Cui",
+            "firstName": "Jiayue",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Histology and Embryology of Basic Medicine College, Jilin University, Changchun, PC:130021, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li R",
+            "lastName": "Li",
+            "firstName": "Ri",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgical Oncology, The First Hospital of Jilin University, Changchun, PC:130021, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zou Z",
+            "lastName": "Zou",
+            "firstName": "Zhongmei",
+            "initials": "Z",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2466-3146"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Medicinal Plant Development, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing, PC:100191, China. zmzou@implad.ac.cn."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hong X",
+            "lastName": "Hong",
+            "firstName": "Xinyu",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6441-9607"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgical Oncology, The First Hospital of Jilin University, Changchun, PC:130021, China. hongxy@jlu.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2466-3146"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6441-9607"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0000-5823-799X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "8",
+        "journalIssueId": 2732877,
+        "dateOfPublication": "2018 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "Sci Rep",
+          "title": "Scientific reports",
+          "essn": "2045-2322",
+          "issn": "2045-2322",
+          "nlmid": "101563288",
+          "isoabbreviation": "Sci Rep"
+        },
+        "printPublicationDate": "2018-10-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "14783",
+      "abstractText": "Glioma is the most prevalent malignant brain tumor. A comprehensive analysis of the glioma metabolome is still lacking. This study aims to explore new special metabolites in glioma tissues. A non-targeted human glioma metabolomics was performed by UPLC-Q-TOF/MS. The gene expressions of 18 enzymes associated with 3'-phosphoadenylate (pAp) metabolism was examined by qRT-PCR. Those enzymes cover the primary metabolic pathway of pAp. We identified 15 new metabolites (13 lipids and 2 nucleotides) that were significantly different between the glioma and control tissues. Glycerophosphatidylcholine [PC(36:1)] content was high and pAp content was significantly low in the control brain (p\u2009 <\u20090.01). In glioma tissues, PC(36:1) was not detected and pAp content was significantly increased. The gene expressions of 3'-nucleotidases (Inositol monophosphatase (IMPAD-1) and 3'(2'),5'-bisphosphate nucleotidase 1(BPNT-1)) were dramatically down-regulated. Meanwhile, the gene expression of 8 sulfotransferases (SULT), 2 phosphoadenosine phosphosulfate synthases (PAPSS-1 and PAPSS-2) and L-aminoadipate-semialdehyde dehydrogenase-phosphopante-theinyl transferase (AASDHPPT) were up-regulated. PC(36:1) absence and pAp accumulation are the most noticeable metabolic aberration in glioma. The dramatic down-regulation of IMPAD-1 and BPNT-1 are the primary cause for pAp dramatic accumulation. Our findings suggest that differential metabolites discovered in glioma could be used as potentially novel therapeutic targets or diagnostic biomarkers and that abnormal metabolism of lipids and nucleotides play roles in the pathogenesis of glioma.",
+      "affiliation": "Department of Neurosurgical Oncology, The First Hospital of Jilin University, Changchun, PC:130021, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Jilin Department of Health",
+            "grantId": "no.2017j046",
+            "orderIn": 0
+          },
+          {
+            "agency": "CAMS | Cancer Institute and Hospital, Chinese Academy of Medical Sciences",
+            "grantId": "CIFMS,2016-I2M-3-015",
+            "orderIn": 0
+          },
+          {
+            "agency": "Natural Science Foundation of Jilin Province",
+            "grantId": "no.20140311086YY",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glioma",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Multienzyme Complexes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Nucleotidases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sulfate Adenylyltransferase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Arylsulfotransferase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Phosphatidylcholines",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adenosine Diphosphate",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Regulation, Neoplastic"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Metabolomics"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Metabolome",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "PAPS synthetase",
+            "registryNumber": "EC 2.7.7.4"
+          },
+          {
+            "name": "Phosphatidylcholines",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Nucleotidases",
+            "registryNumber": "EC 3.1.3.-"
+          },
+          {
+            "name": "Multienzyme Complexes",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Sulfate Adenylyltransferase",
+            "registryNumber": "EC 2.7.7.4"
+          },
+          {
+            "name": "Arylsulfotransferase",
+            "registryNumber": "EC 2.8.2.1"
+          },
+          {
+            "name": "BPNT1 protein, human",
+            "registryNumber": "EC 3.1.3.7"
+          },
+          {
+            "name": "Adenosine Diphosphate",
+            "registryNumber": "61D2G4IYVH"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1038/s41598-018-32847-8"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41598-018-32847-8"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6170378"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC6170378?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 14,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2019-10-31",
+      "dateOfCreation": "2018-10-05",
+      "dateOfRevision": "2019-10-31",
+      "electronicPublicationDate": "2018-10-03",
+      "firstPublicationDate": "2018-10-03",
+      "firstIndexDate": "2018-10-05",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "29507250",
+      "source": "MED",
+      "pmid": "29507250",
+      "pmcid": "PMC5866552",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5866552"
+        ]
+      },
+      "doi": "10.1073/pnas.1715302115",
+      "title": "Modulation of intestinal sulfur assimilation metabolism regulates iron homeostasis.",
+      "authorString": "Hudson BH, Hale AT, Irving RP, Li S, York JD.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Hudson BH",
+            "lastName": "Hudson",
+            "firstName": "Benjamin H",
+            "initials": "BH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry, Vanderbilt University, Nashville, TN 37232."
+                },
+                {
+                  "affiliation": "Department of Pharmacology and Cancer Biology, Duke University, Durham, NC 27710."
+                },
+                {
+                  "affiliation": "Howard Hughes Medical Institute, Duke University, Durham, NC 27710."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hale AT",
+            "lastName": "Hale",
+            "firstName": "Andrew T",
+            "initials": "AT",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3182-2966"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry, Vanderbilt University, Nashville, TN 37232."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Irving RP",
+            "lastName": "Irving",
+            "firstName": "Ryan P",
+            "initials": "RP",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry, Vanderbilt University, Nashville, TN 37232."
+                },
+                {
+                  "affiliation": "Department of Pharmacology and Cancer Biology, Duke University, Durham, NC 27710."
+                },
+                {
+                  "affiliation": "Howard Hughes Medical Institute, Duke University, Durham, NC 27710."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li S",
+            "lastName": "Li",
+            "firstName": "Shenglan",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology and Cancer Biology, Duke University, Durham, NC 27710."
+                },
+                {
+                  "affiliation": "Howard Hughes Medical Institute, Duke University, Durham, NC 27710."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "York JD",
+            "lastName": "York",
+            "firstName": "John D",
+            "initials": "JD",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry, Vanderbilt University, Nashville, TN 37232; john.york@vanderbilt.edu."
+                },
+                {
+                  "affiliation": "Department of Pharmacology and Cancer Biology, Duke University, Durham, NC 27710."
+                },
+                {
+                  "affiliation": "Howard Hughes Medical Institute, Duke University, Durham, NC 27710."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3182-2966"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "12",
+        "volume": "115",
+        "journalIssueId": 2663510,
+        "dateOfPublication": "2018 Mar",
+        "monthOfPublication": 3,
+        "yearOfPublication": 2018,
+        "journal": {
+          "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+          "title": "Proceedings of the National Academy of Sciences of the United States of America",
+          "essn": "1091-6490",
+          "issn": "0027-8424",
+          "nlmid": "7505876",
+          "isoabbreviation": "Proc Natl Acad Sci U S A"
+        },
+        "printPublicationDate": "2018-03-01"
+      },
+      "pubYear": "2018",
+      "pageInfo": "3000-3005",
+      "abstractText": "Sulfur assimilation is an evolutionarily conserved pathway that plays an essential role in cellular and metabolic processes, including sulfation, amino acid biosynthesis, and organismal development. We report that loss of a key enzymatic component of the pathway, bisphosphate 3'-nucleotidase (Bpnt1), in mice, both whole animal and intestine-specific, leads to iron-deficiency anemia. Analysis of mutant enterocytes demonstrates that modulation of their substrate 3'-phosphoadenosine 5'-phosphate (PAP) influences levels of key iron homeostasis factors involved in dietary iron reduction, import and transport, that in part mimic those reported for the loss of hypoxic-induced transcription factor, HIF-2\u03b1. Our studies define a genetic basis for iron-deficiency anemia, a molecular approach for rescuing loss of nucleotidase function, and an unanticipated link between nucleotide hydrolysis in the sulfur assimilation pathway and iron homeostasis.",
+      "affiliation": "Department of Biochemistry, Vanderbilt University, Nashville, TN 37232.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "T32 GM007347",
+            "orderIn": 0
+          },
+          {
+            "agency": "HHS | National Institutes of Health",
+            "grantId": "5T32GM007347",
+            "orderIn": 0
+          },
+          {
+            "agency": "NHLBI NIH HHS",
+            "acronym": "HL",
+            "grantId": "F30 HL143826",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R01 GM124404",
+            "orderIn": 0
+          },
+          {
+            "agency": "Howard Hughes Medical Institute",
+            "acronym": "HHMI",
+            "orderIn": 0
+          },
+          {
+            "agency": "Howard Hughes Medical Institute",
+            "grantId": "Alumni Invesigator JDY",
+            "orderIn": 0
+          },
+          {
+            "agency": "Vanderbilt University",
+            "grantId": "startup",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Intestines",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice, Knockout"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Sulfur",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Iron",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Nucleotidases"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Regulation, Enzymologic"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Homeostasis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Genotype"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "iron metabolism",
+          "lithium",
+          "Nucleotidase",
+          "Bpnt1",
+          "Phosphoadenosine Phosphate"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Nucleotidases",
+            "registryNumber": "EC 3.1.3.-"
+          },
+          {
+            "name": "Iron",
+            "registryNumber": "E1UOL152H7"
+          },
+          {
+            "name": "Sulfur",
+            "registryNumber": "70FD1KFU70"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.pnas.org/content/pnas/115/12/3000.full.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1073/pnas.1715302115"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5866552"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5866552?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 14,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2018-08-06",
+      "dateOfCreation": "2018-03-07",
+      "dateOfRevision": "2021-01-29",
+      "electronicPublicationDate": "2018-03-05",
+      "firstPublicationDate": "2018-03-05",
+      "firstIndexDate": "2018-03-07",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36860731",
+      "source": "MED",
+      "pmid": "36860731",
+      "pmcid": "PMC9969974",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9969974"
+        ]
+      },
+      "doi": "10.1155/2023/1847700",
+      "title": "Development of Prognostic Features of Hepatocellular Carcinoma Based on Metabolic Gene Classification and Immune and Oxidative Stress Characteristic Analysis.",
+      "authorString": "Cui S, Zhang M, Bai S, Bi Y, Cong S, Jin S, Li S, He H, Zhang J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Cui S",
+            "lastName": "Cui",
+            "firstName": "Shimeng",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Hepatobiliary Surgery, The First Affiliated Hospital of Dalian Medical University, Dalian 116000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang M",
+            "lastName": "Zhang",
+            "firstName": "Minghao",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Vascular Interventional, Affiliated Hongqi Hospital of Mudanjiang Medical College, Mudanjiang 157011, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bai S",
+            "lastName": "Bai",
+            "firstName": "Shanshan",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ultrasound, The First Affiliated Hospital of Dalian Medical University, Dalian 116000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bi Y",
+            "lastName": "Bi",
+            "firstName": "Yanfang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Nursing, The First Affiliated Hospital of Dalian Medical University, Dalian 116000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cong S",
+            "lastName": "Cong",
+            "firstName": "Shan",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Laparoscopic Surgery, The First Affiliated Hospital of Dalian Medical University, Dalian 116000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jin S",
+            "lastName": "Jin",
+            "firstName": "Shi",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Laparoscopic Surgery, The First Affiliated Hospital of Dalian Medical University, Dalian 116000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li S",
+            "lastName": "Li",
+            "firstName": "Shuang",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4479-483X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Bioinformatics R&D Department, Hangzhou Mugu Technology Co., Ltd., Hangzhou 310000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "He H",
+            "lastName": "He",
+            "firstName": "Hui",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3348-3152"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Laparoscopic Surgery, The First Affiliated Hospital of Dalian Medical University, Dalian 116000, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang J",
+            "lastName": "Zhang",
+            "firstName": "Jian",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6700-7256"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Interventional Therapy, The First Affiliated Hospital of Dalian Medical University, Dalian 116000, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6700-7256"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4479-483X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3348-3152"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "2023",
+        "journalIssueId": 3490298,
+        "dateOfPublication": "2023 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Oxid Med Cell Longev",
+          "title": "Oxidative medicine and cellular longevity",
+          "essn": "1942-0994",
+          "issn": "1942-0900",
+          "nlmid": "101479826",
+          "isoabbreviation": "Oxid Med Cell Longev"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "1847700",
+      "abstractText": "<h4>Background</h4>The molecular classification of HCC premised on metabolic genes might give assistance for diagnosis, therapy, prognosis prediction, immune infiltration, and oxidative stress in addition to supplementing the limitations of the clinical staging system. This would help to better represent the deeper features of HCC.<h4>Methods</h4>TCGA datasets combined with GSE14520 and HCCDB18 datasets were used to determine the metabolic subtype (MC) using ConsensusClusterPlus. ssGSEA method was used to calculate the IFN<i>\u03b3</i> score, the oxidative stress pathway scores, and the score distribution of 22 distinct immune cells, and their differential expressions were assessed with the use of CIBERSORT. To generate a subtype classification feature index, LDA was utilized. Screening of the metabolic gene coexpression modules was done with the help of WGCNA.<h4>Results</h4>Three MCs (MC1, MC2, and MC3) were identified and showed different prognoses (MC2-poor and MC1-better). Although MC2 had a high immune microenvironment infiltration, T cell exhaustion markers were expressed at a high level in MC2 in contrast with MC1. Most oxidative stress-related pathways are inhibited in the MC2 subtype and activated in the MC1 subtype. The immunophenotyping of pan-cancer showed that the C1 and C2 subtypes with poor prognosis accounted for significantly higher proportions of MC2 and MC3 subtypes than MC1, while the better prognostic C3 subtype accounted for significantly lower proportions of MC2 than MC1. As per the findings of the TIDE analysis, MC1 had a greater likelihood of benefiting from immunotherapeutic regimens. MC2 was found to have a greater sensitivity to traditional chemotherapy drugs. Finally, 7 potential gene markers indicate HCC prognosis.<h4>Conclusion</h4>The difference (variation) in tumor microenvironment and oxidative stress among metabolic subtypes of HCC was compared from multiple angles and levels. A complete and thorough clarification of the molecular pathological properties of HCC, the exploration of reliable markers for diagnosis, the improvement of the cancer staging system, and the guiding of individualized treatment of HCC all gain benefit greatly from molecular classification associated with metabolism.",
+      "affiliation": "Department of Hepatobiliary Surgery, The First Affiliated Hospital of Dalian Medical University, Dalian 116000, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Department of Education of Liaoning Province",
+            "grantId": "81903964",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "81903964",
+            "orderIn": 0
+          },
+          {
+            "agency": "Department of Education of Liaoning Province",
+            "grantId": "LZ20200057",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "LZ20200057",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Carcinoma, Hepatocellular",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Liver Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prognosis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Oxidative Stress",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Tumor Microenvironment",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "CD3 Complex"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "CD3 Complex",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1155/2023/1847700"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9969974"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9969974?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 3,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "gen",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2023-03-03",
+      "dateOfCreation": "2023-03-02",
+      "dateOfRevision": "2023-03-03",
+      "electronicPublicationDate": "2023-02-18",
+      "firstPublicationDate": "2023-02-18",
+      "firstIndexDate": "2023-03-02",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40033163",
+      "source": "MED",
+      "pmid": "40033163",
+      "pmcid": "PMC11876490",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11876490"
+        ]
+      },
+      "doi": "10.1111/hel.70022",
+      "title": "Proteomic Profiling of Extracellular Vesicles Reveals Potential Biomarkers for Helicobacter pylori Infection and Gastric Cancer.",
+      "authorString": "Subsomwong P, Asano K, Akada J, Matsumoto T, Nakane A, Yamaoka Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Subsomwong P",
+            "lastName": "Subsomwong",
+            "firstName": "Phawinee",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9961-9350"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Microbiology and Immunology, Hirosaki University Graduate School of Medicine, Hirosaki, Japan."
+                },
+                {
+                  "affiliation": "Department of Environmental and Preventive Medicine, Faculty of Medicine, Oita University, Yufu, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Asano K",
+            "lastName": "Asano",
+            "firstName": "Krisana",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8807-7384"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Microbiology and Immunology, Hirosaki University Graduate School of Medicine, Hirosaki, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Akada J",
+            "lastName": "Akada",
+            "firstName": "Junko",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2663-9358"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Environmental and Preventive Medicine, Faculty of Medicine, Oita University, Yufu, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Matsumoto T",
+            "lastName": "Matsumoto",
+            "firstName": "Takashi",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6899-1686"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Environmental and Preventive Medicine, Faculty of Medicine, Oita University, Yufu, Japan."
+                },
+                {
+                  "affiliation": "Research Center for Global and Local Infectious Diseases, Oita University, Yufu, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nakane A",
+            "lastName": "Nakane",
+            "firstName": "Akio",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9583-8919"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Microbiology and Immunology, Hirosaki University Graduate School of Medicine, Hirosaki, Japan."
+                },
+                {
+                  "affiliation": "Department of Biopolymer and Health Science, Hirosaki University Graduate School of Medicine, Hirosaki, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yamaoka Y",
+            "lastName": "Yamaoka",
+            "firstName": "Yoshio",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1222-5819"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Environmental and Preventive Medicine, Faculty of Medicine, Oita University, Yufu, Japan."
+                },
+                {
+                  "affiliation": "Research Center for Global and Local Infectious Diseases, Oita University, Yufu, Japan."
+                },
+                {
+                  "affiliation": "Department of Medicine, Gastroenterology and Hepatology Section, Baylor College of Medicine, Houston, Texas, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8807-7384"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1222-5819"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6899-1686"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9583-8919"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9961-9350"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2663-9358"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "30",
+        "journalIssueId": 3909122,
+        "dateOfPublication": "2025 Mar-Apr",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Helicobacter",
+          "title": "Helicobacter",
+          "essn": "1523-5378",
+          "issn": "1083-4389",
+          "nlmid": "9605411",
+          "isoabbreviation": "Helicobacter"
+        },
+        "printPublicationDate": "2025-03-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e70022",
+      "abstractText": "<h4>Background</h4>Helicobacter pylori (H. pylori) has been identified as a type I carcinogen and contributes to a high rate of gastric cancer (GC), especially in Eastern Asia. Extracellular vesicles (EVs) have the potential to be used to detect various cancer types and diseases. However, the protein markers in EVs for the prognosis of H. pylori infection and GC are unknown. We aim to identify the proteins within EVs derived from a gastric epithelial cell line (AGS) infected with H. pylori by using LC-MS/MS.<h4>Materials and methods</h4>EVs were isolated from AGS cells infected with high- and low-virulence H. pylori (strains TN2wt and Tx30a) by ultracentrifugation. Proteins within these EVs were identified and analyzed for potential marker candidates through bioinformatics. Proteins in H. pylori-derived EVs (HpEVs) from bacterial culture supernatant and HpEVs derived from H. pylori-infected AGS cells were elucidated.<h4>Results</h4>Differentially expressed proteins by proteomic analysis in AGSEVs-Tx30a vs. AGSEVs-noninfected (NI) and AGSEVs-TN2wt vs. AGSEVs-NI were 107 and 55 proteins, respectively. Bioinformatics of these proteomes revealed that essential proteins for H. pylori survival and pathogenicity including outer membrane proteins, metabolism-related, host cell infection-related, and virulence-related proteins were observed in HpEVs. Interestingly, EVs derived from AGS cells infected with H. pylori TN2wt significantly contained multiple proteins related to GC (ATP6V0A1, GAPDH, HINT1, LYZ, and RBX1).<h4>Conclusion</h4>This study provides a comprehensive protein profile of EVs from H. pylori-infected AGS cells and HpEVs, which could serve as liquid-based biomarkers in the future for screening H. pylori infection, especially GC-related.",
+      "affiliation": "Department of Microbiology and Immunology, Hirosaki University Graduate School of Medicine, Hirosaki, Japan.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Ichimaru Pharcos Co. Ltd",
+            "grantId": "531021K019",
+            "orderIn": 0
+          },
+          {
+            "agency": "Japan Society for Promotion of Science KAKENHI",
+            "grantId": "22K15454",
+            "orderIn": 0
+          },
+          {
+            "agency": "Research Center for GLOBAL and LOCAL infectious Diseases",
+            "grantId": "2021B12",
+            "orderIn": 0
+          },
+          {
+            "agency": "Japan Society for Promotion of Science KAKENHI",
+            "grantId": "23K06525",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Helicobacter pylori",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PY",
+                  "qualifierName": "pathogenicity"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Helicobacter Infections",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MI",
+                  "qualifierName": "microbiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Stomach Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MI",
+                  "qualifierName": "microbiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Bacterial Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AN",
+                  "qualifierName": "analysis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Proteome",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AN",
+                  "qualifierName": "analysis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Chromatography, Liquid"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteomics"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Tandem Mass Spectrometry"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Biomarkers",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AN",
+                  "qualifierName": "analysis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Extracellular Vesicles",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Biomarkers, Tumor"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Helicobacter Pylori",
+          "Proteomics",
+          "Gastric cancer",
+          "Biomarker",
+          "Extracellular Vesicles"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Bacterial Proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Proteome",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Biomarkers",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Biomarkers, Tumor",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1111/hel.70022"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11876490"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11876490?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 10,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "go",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-05-11",
+      "dateOfCreation": "2025-03-03",
+      "dateOfRevision": "2025-05-11",
+      "firstPublicationDate": "2025-03-01",
+      "firstIndexDate": "2025-03-05",
+      "fullTextReceivedDate": "2025-11-28",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38596238",
+      "source": "MED",
+      "pmid": "38596238",
+      "pmcid": "PMC10913850",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10913850"
+        ]
+      },
+      "doi": "10.1093/oons/kvad001",
+      "title": "Genetic modifiers of synucleinopathies-lessons from experimental models.",
+      "authorString": "Lee RMQ, Koh TW.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Lee RMQ",
+            "lastName": "Lee",
+            "firstName": "Rachel Min Qi",
+            "initials": "RMQ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Temasek Life Sciences Laboratory, 1 Research Link, Singapore, 117604, Singapore."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Koh TW",
+            "lastName": "Koh",
+            "firstName": "Tong-Wey",
+            "initials": "TW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Temasek Life Sciences Laboratory, 1 Research Link, Singapore, 117604, Singapore."
+                },
+                {
+                  "affiliation": "Department of Biological Sciences, National University of Singapore, Block S3 #05-01, 16 Science Drive 4, Singapore, 117558, Singapore."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "2",
+        "journalIssueId": 3604300,
+        "dateOfPublication": "2023 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Oxf Open Neurosci",
+          "title": "Oxford open neuroscience",
+          "essn": "2753-149X",
+          "issn": "2753-149X",
+          "nlmid": "9918487584406676",
+          "isoabbreviation": "Oxf Open Neurosci"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "kvad001",
+      "abstractText": "\u03b1-Synuclein is a pleiotropic protein underlying a group of progressive neurodegenerative diseases, including Parkinson's disease and dementia with Lewy bodies. Together, these are known as synucleinopathies. Like all neurological diseases, understanding of disease mechanisms is hampered by the lack of access to biopsy tissues, precluding a real-time view of disease progression in the human body. This has driven researchers to devise various experimental models ranging from yeast to flies to human brain organoids, aiming to recapitulate aspects of synucleinopathies. Studies of these models have uncovered numerous genetic modifiers of \u03b1-synuclein, most of which are evolutionarily conserved. This review discusses what we have learned about disease mechanisms from these modifiers, and ways in which the study of modifiers have supported ongoing efforts to engineer disease-modifying interventions for synucleinopathies.",
+      "affiliation": "Temasek Life Sciences Laboratory, 1 Research Link, Singapore, 117604, Singapore.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "drug targets",
+          "\u03b1-synuclein",
+          "Lewy bodies",
+          "Parkinson\u2019s Disease",
+          "Snca",
+          "Genetic Modifiers"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://academic.oup.com/oons/advance-article-pdf/doi/10.1093/oons/kvad001/49482406/kvad001.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1093/oons/kvad001"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10913850"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10913850?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "refsnp",
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2024-04-10",
+      "dateOfRevision": "2024-11-23",
+      "electronicPublicationDate": "2023-03-09",
+      "firstPublicationDate": "2023-03-09",
+      "firstIndexDate": "2024-04-11",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "34828260",
+      "source": "MED",
+      "pmid": "34828260",
+      "pmcid": "PMC8625474",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8625474"
+        ]
+      },
+      "doi": "10.3390/genes12111654",
+      "title": "Inherited Proteoglycan Biosynthesis Defects-Current Laboratory Tools and Bikunin as a Promising Blood Biomarker.",
+      "authorString": "Haouari W, Dubail J, Po\u00fcs C, Cormier-Daire V, Bruneel A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Haouari W",
+            "lastName": "Haouari",
+            "firstName": "Walid",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "INSERM UMR1193, Paris-Saclay University, Facult\u00e9 de Pharmacie, 5 rue Jean-Baptiste Cl\u00e9ment, 92220 Ch\u00e2tenay-Malabry, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dubail J",
+            "lastName": "Dubail",
+            "firstName": "Johanne",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9124-9765"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "INSERM UMR1163, French Reference Center for Skeletal Dysplasia, Imagine Institute, Paris University, 24 Boulevard du Montparnasse, 75015 Paris, France."
+                },
+                {
+                  "affiliation": "AP-HP, Necker Enfants Malades Hospital, 149 rue de S\u00e8vres, 75015 Paris, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Po\u00fcs C",
+            "lastName": "Po\u00fcs",
+            "firstName": "Christian",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "INSERM UMR1193, Paris-Saclay University, Facult\u00e9 de Pharmacie, 5 rue Jean-Baptiste Cl\u00e9ment, 92220 Ch\u00e2tenay-Malabry, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cormier-Daire V",
+            "lastName": "Cormier-Daire",
+            "firstName": "Val\u00e9rie",
+            "initials": "V",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2839-9856"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "INSERM UMR1163, French Reference Center for Skeletal Dysplasia, Imagine Institute, Paris University, 24 Boulevard du Montparnasse, 75015 Paris, France."
+                },
+                {
+                  "affiliation": "AP-HP, Necker Enfants Malades Hospital, 149 rue de S\u00e8vres, 75015 Paris, France."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bruneel A",
+            "lastName": "Bruneel",
+            "firstName": "Arnaud",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8411-3309"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "INSERM UMR1193, Paris-Saclay University, Facult\u00e9 de Pharmacie, 5 rue Jean-Baptiste Cl\u00e9ment, 92220 Ch\u00e2tenay-Malabry, France."
+                },
+                {
+                  "affiliation": "AP-HP, Biochimie M\u00e9tabolique et Cellulaire, H\u00f4pital Bichat-Claude Bernard, 46 rue Henri Huchard, 75018 Paris, France."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8411-3309"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9124-9765"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2839-9856"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "12",
+        "journalIssueId": 3271758,
+        "dateOfPublication": "2021 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2021,
+        "journal": {
+          "medlineAbbreviation": "Genes (Basel)",
+          "title": "Genes",
+          "essn": "2073-4425",
+          "issn": "2073-4425",
+          "nlmid": "101551097",
+          "isoabbreviation": "Genes (Basel)"
+        },
+        "printPublicationDate": "2021-10-01"
+      },
+      "pubYear": "2021",
+      "pageInfo": "1654",
+      "abstractText": "Proteoglycans consist of proteins linked to sulfated glycosaminoglycan chains. They constitute a family of macromolecules mainly involved in the architecture of organs and tissues as major components of extracellular matrices. Some proteoglycans also act as signaling molecules involved in inflammatory response as well as cell proliferation, adhesion, and differentiation. Inborn errors of proteoglycan metabolism are a group of orphan diseases with severe and irreversible skeletal abnormalities associated with multiorgan impairments. Identifying the gene variants that cause these pathologies proves to be difficult because of unspecific clinical symptoms, hardly accessible functional laboratory tests, and a lack of convenient blood biomarkers. In this review, we summarize the molecular pathways of proteoglycan biosynthesis, the associated inherited syndromes, and the related biochemical screening techniques, and we focus especially on a circulating proteoglycan called bikunin and on its potential as a new biomarker of these diseases.",
+      "affiliation": "INSERM UMR1193, Paris-Saclay University, Facult\u00e9 de Pharmacie, 5 rue Jean-Baptiste Cl\u00e9ment, 92220 Ch\u00e2tenay-Malabry, France.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Agence Nationale de la Recherche",
+            "grantId": "ERA-NET cofund action N\u00b0 643578",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Carbohydrate Metabolism, Inborn Errors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteoglycans",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "BI",
+                  "qualifierName": "biosynthesis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Alpha-Globulins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AN",
+                  "qualifierName": "analysis"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Diagnostic Tests, Routine",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TD",
+                  "qualifierName": "trends"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mass Screening",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TD",
+                  "qualifierName": "trends"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Clinical Laboratory Techniques",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TD",
+                  "qualifierName": "trends"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Laboratories"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Metabolic Networks and Pathways",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Biomarkers",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Bikunin",
+          "Gag",
+          "Proteoglycans",
+          "Skeletal Dysplasia",
+          "Cdg",
+          "Linkeropathies"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "alpha-1-microglobulin",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Alpha-Globulins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Proteoglycans",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Biomarkers",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/2073-4425/12/11/1654/pdf?version=1636974345"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/genes12111654"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8625474"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8625474?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 8,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2022-02-14",
+      "dateOfCreation": "2021-11-27",
+      "dateOfRevision": "2022-02-14",
+      "electronicPublicationDate": "2021-10-20",
+      "firstPublicationDate": "2021-10-20",
+      "firstIndexDate": "2021-12-01",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36187925",
+      "source": "MED",
+      "pmid": "36187925",
+      "pmcid": "PMC9489804",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9489804"
+        ]
+      },
+      "doi": "10.1016/j.csbj.2022.09.012",
+      "title": "The application of genome-wide CRISPR-Cas9 screens to dissect the molecular mechanisms of toxins.",
+      "authorString": "Wang B, Chen JZ, Luo XQ, Wan GH, Tang YL, Wang QP.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wang B",
+            "lastName": "Wang",
+            "firstName": "Bei",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Lab of Metabolism and Aging, School of Pharmaceutical Sciences (Shenzhen), Sun Yat-sen University, Shenzhen 518107, PR China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen JZ",
+            "lastName": "Chen",
+            "firstName": "Jun-Zhu",
+            "initials": "JZ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pediatrics, The First Affiliated Hospital, Sun Yat-sen University, Guangzhou 510080, Guangdong Province, PR China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Luo XQ",
+            "lastName": "Luo",
+            "firstName": "Xue-Qun",
+            "initials": "XQ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pediatrics, The First Affiliated Hospital, Sun Yat-sen University, Guangzhou 510080, Guangdong Province, PR China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wan GH",
+            "lastName": "Wan",
+            "firstName": "Guo-Hui",
+            "initials": "GH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5170-7282"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Pharmaceutical Sciences, Sun Yat-sen University, Guangzhou 510275, PR China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tang YL",
+            "lastName": "Tang",
+            "firstName": "Yan-Lai",
+            "initials": "YL",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2649-5270"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pediatrics, The First Affiliated Hospital, Sun Yat-sen University, Guangzhou 510080, Guangdong Province, PR China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang QP",
+            "lastName": "Wang",
+            "firstName": "Qiao-Ping",
+            "initials": "QP",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Lab of Metabolism and Aging, School of Pharmaceutical Sciences (Shenzhen), Sun Yat-sen University, Shenzhen 518107, PR China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5170-7282"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2649-5270"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2809-6457"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "volume": "20",
+        "journalIssueId": 3285728,
+        "dateOfPublication": "2022 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Comput Struct Biotechnol J",
+          "title": "Computational and structural biotechnology journal",
+          "essn": "2001-0370",
+          "issn": "2001-0370",
+          "nlmid": "101585369",
+          "isoabbreviation": "Comput Struct Biotechnol J"
+        },
+        "printPublicationDate": "2022-01-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "5076-5084",
+      "abstractText": "Many toxins are life-threatening to both animals and humans. However, specific antidotes are not available for most of those toxins. The molecular mechanisms underlying the toxicology of well-known toxins are not yet fully characterized. Recently, the advance in CRISPR-Cas9 technologies has greatly accelerated the process of revealing the toxic mechanisms of some common toxins on hosts from a genome-wide perspective. The high-throughput CRISPR screen has made it feasible to untangle complicated interactions between a particular toxin and its corresponding targeting tissue(s). In this review, we present an overview of recent advances in molecular dissection of toxins' cytotoxicity by using genome-wide CRISPR screens, summarize the components essential for toxin-specific CRISPR screens, and propose new strategies for future research.",
+      "affiliation": "Lab of Metabolism and Aging, School of Pharmaceutical Sciences (Shenzhen), Sun Yat-sen University, Shenzhen 518107, PR China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Natural Science Foundation of China",
+            "grantId": "31970934",
+            "orderIn": 0
+          },
+          {
+            "agency": "Guangzhou Municipal Science and Technology Project",
+            "grantId": "202002020051",
+            "orderIn": 0
+          },
+          {
+            "agency": "Basic and Applied Basic Research Foundation of Guangdong Province",
+            "grantId": "2021B1515020004",
+            "orderIn": 0
+          },
+          {
+            "agency": "Fundamental Research Funds for the Central Universities",
+            "orderIn": 0
+          },
+          {
+            "agency": "Terry Fox Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "Natural Science Foundation of Guangdong Province",
+            "grantId": "2018B030306002",
+            "orderIn": 0
+          },
+          {
+            "agency": "Basic and Applied Basic Research Foundation of Guangdong Province",
+            "grantId": "2019A050510019",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mechanism",
+          "Venom",
+          "Toxin",
+          "Toxicant",
+          "Mycotoxin",
+          "Genome-wide",
+          "Gecko",
+          "Bacterial Toxin",
+          "Ngs, Next-generation Sequencing",
+          "Nhej, Non-homologous End Joining",
+          "Sgrna, Single Guide Rna",
+          "Dsb, Double-strand Break",
+          "Crispr, Clustered Regularly Interspaced Short Palindromic Repeats",
+          "Crispr-cas9 Screen",
+          "Cisrpr",
+          "Aapcc, American Association Of Poison Control Centers",
+          "Crispra, Crispr Activation",
+          "Crispri, Crispr Interference",
+          "Gecko, Crispr Knockout Pooled Library",
+          "Mageck, Model-based Analysis Of Genome-wide Crispr-cas9 Knockout",
+          "Lof, Loss-of-function",
+          "Cbe, Cytosine Base Editor",
+          "Gof, Gain-of-function",
+          "Abe, Adenine Base Editor"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1016/j.csbj.2022.09.012"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.csbj.2022.09.012"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9489804"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9489804?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 16,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCreation": "2022-10-03",
+      "dateOfRevision": "2022-10-04",
+      "electronicPublicationDate": "2022-09-13",
+      "firstPublicationDate": "2022-09-13",
+      "firstIndexDate": "2022-10-04",
+      "fullTextReceivedDate": "2022-10-03",
+      "hasEvaluations": "N"
+    }
+  ]
+}

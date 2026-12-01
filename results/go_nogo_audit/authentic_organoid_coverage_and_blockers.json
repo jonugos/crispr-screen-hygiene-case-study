@@ -1,0 +1,212 @@
+{
+  "depmap_26q3_audit": {
+    "checked_utc": "2026-12-01T12:55:37Z",
+    "forum_26q3_status": 200,
+    "forum_26q3_title": "Announcing the 26Q3 Release",
+    "forum_mentions_150_nextgen": true,
+    "depmap_portal_endpoints": {
+      "https://depmap.org/portal/download/api/downloads": {
+        "http_status": 200,
+        "server": "nginx/1.28.3 (Ubuntu)",
+        "body_len": 4844,
+        "blocked": true
+      },
+      "https://depmap.org/portal/api/download/files": {
+        "http_status": 200,
+        "server": "nginx/1.28.3 (Ubuntu)",
+        "body_len": 4840,
+        "blocked": true
+      },
+      "https://depmap.org/portal/data_page/?tab=allData": {
+        "http_status": 200,
+        "server": "nginx/1.28.3 (Ubuntu)",
+        "body_len": 4844,
+        "blocked": true
+      }
+    },
+    "nextgen_figshare_29472362": {
+      "has_genomewide_3d_crispr_matrix": false,
+      "has_genomewide_3d_rnaseq_matrix": false,
+      "minipool_n_genes": 18,
+      "minipool_has_UROD_or_ALAS1": false,
+      "minipool_has_FDPS_or_HMGCS1": false
+    },
+    "depmap_26q3_access_blocker": "Official DepMap Portal download APIs return HTTP 403 Forbidden (nginx verification gate) in automated non-browser sessions, and 26Q3 matrices are not mirrored on Figshare API (only 26Q1 Chronos model parameters art_id=31660582)."
+  },
+  "sanger_organoid_biobank_s41586_026_10830_y": {
+    "provenance_files": [
+      {
+        "file": "model_list_20261013.csv",
+        "url": "https://cog.sanger.ac.uk/cmp/download/model_list_20261013.csv",
+        "bytes": 953924,
+        "sha256": "5e2868d7c063dfd83b8965cbab60f7531f5089968107999e316a2a38e07da6d9",
+        "status": "CACHED"
+      },
+      {
+        "file": "model_dataset_availability_20260727.csv",
+        "url": "https://cog.sanger.ac.uk/cmp/download/model_dataset_availability_20260727.csv",
+        "bytes": 305142,
+        "sha256": "4fc3a65df0c48f1ea6a01ff87fc5d77c20eb83e90b148a857c4c1cadd6c28159",
+        "status": "CACHED"
+      },
+      {
+        "file": "CRISPR_supplemental_information_20260723.csv",
+        "url": "https://cog.sanger.ac.uk/cmp/download/CRISPR_supplemental_information_20260723.csv",
+        "bytes": 765643,
+        "sha256": "02126d22c86b69d06d80d773d9cfdc3e358b9476199d91b29563a4187fc04ca8",
+        "status": "CACHED"
+      },
+      {
+        "file": "Organoids_fitness_scores_20260723.zip",
+        "url": "https://cog.sanger.ac.uk/cmp/download/Organoids_fitness_scores_20260723.zip",
+        "bytes": 21460577,
+        "sha256": "7d44232fef08a39750861037886a1924f9780043685f5e78e1f08682c566c6e2",
+        "status": "CACHED"
+      },
+      {
+        "file": "data_covariates_ALL-organoids.csv",
+        "url": "https://ndownloader.figshare.com/files/63130933",
+        "bytes": 7770,
+        "sha256": "e57603e0ae26780ef112cbdbf063818dd17837858353894ba29e75f6936e9f64",
+        "status": "CACHED"
+      },
+      {
+        "file": "data_CNV-genes_ALL-organoids.csv",
+        "url": "https://ndownloader.figshare.com/files/63130930",
+        "bytes": 233836,
+        "sha256": "811af3ba71e1c86cb56b88c2e49b2fb46c9ac9b5b79b99592f6e56581ec506fe",
+        "status": "CACHED"
+      },
+      {
+        "file": "curated_BAGEL_essential_genes_organoids_downsampling.csv",
+        "url": "https://ndownloader.figshare.com/files/63130891",
+        "bytes": 9692,
+        "sha256": "7d4a0cca8b8fa83afd9d82aed4ccb77ba3450dd604502c2c27466543d27edec9",
+        "status": "CACHED"
+      },
+      {
+        "file": "curated_BAGEL_non-essential_genes_organoids_downsampling.csv",
+        "url": "https://ndownloader.figshare.com/files/63130894",
+        "bytes": 22317,
+        "sha256": "aca6a25862a614b705f4ce04e9e5026c9931782df9d8b61ab791dd49890d8917",
+        "status": "CACHED"
+      },
+      {
+        "file": "data_RNAseq_ALL-organoids.csv",
+        "url": "https://ndownloader.figshare.com/files/63130957",
+        "bytes": 65275850,
+        "sha256": "92859e18417c3737956236e6990f8001a0d2cc352890b9355b7ed9603b6a6b1e",
+        "status": "CACHED"
+      }
+    ],
+    "cmp_total_organoid_models": 282,
+    "crispr_fc_samples": 162,
+    "rnaseq_samples": 254,
+    "cnv_samples": 255,
+    "paired_crispr_and_rnaseq_models": 161,
+    "paired_with_cnv_models": 161,
+    "unique_patients_dedup": 155,
+    "multi_sample_patients_collapsed": 6,
+    "growth_format": "Authentic 3D Tumour-Derived Organoids (Herranz-Ors et al., Nature 2026; CMP model_type=='Organoid')",
+    "tissue_distribution_dedup": {
+      "Large Intestine": 81,
+      "Esophagus": 58,
+      "Ovary": 9,
+      "Pancreas": 4,
+      "Stomach": 3
+    },
+    "overlap_with_all_2D_DepMap_Sanger_or_Unused59": 0,
+    "screen_nnmd_median_iqr": [
+      4.386054438730487,
+      3.163190149913085,
+      5.198988225665797
+    ],
+    "gene_membership_only_blind_to_values": {
+      "ALAS1": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "UROD": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "ALAD": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "HMBS": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "UROS": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "CPOX": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "PPOX": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "FECH": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "HLA-A": {
+        "in_organoid_crispr_fc": false,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": true
+      },
+      "HLA-B": {
+        "in_organoid_crispr_fc": false,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": true
+      },
+      "HLA-C": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "TUBB": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "TUBB4B": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "HMGCS1": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "FDPS": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": false
+      },
+      "PRKACA": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": true
+      },
+      "PRKAR1A": {
+        "in_organoid_crispr_fc": true,
+        "in_organoid_rnaseq": true,
+        "in_organoid_cnv": true
+      }
+    }
+  }
+}

@@ -1,0 +1,5160 @@
+{
+  "hitCount": 14,
+  "nextCursorMark": "",
+  "results": [
+    {
+      "id": "42343618",
+      "source": "MED",
+      "pmid": "42343618",
+      "pmcid": "PMC13336296",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13336296"
+        ]
+      },
+      "doi": "10.1080/15476286.2026.2694854",
+      "title": "The role of RNA modifications in cancer translational control.",
+      "authorString": "Joy M, Cleynen A, Shirokikh NE.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Joy M",
+            "lastName": "Joy",
+            "firstName": "Merin",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0004-5310-1136"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Children's Medical Research Institute, Westmead, NSW, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cleynen A",
+            "lastName": "Cleynen",
+            "firstName": "Alice",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8083-0204"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institut Montpelli\u00e9rain Alexander Grothendieck, Universit\u00e9 de Montpellier, CNRS, Montpellier, France."
+                },
+                {
+                  "affiliation": "IRL FAMSI, CNRS International Research Laboratory, Australian National University, Canberra, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shirokikh NE",
+            "lastName": "Shirokikh",
+            "firstName": "Nikolay E",
+            "initials": "NE",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8249-358X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Australian Centre for RNA Therapeutics in Cancer, School of Human Sciences, University of Western Australia, Perth, WA, Australia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8083-0204"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8249-358X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0004-5310-1136"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "23",
+        "journalIssueId": 4080127,
+        "dateOfPublication": "2026 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "RNA Biol",
+          "title": "RNA biology",
+          "essn": "1555-8584",
+          "issn": "1547-6286",
+          "nlmid": "101235328",
+          "isoabbreviation": "RNA Biol"
+        },
+        "printPublicationDate": "2026-12-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1-39",
+      "abstractText": "RNA modifications have emerged as central regulators of cancer translational control. Unlike transcriptional reprogramming, which unfolds over hours, modification-dependent translational rewiring enables rapid proteomic adaptation to the nutrient-deprived, hypoxic, and immunologically hostile tumour microenvironment. Yet most existing reviews organize epitranscriptomic mechanisms by modification type or cancer hallmark, obscuring the mechanistic logic by which chemical marks collectively reshape the translational apparatus. This review adopts a translation-centric framework, examining how the most abundant modifications on mRNAs, tRNAs, and rRNAs regulate each stage of protein synthesis in malignant cells. We survey the epitranscriptomic toolkit, including modification chemistries, enzymatic writers, readers, and erasers, and detection technologies including nanopore direct RNA sequencing. We then trace how modifications control initiation (m6A-driven mRNA circularization, cap-independent translation <i>via</i> eIF3 and eIF4G2, rRNA 2'-O-methylation-directed cap-to-IRES switching), elongation (m6A-induced ribosome stalling coupled to mRNA decay, tRNA mcm5s2U-mediated codon-biased translation, YTHDF1-dependent elongation factor recruitment), and termination (pseudouridine-mediated stop codon readthrough, NMD evasion). Crucially, we show that mRNA, tRNA, and rRNA modifications do not act in isolation but form integrated networks. For example, mRNA m6A and tRNA mcm5s2U operate on opposing arms of the same regulatory axis, with direct implications for therapeutic design. We assess the expanding drug pipeline, from the METTL3 inhibitor STC-15 now in Phase 1b/2 trials and METTL3-targeting PROTACs to FTO and ADAR1 inhibitors, and argue that biology-informed combination strategies targeting multiple modification axes will be essential for durable clinical responses.",
+      "affiliation": "Children's Medical Research Institute, Westmead, NSW, Australia.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "CNRS Postes Rouges",
+            "grantId": "2025",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Union\u2019s Horizon 2020 Research and Innovation program",
+            "grantId": "agreement No 890462",
+            "orderIn": 0
+          },
+          {
+            "agency": "Bootes Foundation",
+            "grantId": "2022",
+            "orderIn": 0
+          },
+          {
+            "agency": "Australian Research Council",
+            "grantId": "DP180100111",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Health and Medical Research Council of Australia",
+            "grantId": "GNT1175388",
+            "orderIn": 0
+          },
+          {
+            "agency": "Australian Research Council",
+            "grantId": "DP250103133",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "RNA, Messenger",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "RNA, Transfer",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Protein Biosynthesis"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Gene Expression Regulation, Neoplastic"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "RNA Processing, Post-Transcriptional"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "RNA Methylation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Epitranscriptome"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Epitranscriptomics"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "translational control",
+          "Rna Modifications",
+          "M6a",
+          "Ribosome Heterogeneity",
+          "Epitranscriptomics",
+          "Cancer Translation"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "RNA, Messenger",
+            "registryNumber": "0"
+          },
+          {
+            "name": "RNA, Transfer",
+            "registryNumber": "9014-25-9"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1080/15476286.2026.2694854"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13336296"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13336296?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-01",
+      "dateOfCreation": "2026-06-25",
+      "dateOfRevision": "2026-10-05",
+      "electronicPublicationDate": "2026-07-01",
+      "firstPublicationDate": "2026-07-01",
+      "firstIndexDate": "2026-06-25",
+      "fullTextReceivedDate": "2026-09-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40682778",
+      "source": "MED",
+      "pmid": "40682778",
+      "pmcid": "PMC12809107",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12809107"
+        ]
+      },
+      "doi": "10.1016/j.celrep.2025.115985",
+      "title": "Coordinated expression of retained introns and poison exons in renal cell carcinoma.",
+      "authorString": "Mart\u00ednez JC, Zhou M, Giri G, Tsai YH, Rowley MM, Goda GA, Aleman MM, Kim WY, Dominguez D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mart\u00ednez JC",
+            "lastName": "Mart\u00ednez",
+            "firstName": "Jos\u00e9 C",
+            "initials": "JC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Division of Hematology, Department of Medicine, School of Medicine, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Department of Pharmacology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou M",
+            "lastName": "Zhou",
+            "firstName": "Mi",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Giri G",
+            "lastName": "Giri",
+            "firstName": "Gilbert",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Curriculum in Bioinformatics and Computational Biology, University of North Carolina, Chapel Hill, NC, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tsai YH",
+            "lastName": "Tsai",
+            "firstName": "Yi-Hsuan",
+            "initials": "YH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rowley MM",
+            "lastName": "Rowley",
+            "firstName": "Meghan M",
+            "initials": "MM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Goda GA",
+            "lastName": "Goda",
+            "firstName": "Grant A",
+            "initials": "GA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Department of Chemistry, University of North Carolina, Chapel Hill, NC, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Aleman MM",
+            "lastName": "Aleman",
+            "firstName": "Maria M",
+            "initials": "MM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1714-0363"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; RNA Discovery Center, University of North Carolina, Chapel Hill, NC, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kim WY",
+            "lastName": "Kim",
+            "firstName": "William Y",
+            "initials": "WY",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Department of Pharmacology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Department of Genetics, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Division of Oncology, Department of Medicine, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA. Electronic address: wykim@med.unc.edu."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dominguez D",
+            "lastName": "Dominguez",
+            "firstName": "Daniel",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8630-2776"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Department of Pharmacology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Curriculum in Bioinformatics and Computational Biology, University of North Carolina, Chapel Hill, NC, USA; RNA Discovery Center, University of North Carolina, Chapel Hill, NC, USA. Electronic address: didoming@email.unc.edu."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1714-0363"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8630-2776"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "8",
+        "volume": "44",
+        "journalIssueId": 3987858,
+        "dateOfPublication": "2025 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cell Rep",
+          "title": "Cell reports",
+          "essn": "2211-1247",
+          "issn": "2211-1247",
+          "nlmid": "101573691",
+          "isoabbreviation": "Cell Rep"
+        },
+        "printPublicationDate": "2025-08-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "115985",
+      "abstractText": "The regulation and impact of tumor-specific isoforms in cancer is challenging to understand, with unclear links between oncogenic signaling and mRNA processing and decay. Using transcriptomic analyses and experimental validation, we demonstrate that clear cell renal cell carcinoma (ccRCC) tumors exhibit coordinated intron retention (IR) and poison exon (PE) inclusion, generating transcripts targeted by nonsense-mediated decay (NMD). ccRCC tumors segregate into two subtypes based on IR: tumors with low IR levels and those with high IR levels, the latter associated with aggressive clinical features and poorer survival. We identify mammalian target of rapamycin (mTOR) signaling as a key modulator of IR and PE inclusion, showing mTOR inhibition significantly increases NMD-targeted isoforms, linking mTOR signaling with RNA surveillance pathways. Additionally, tumors with high IR levels exhibit increased T cell infiltration signatures. Collectively, these findings reveal a mechanism by which aggressive ccRCC tumors sustain aberrant RNA isoforms, offering insights for biomarker and therapeutic development.",
+      "affiliation": "Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Division of Hematology, Department of Medicine, School of Medicine, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA; Department of Pharmacology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NIH National Institute of General Medical Sciences",
+            "orderIn": 0
+          },
+          {
+            "agency": "US Department of Defense",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "K12 CA120780",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIH National Cancer Institute",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R35 GM142864",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "T32 CA244125",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "R01 CA290597",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "T32 CA285257",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Carcinoma, Renal Cell",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Kidney Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Signal Transduction"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Gene Expression Regulation, Neoplastic"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Introns",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Exons",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "TOR Serine-Threonine Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Nonsense Mediated mRNA Decay",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Immunotherapy",
+          "Mtor",
+          "Clear Cell Renal Cell Carcinoma",
+          "Intron Retention",
+          "Cancer Genomics",
+          "Nonsense-mediated Decay",
+          "Poison Exons",
+          "Cp: Cancer",
+          "Cp: Genomics"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "TOR Serine-Threonine Kinases",
+            "registryNumber": "EC 2.7.11.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1016/j.celrep.2025.115985"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12809107"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12809107?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 3,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "Y",
+      "dbCrossReferenceList": {
+        "dbName": [
+          "EMBL"
+        ]
+      },
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "Y",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "Y",
+      "manuscriptId": "NIHMS2107239",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-08-29",
+      "dateOfCreation": "2025-07-19",
+      "dateOfRevision": "2026-01-19",
+      "electronicPublicationDate": "2025-07-17",
+      "firstPublicationDate": "2025-07-17",
+      "firstIndexDate": "2025-07-20",
+      "fullTextReceivedDate": "2026-01-17",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37350942",
+      "source": "MED",
+      "pmid": "37350942",
+      "pmcid": "PMC10282757",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10282757"
+        ]
+      },
+      "doi": "10.3389/fonc.2023.1168143",
+      "title": "Paralog-based synthetic lethality: rationales and applications.",
+      "authorString": "Xin Y, Zhang Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Xin Y",
+            "lastName": "Xin",
+            "firstName": "Yucui",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Innovation Center, Beijing StoneWise Technology Co Ltd., Beijing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang Y",
+            "lastName": "Zhang",
+            "firstName": "Yingsheng",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2520-3923"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Innovation Center, Beijing StoneWise Technology Co Ltd., Beijing, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2520-3923"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "13",
+        "journalIssueId": 3497087,
+        "dateOfPublication": "2023 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Front Oncol",
+          "title": "Frontiers in oncology",
+          "essn": "2234-943X",
+          "issn": "2234-943X",
+          "nlmid": "101568867",
+          "isoabbreviation": "Front Oncol"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "1168143",
+      "abstractText": "Tumor cells can result from gene mutations and over-expression. Synthetic lethality (SL) offers a desirable setting where cancer cells bearing one mutated gene of an SL gene pair can be specifically targeted by disrupting the function of the other genes, while leaving wide-type normal cells unharmed. Paralogs, a set of homologous genes that have diverged from each other as a consequence of gene duplication, make the concept of SL feasible as the loss of one gene does not affect the cell's survival. Furthermore, homozygous loss of paralogs in tumor cells is more frequent than singletons, making them ideal SL targets. Although high-throughput CRISPR-Cas9 screenings have uncovered numerous paralog-based SL pairs, the unclear mechanisms of targeting these gene pairs and the difficulty in finding specific inhibitors that exclusively target a single but not both paralogs hinder further clinical development. Here, we review the potential mechanisms of paralog-based SL given their function and genetic combination, and discuss the challenge and application prospects of paralog-based SL in cancer therapeutic discovery.",
+      "affiliation": "The Innovation Center, Beijing StoneWise Technology Co Ltd., Beijing, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Mechanism",
+          "Cancer therapy",
+          "Paralog",
+          "Synthetic Lethality",
+          "Clinical Prospect"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fonc.2023.1168143"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10282757"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10282757?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 11,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2023-06-23",
+      "dateOfRevision": "2024-09-29",
+      "electronicPublicationDate": "2023-06-07",
+      "firstPublicationDate": "2023-06-07",
+      "firstIndexDate": "2023-06-23",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36335095",
+      "source": "MED",
+      "pmid": "36335095",
+      "pmcid": "PMC9637146",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9637146"
+        ]
+      },
+      "doi": "10.1038/s41420-022-01232-w",
+      "title": "SMG6 regulates DNA damage and cell survival in Hippo pathway kinase LATS2-inactivated malignant mesothelioma.",
+      "authorString": "Suzuki K, Tange M, Yamagishi R, Hanada H, Mukai S, Sato T, Tanaka T, Akashi T, Kadomatsu K, Maeda T, Miida T, Takeuchi I, Murakami H, Sekido Y, Murakami-Tonami Y.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Suzuki K",
+            "lastName": "Suzuki",
+            "firstName": "Koya",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Clinical Laboratory of Medicine, Juntendo University Graduate School of Medicine, Tokyo, Japan."
+                },
+                {
+                  "affiliation": "Research Institute for Diseases of Old Age, Juntendo University Graduate School of Medicine, Tokyo, Japan."
+                },
+                {
+                  "affiliation": "Cancer Molecular Genetics Lab, Tokyo University of Technology Graduate School of Bionics, Tokyo, Japan."
+                },
+                {
+                  "affiliation": "Advanced Comprehensive Research Organization, Teikyo University, Tokyo, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tange M",
+            "lastName": "Tange",
+            "firstName": "Masaki",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Cancer Molecular Genetics Lab, Tokyo University of Technology Graduate School of Bionics, Tokyo, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yamagishi R",
+            "lastName": "Yamagishi",
+            "firstName": "Ryota",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathophysiology, Osaka Metropolitan University Graduate School of Medicine, Osaka, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hanada H",
+            "lastName": "Hanada",
+            "firstName": "Hiroyuki",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Advanced Intelligence Project, RIKEN, Tokyo, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mukai S",
+            "lastName": "Mukai",
+            "firstName": "Satomi",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0006-7988-6634"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Cancer Biology, Aichi Cancer Center Research Institute, Nagoya, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sato T",
+            "lastName": "Sato",
+            "firstName": "Tatsuhiro",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0689-1794"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Cancer Biology, Aichi Cancer Center Research Institute, Nagoya, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tanaka T",
+            "lastName": "Tanaka",
+            "firstName": "Takeshi",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Interprotein Corporation, Sagamihara, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Akashi T",
+            "lastName": "Akashi",
+            "firstName": "Tomohiro",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Integrative Cellular Informatics, Nagoya University Graduate School of Medicine, Nagoya, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kadomatsu K",
+            "lastName": "Kadomatsu",
+            "firstName": "Kenji",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry, Nagoya University Graduate School of Medicine, Nagoya, Japan."
+                },
+                {
+                  "affiliation": "Institute for Glyco-core Research (iGCORE), Nagoya University, Nagoya, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Maeda T",
+            "lastName": "Maeda",
+            "firstName": "Tohru",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmacy, Kinjo Gakuin University, Nagoya, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Miida T",
+            "lastName": "Miida",
+            "firstName": "Takashi",
+            "initials": "T",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4294-8030"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Clinical Laboratory of Medicine, Juntendo University Graduate School of Medicine, Tokyo, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Takeuchi I",
+            "lastName": "Takeuchi",
+            "firstName": "Ichiro",
+            "initials": "I",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Advanced Intelligence Project, RIKEN, Tokyo, Japan."
+                },
+                {
+                  "affiliation": "Graduate School of Engineering, Nagoya University, Nagoya, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Murakami H",
+            "lastName": "Murakami",
+            "firstName": "Hiroshi",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biological Sciences, Faculty of Science and Engineering, Chuo University, Tokyo, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sekido Y",
+            "lastName": "Sekido",
+            "firstName": "Yoshitaka",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2428-3848"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Cancer Biology, Aichi Cancer Center Research Institute, Nagoya, Japan."
+                },
+                {
+                  "affiliation": "Division of Molecular and Cellular Oncology, Nagoya University Graduate School of Medicine, Nagoya, Japan."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Murakami-Tonami Y",
+            "lastName": "Murakami-Tonami",
+            "firstName": "Yuko",
+            "initials": "Y",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6347-1630"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Clinical Laboratory of Medicine, Juntendo University Graduate School of Medicine, Tokyo, Japan. murakamiyk@stf.teu.ac.jp."
+                },
+                {
+                  "affiliation": "Cancer Molecular Genetics Lab, Tokyo University of Technology Graduate School of Bionics, Tokyo, Japan. murakamiyk@stf.teu.ac.jp."
+                },
+                {
+                  "affiliation": "Division of Cancer Biology, Aichi Cancer Center Research Institute, Nagoya, Japan. murakamiyk@stf.teu.ac.jp."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0689-1794"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2428-3848"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4294-8030"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6347-1630"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0006-7988-6634"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "8",
+        "journalIssueId": 3448665,
+        "dateOfPublication": "2022 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Cell Death Discov",
+          "title": "Cell death discovery",
+          "essn": "2058-7716",
+          "issn": "2058-7716",
+          "nlmid": "101665035",
+          "isoabbreviation": "Cell Death Discov"
+        },
+        "printPublicationDate": "2022-11-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "446",
+      "abstractText": "Many genes responsible for Malignant mesothelioma (MM) have been identified as tumor suppressor genes and it is difficult to target these genes directly at a molecular level. We searched for the gene which showed synthetic lethal phenotype with LATS2, one of the MM causative genes and one of the kinases in the Hippo pathway. Here we showed that knockdown of SMG6 results in synthetic lethality in LATS2-inactivated cells. We found that this synthetic lethality required the nuclear translocation of YAP1 and TAZ. Both are downstream factors of the Hippo pathway. We also demonstrated that this synthetic lethality did not require SMG6 in nonsense-mediated mRNA decay (NMD) but in regulating telomerase reverse transcriptase (TERT) activity. In addition, the RNA-dependent DNA polymerase (RdDP) activity of TERT was required for this synthetic lethal phenotype. We confirmed the inhibitory effects of LATS2 and SMG6 on cell proliferation in vivo. The result suggests an interaction between the Hippo and TERT signaling pathways. We also propose that SMG6 and TERT are novel molecular target candidates for LATS2-inactivated cancers such as MM.",
+      "affiliation": "Department of Clinical Laboratory of Medicine, Juntendo University Graduate School of Medicine, Tokyo, Japan.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP19K16809",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP16H04706",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science (JSPS)",
+            "grantId": "JP16H04706",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science (JSPS)",
+            "grantId": "JP21K06863",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP25290053",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science (JSPS)",
+            "grantId": "JP17K18436",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP21K06863",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science (JSPS)",
+            "grantId": "JP25290053",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science (JSPS)",
+            "grantId": "JP19K16809",
+            "orderIn": 0
+          },
+          {
+            "agency": "Japan Agency for Medical Research and Development (AMED)",
+            "grantId": "JP19ck0106368",
+            "orderIn": 0
+          },
+          {
+            "agency": "Foundation for the Promotion of Cancer Research",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP15K08325",
+            "orderIn": 0
+          },
+          {
+            "agency": "Takeda Medical Research Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP17K18436",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science (JSPS)",
+            "grantId": "JP18K06979",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science (JSPS)",
+            "grantId": "JP15K08325",
+            "orderIn": 0
+          },
+          {
+            "agency": "MEXT | Japan Society for the Promotion of Science",
+            "grantId": "JP18K06979",
+            "orderIn": 0
+          },
+          {
+            "agency": "Japan Agency for Medical Research and Development",
+            "grantId": "JP19ck0106368",
+            "orderIn": 0
+          },
+          {
+            "agency": "Aichi Cancer Research Foundation",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.nature.com/articles/s41420-022-01232-w.pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41420-022-01232-w"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9637146"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9637146?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 11,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "pdb",
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2022-11-06",
+      "dateOfRevision": "2022-11-08",
+      "electronicPublicationDate": "2022-11-05",
+      "firstPublicationDate": "2022-11-05",
+      "firstIndexDate": "2022-11-06",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "35014671",
+      "source": "MED",
+      "pmid": "35014671",
+      "pmcid": "PMC8764416",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC8764416"
+        ]
+      },
+      "doi": "10.1242/dmm.049233",
+      "title": "Alternative RNA splicing in tumour heterogeneity, plasticity and therapy.",
+      "authorString": "\u00d6ther-Gee Pohl S, Myant KB.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "\u00d6ther-Gee Pohl S",
+            "lastName": "\u00d6ther-Gee Pohl",
+            "firstName": "Sebastian",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Cancer Research UK Edinburgh Centre, Institute of Genetics of Cancer, The University of Edinburgh, Western General Hospital, Edinburgh EH4 2XU, UK."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Myant KB",
+            "lastName": "Myant",
+            "firstName": "Kevin B",
+            "initials": "KB",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8017-1093"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Cancer Research UK Edinburgh Centre, Institute of Genetics of Cancer, The University of Edinburgh, Western General Hospital, Edinburgh EH4 2XU, UK."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8017-1093"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "15",
+        "journalIssueId": 3292793,
+        "dateOfPublication": "2022 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Dis Model Mech",
+          "title": "Disease models & mechanisms",
+          "essn": "1754-8411",
+          "issn": "1754-8403",
+          "nlmid": "101483332",
+          "isoabbreviation": "Dis Model Mech"
+        },
+        "printPublicationDate": "2022-01-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "dmm049233",
+      "abstractText": "Alternative splicing is a process by which a single gene is able to encode multiple different protein isoforms. It is regulated by the inclusion or exclusion of introns and exons that are joined in different patterns prior to protein translation, thus enabling transcriptomic and proteomic diversity. It is now widely accepted that alternative splicing is dysregulated across nearly all cancer types. This widespread dysregulation means that nearly all cellular processes are affected - these include processes synonymous with the hallmarks of cancer - evasion of apoptosis, tissue invasion and metastasis, altered cellular metabolism, genome instability and drug resistance. Emerging evidence indicates that the dysregulation of alternative splicing also promotes a permissive environment for increased tumour heterogeneity and cellular plasticity. These are fundamental regulators of a patient's response to therapy. In this Review, we introduce the mechanisms of alternative splicing and the role of aberrant splicing in cancer, with particular focus on newfound evidence of alternative splicing promoting tumour heterogeneity, cellular plasticity and altered metabolism. We discuss recent in vivo models generated to study alternative splicing and the importance of these for understanding complex tumourigenic processes. Finally, we review the effects of alternative splicing on immune evasion, cell death and genome instability, and how targeting these might enhance therapeutic efficacy.",
+      "affiliation": "Cancer Research UK Edinburgh Centre, Institute of Genetics of Cancer, The University of Edinburgh, Western General Hospital, Edinburgh EH4 2XU, UK.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Cancer Research UK",
+            "acronym": "CRUK_",
+            "grantId": "A25808",
+            "orderIn": 0
+          },
+          {
+            "agency": "Cancer Research UK",
+            "acronym": "CRUK_",
+            "grantId": "25808",
+            "orderIn": 0
+          },
+          {
+            "agency": "Cancer Research UK",
+            "acronym": "CRUK_",
+            "grantId": "19166",
+            "orderIn": 0
+          },
+          {
+            "agency": "Cancer Research UK",
+            "acronym": "CRUK_",
+            "grantId": "11378",
+            "orderIn": 0
+          },
+          {
+            "agency": "Cancer Research UK",
+            "acronym": "CRUK_",
+            "grantId": "A19166",
+            "orderIn": 0
+          },
+          {
+            "agency": "European Research Council",
+            "acronym": "ERC_",
+            "orderIn": 0
+          },
+          {
+            "agency": "Chief Scientist Office",
+            "acronym": "CSO_",
+            "grantId": "SCAF/16/01",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteomics"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "RNA Splicing"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Alternative Splicing",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Introns"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Carcinogenesis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "RNA splicing",
+          "Colorectal Cancer",
+          "Tumour Heterogeneity",
+          "Cellular Plasticity"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1242/dmm.049233"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1242/dmm.049233"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1242/dmm.049233"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8764416"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC8764416?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 25,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-03-31",
+      "dateOfCreation": "2022-01-11",
+      "dateOfRevision": "2025-05-30",
+      "electronicPublicationDate": "2022-01-11",
+      "firstPublicationDate": "2022-01-11",
+      "firstIndexDate": "2022-01-12",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40427188",
+      "source": "MED",
+      "pmid": "40427188",
+      "pmcid": "PMC12109964",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12109964"
+        ]
+      },
+      "doi": "10.3390/cancers17101691",
+      "title": "Interleukin-6 Is a Crucial Factor in Shaping the Inflammatory Tumor Microenvironment in Ovarian Cancer and Determining Its Hot or Cold Nature with Diagnostic and Prognostic Utilities.",
+      "authorString": "Amer H, Flanagan KL, Kampan NC, Itsiopoulos C, Scott CL, Kartikasari AER, Plebanski M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Amer H",
+            "lastName": "Amer",
+            "firstName": "Hina",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6359-4956"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Health and Biomedical Sciences, RMIT University, Bundoora, VIC 3082, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Flanagan KL",
+            "lastName": "Flanagan",
+            "firstName": "Katie L",
+            "initials": "KL",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1575-1953"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Health and Biomedical Sciences, RMIT University, Bundoora, VIC 3082, Australia."
+                },
+                {
+                  "affiliation": "School of Medicine and Health Sciences, University of Tasmania, Launceston, TAS 7250, Australia."
+                },
+                {
+                  "affiliation": "Tasmanian Vaccine Trial Centre, Clifford Craig Foundation, Launceston General Hospital, Launceston, TAS 7250, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kampan NC",
+            "lastName": "Kampan",
+            "firstName": "Nirmala C",
+            "initials": "NC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Obstetrics and Gynecology, Faculty of Medicine, Universiti Kebangsaan Malaysia, Kuala Lumpur 56000, Malaysia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Itsiopoulos C",
+            "lastName": "Itsiopoulos",
+            "firstName": "Catherine",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Health and Biomedical Sciences, RMIT University, Bundoora, VIC 3082, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Scott CL",
+            "lastName": "Scott",
+            "firstName": "Clare L",
+            "initials": "CL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Walter and Eliza Hall Institute of Medical Research, Parkville, VIC 3052, Australia."
+                },
+                {
+                  "affiliation": "Faculty of Medicine, Dentistry, and Health Sciences, The University of Melbourne, Parkville, VIC 3052, Australia."
+                },
+                {
+                  "affiliation": "The Royal Women's Hospital, Parkville, VIC 3052, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kartikasari AER",
+            "lastName": "Kartikasari",
+            "firstName": "Apriliana E R",
+            "initials": "AER",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8115-4866"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Health and Biomedical Sciences, RMIT University, Bundoora, VIC 3082, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Plebanski M",
+            "lastName": "Plebanski",
+            "firstName": "Magdalena",
+            "initials": "M",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6889-3667"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Health and Biomedical Sciences, RMIT University, Bundoora, VIC 3082, Australia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6889-3667"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1575-1953"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6359-4956"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8115-4866"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "17",
+        "journalIssueId": 3948063,
+        "dateOfPublication": "2025 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cancers (Basel)",
+          "title": "Cancers",
+          "essn": "2072-6694",
+          "issn": "2072-6694",
+          "nlmid": "101526829",
+          "isoabbreviation": "Cancers (Basel)"
+        },
+        "printPublicationDate": "2025-05-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "1691",
+      "abstractText": "Ovarian cancer (OC) remains the leading cause of cancer-related deaths among women, often diagnosed at advanced stages due to the lack of effective early diagnostic procedures. To reduce the high mortality rates in OC, reliable biomarkers are urgently needed, especially to detect OC at its earliest stage, predict specific drug responses, and monitor patients. The cytokine interleukin-6 (IL6) is associated with low survival rates, treatment resistance, and recurrence. In this review, we summarize the role of IL6 in inflammation and how IL6 contributes to ovarian tumorigenesis within the tumor microenvironment, influencing whether the tumor is subsequently classified as \"hot\" or \"cold\". We further dissect the molecular and cellular mechanisms through which IL6 production and downstream signaling are regulated, to enhance our understanding of its involvement in OC development, as well as OC resistance to treatment. We highlight the potential of IL6 to be used as a reliable diagnostic biomarker to help detect OC at its earliest stage, and as a part of predictive and prognostic signatures to improve OC management. We further discuss ways to leverage artificial intelligence and machine learning to integrate IL6 into diverse biomarker-based strategies.",
+      "affiliation": "School of Health and Biomedical Sciences, RMIT University, Bundoora, VIC 3082, Australia.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Health and Medical Research Council (NHMRC)",
+            "grantId": "DIP-2021-016",
+            "orderIn": 0
+          },
+          {
+            "agency": "National University of Malaysia (UKM)",
+            "grantId": "2011747",
+            "orderIn": 0
+          },
+          {
+            "agency": "RMIT",
+            "grantId": "2011747",
+            "orderIn": 0
+          },
+          {
+            "agency": "RMIT",
+            "grantId": "DIP-2021-016",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Health and Medical Research Council (NHMRC)",
+            "grantId": "2011747",
+            "orderIn": 0
+          },
+          {
+            "agency": "National University of Malaysia (UKM)",
+            "grantId": "DIP-2021-016",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Drug resistance",
+          "Artificial intelligence",
+          "Diagnosis",
+          "Inflammation",
+          "Interleukin 6",
+          "Ovarian cancer",
+          "Prognosis",
+          "Metastasis",
+          "Tumor Microenvironment",
+          "Machine Learning",
+          "Immune Evasion",
+          "Hot And Cold Tumors"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/2072-6694/17/10/1691/pdf?version=1747476954"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/cancers17101691"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12109964"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12109964?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 19,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-05-28",
+      "dateOfRevision": "2025-05-31",
+      "electronicPublicationDate": "2025-05-17",
+      "firstPublicationDate": "2025-05-17",
+      "firstIndexDate": "2025-05-28",
+      "fullTextReceivedDate": "2025-12-02",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36295658",
+      "source": "MED",
+      "pmid": "36295658",
+      "pmcid": "PMC9608248",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9608248"
+        ]
+      },
+      "doi": "10.3390/medicina58101498",
+      "title": "Sensitivities and Dependencies of <i>BRAF</i> Mutant Colorectal Cancer Cell Lines with or without <i>PIK3CA</i> Mutations for Discovery of Vulnerabilities with Therapeutic Potential.",
+      "authorString": "Voutsadakis IA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Voutsadakis IA",
+            "lastName": "Voutsadakis",
+            "firstName": "Ioannis A",
+            "initials": "IA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9301-5951"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Algoma District Cancer Program, Sault Area Hospital, 750 Great Northern Road, Sault Ste. Marie, ON P6B 0A8, Canada."
+                },
+                {
+                  "affiliation": "Section of Internal Medicine, Division of Clinical Sciences, Northern Ontario School of Medicine, Sudbury, ON P3E 2C6, Canada."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9301-5951"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "58",
+        "journalIssueId": 3445583,
+        "dateOfPublication": "2022 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "Medicina (Kaunas)",
+          "title": "Medicina (Kaunas, Lithuania)",
+          "essn": "1648-9144",
+          "issn": "1010-660X",
+          "nlmid": "9425208",
+          "isoabbreviation": "Medicina (Kaunas)"
+        },
+        "printPublicationDate": "2022-10-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "1498",
+      "abstractText": "<i>Background:</i> Colorectal cancer represents a common malignancy and remains incurable in the metastatic stage. Identification of molecular alterations that are present in colorectal cancer has led to the introduction of targeted therapies that improve outcomes. <i>BRAF</i> and <i>PIK3CA</i> mutations are observed in a subset of colorectal cancers. Colorectal cancers bearing <i>BRAF</i> mutations may be treated with specific BRAF inhibitors. These drugs benefit patients with <i>BRAF</i> mutant colorectal cancers but responses are rather brief, and progression is the rule. In contrast, no PI3K inhibitors have proven successful yet in the disease. Thus, new treatments to supplement the currently available drugs would be welcome to further improve survival. <i>Methods:</i> Profiled colorectal cancer cell lines from the Cancer Cell Line Encyclopedia (CCLE) were examined for <i>BRAF</i> and <i>PIK3CA</i> mutations and were interrogated for molecular characteristics and concomitant alterations that mirror clinical sample alterations. The Genomics of Drug Sensitivity in Cancer (GDSC) project was used for determination of drug sensitivities of <i>BRAF</i> mutated colorectal cell lines with or without concomitant <i>PIK3CA</i> mutations. The Cancer Dependency Map project served as the basis for identification of molecular dependencies and vulnerabilities in these cell lines. <i>Results:</i> CCLE includes 84 colorectal cancer cell lines, which recapitulate the molecular landscape of colorectal cancer. Of these, 23 and 24 cell lines possess <i>BRAF</i> and <i>PIK3CA</i> mutations, respectively. Seven <i>BRAF</i> mutant cell lines have V600E mutations and 14 <i>PIK3CA</i> mutant cell lines have hotspot helical or kinase domain mutations. V600E <i>BRAF</i> mutant cell lines with or without hotspot <i>PIK3CA</i> mutations are heterogeneous in their MSI status and mimic colorectal cancer tissues in other prevalent abnormalities including <i>APC</i> and <i>TP53</i> mutations. Essential genes for survival include <i>CTNNB1</i>, <i>WRN</i>, and pyrimidine metabolism enzyme <i>CAD</i>. Besides <i>BRAF</i> mutations, BRAF inhibitor sensitivity in colorectal cancer cell lines is conferred by <i>SACS</i> mutations and <i>PRKN</i> locus loss. <i>Conclusions:</i> Colorectal cancer cell lines bearing the frequent <i>BRAF</i> and <i>PIK3CA</i> mutations present many alterations of the parental cancer tissue. Described vulnerabilities represent leads for therapeutic exploration in colorectal cancers with the corresponding alterations.",
+      "affiliation": "Algoma District Cancer Program, Sault Area Hospital, 750 Great Northern Road, Sault Ste. Marie, ON P6B 0A8, Canada.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Colorectal Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Pyrimidines",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Proto-Oncogene Proteins B-raf",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Kinase Inhibitors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TU",
+                  "qualifierName": "therapeutic use"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mutation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Class I Phosphatidylinositol 3-Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Signal transduction",
+          "Colon cancer",
+          "Targeted Therapy",
+          "Dependencies",
+          "Cell Line Models"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "PIK3CA protein, human",
+            "registryNumber": "EC 2.7.1.137"
+          },
+          {
+            "name": "Pyrimidines",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Protein Kinase Inhibitors",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Proto-Oncogene Proteins B-raf",
+            "registryNumber": "EC 2.7.11.1"
+          },
+          {
+            "name": "Class I Phosphatidylinositol 3-Kinases",
+            "registryNumber": "EC 2.7.1.137"
+          },
+          {
+            "name": "BRAF protein, human",
+            "registryNumber": "EC 2.7.11.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.mdpi.com/1648-9144/58/10/1498/pdf?version=1666343759"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/medicina58101498"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9608248"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9608248?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 9,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2022-10-31",
+      "dateOfCreation": "2022-10-27",
+      "dateOfRevision": "2022-10-31",
+      "electronicPublicationDate": "2022-10-21",
+      "firstPublicationDate": "2022-10-21",
+      "firstIndexDate": "2022-10-28",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "32785687",
+      "source": "MED",
+      "pmid": "32785687",
+      "pmcid": "PMC7659715",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC7659715"
+        ]
+      },
+      "doi": "10.1083/jcb.202006159",
+      "title": "Crippling life support for SARS-CoV-2 and other viruses through synthetic lethality.",
+      "authorString": "Mast FD, Navare AT, van der Sloot AM, Coulombe-Huntington J, Rout MP, Baliga NS, Kaushansky A, Chait BT, Aderem A, Rice CM, Sali A, Tyers M, Aitchison JD.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mast FD",
+            "lastName": "Mast",
+            "firstName": "Fred D",
+            "initials": "FD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2177-6647"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Global Infectious Disease Research, Seattle Children's Research Institute, Seattle, WA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Navare AT",
+            "lastName": "Navare",
+            "firstName": "Arti T",
+            "initials": "AT",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-7171-2406"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Global Infectious Disease Research, Seattle Children's Research Institute, Seattle, WA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "van der Sloot AM",
+            "lastName": "van der Sloot",
+            "firstName": "Almer M",
+            "initials": "AM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0049-2044"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Research in Immunology and Cancer, Universit\u00e9 de Montr\u00e9al, Montreal, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Coulombe-Huntington J",
+            "lastName": "Coulombe-Huntington",
+            "firstName": "Jasmin",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Research in Immunology and Cancer, Universit\u00e9 de Montr\u00e9al, Montreal, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rout MP",
+            "lastName": "Rout",
+            "firstName": "Michael P",
+            "initials": "MP",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Cellular and Structural Biology, The Rockefeller University, New York, NY."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Baliga NS",
+            "lastName": "Baliga",
+            "firstName": "Nitin S",
+            "initials": "NS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Systems Biology, Seattle, WA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kaushansky A",
+            "lastName": "Kaushansky",
+            "firstName": "Alexis",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-5721-258X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Global Infectious Disease Research, Seattle Children's Research Institute, Seattle, WA."
+                },
+                {
+                  "affiliation": "Department of Pediatrics, University of Washington, Seattle, WA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chait BT",
+            "lastName": "Chait",
+            "firstName": "Brian T",
+            "initials": "BT",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Mass Spectrometry and Gaseous Ion Chemistry, The Rockefeller University, New York, NY."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Aderem A",
+            "lastName": "Aderem",
+            "firstName": "Alan",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Global Infectious Disease Research, Seattle Children's Research Institute, Seattle, WA."
+                },
+                {
+                  "affiliation": "Department of Pediatrics, University of Washington, Seattle, WA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rice CM",
+            "lastName": "Rice",
+            "firstName": "Charles M",
+            "initials": "CM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Virology and Infectious Disease, The Rockefeller University, New York, NY."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sali A",
+            "lastName": "Sali",
+            "firstName": "Andrej",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Bioengineering and Therapeutic Sciences, Department of Pharmaceutical Chemistry, and California Institute for Quantitative Biosciences, University of California, San Francisco, San Francisco, CA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tyers M",
+            "lastName": "Tyers",
+            "firstName": "Mike",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Research in Immunology and Cancer, Universit\u00e9 de Montr\u00e9al, Montreal, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Aitchison JD",
+            "lastName": "Aitchison",
+            "firstName": "John D",
+            "initials": "JD",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Center for Global Infectious Disease Research, Seattle Children's Research Institute, Seattle, WA."
+                },
+                {
+                  "affiliation": "Department of Pediatrics, University of Washington, Seattle, WA."
+                },
+                {
+                  "affiliation": "Department of Biochemistry, University of Washington, Seattle, WA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5721-258X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8486-7469"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2177-6647"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7171-2406"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0049-2044"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "recommended_reviews",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "219",
+        "journalIssueId": 2979393,
+        "dateOfPublication": "2020 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2020,
+        "journal": {
+          "medlineAbbreviation": "J Cell Biol",
+          "title": "The Journal of cell biology",
+          "essn": "1540-8140",
+          "issn": "0021-9525",
+          "nlmid": "0375356",
+          "isoabbreviation": "J Cell Biol"
+        },
+        "printPublicationDate": "2020-10-01"
+      },
+      "pubYear": "2020",
+      "pageInfo": "e202006159",
+      "abstractText": "With the rapid global spread of SARS-CoV-2, we have become acutely aware of the inadequacies of our ability to respond to viral epidemics. Although disrupting the viral life cycle is critical for limiting viral spread and disease, it has proven challenging to develop targeted and selective therapeutics. Synthetic lethality offers a promising but largely unexploited strategy against infectious viral disease; as viruses infect cells, they abnormally alter the cell state, unwittingly exposing new vulnerabilities in the infected cell. Therefore, we propose that effective therapies can be developed to selectively target the virally reconfigured host cell networks that accompany altered cellular states to cripple the host cell that has been converted into a virus factory, thus disrupting the viral life cycle.",
+      "affiliation": "Center for Global Infectious Disease Research, Seattle Children's Research Institute, Seattle, WA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01 GM101183",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "U19 AI100627",
+            "orderIn": 0
+          },
+          {
+            "agency": "G. Harold and Leila Y. Mathers Charitable Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01 AI141953",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R01 GM112108",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R21 AI151344",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "U19 AI135976",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "P01 AI138398-S1",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "P41 GM109824",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "R01 AI032972",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01 AI091707",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "R01 AI128215",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R01 GM083960",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "U19 AI135976",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "U19 AI135990",
+            "orderIn": 0
+          },
+          {
+            "agency": "Canadian Institutes for Health Research",
+            "grantId": "FDN-167277",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "R01 AI189657",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R01 GM101183",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "U19 AI111825",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "P41 GM109824",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01 AI032972",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01 AI128215",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "R01 AI141953",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01 GM112108",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "U19 AI100627",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "U19 AI111276",
+            "orderIn": 0
+          },
+          {
+            "agency": "George Mason University",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "R01 CA228351",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01 CA228351",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "U19 AI111276",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "GM 109824",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIH HHS",
+            "acronym": "OD",
+            "grantId": "R01 OD010929",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "R21 AI151344",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "U19 AI111825",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "U19AI135990",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIAID NIH HHS",
+            "acronym": "AI",
+            "grantId": "R01 AI091707",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R01GM083960",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "RNA Viruses",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PH",
+                  "qualifierName": "physiology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Virus Diseases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Immunologic Factors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Antiviral Agents",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Virus Replication",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Metabolic Networks and Pathways",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Drug Discovery"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Interaction Maps"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteolysis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Host Microbial Interactions",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Antiviral Agents",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Immunologic Factors",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1083/jcb.202006159"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7659715"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC7659715?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 28,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-sa",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2020-08-31",
+      "dateOfCreation": "2020-08-14",
+      "dateOfRevision": "2026-03-07",
+      "firstPublicationDate": "2020-10-01",
+      "firstIndexDate": "2020-08-14",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36040810",
+      "source": "MED",
+      "pmid": "36040810",
+      "pmcid": "PMC9675470",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9675470"
+        ]
+      },
+      "doi": "10.1172/jci.insight.158755",
+      "title": "VRK1 as a synthetic lethal target in VRK2 promoter-methylated cancers of the nervous system.",
+      "authorString": "So J, Mabe NW, Englinger B, Chow KH, Moyer SM, Yerrum S, Trissal MC, Marques JG, Kwon JJ, Shim B, Pal S, Panditharatna E, Quinn T, Schaefer DA, Jeong D, Mayhew DL, Hwang J, Beroukhim R, Ligon KL, Stegmaier K, Filbin MG, Hahn WC.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "So J",
+            "lastName": "So",
+            "firstName": "Jonathan",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-9919-2476"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mabe NW",
+            "lastName": "Mabe",
+            "firstName": "Nathaniel W",
+            "initials": "NW",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2675-652X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Englinger B",
+            "lastName": "Englinger",
+            "firstName": "Bernhard",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Urology, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chow KH",
+            "lastName": "Chow",
+            "firstName": "Kin-Hoe",
+            "initials": "KH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncologic Pathology and."
+                },
+                {
+                  "affiliation": "Center for Patient Derived Models, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Moyer SM",
+            "lastName": "Moyer",
+            "firstName": "Sydney M",
+            "initials": "SM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-2911-4058"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yerrum S",
+            "lastName": "Yerrum",
+            "firstName": "Smitha",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncologic Pathology and."
+                },
+                {
+                  "affiliation": "Center for Patient Derived Models, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Trissal MC",
+            "lastName": "Trissal",
+            "firstName": "Maria C",
+            "initials": "MC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Marques JG",
+            "lastName": "Marques",
+            "firstName": "Joana G",
+            "initials": "JG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kwon JJ",
+            "lastName": "Kwon",
+            "firstName": "Jason J",
+            "initials": "JJ",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3053-2919"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shim B",
+            "lastName": "Shim",
+            "firstName": "Brian",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3032-2049"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pal S",
+            "lastName": "Pal",
+            "firstName": "Sangita",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Panditharatna E",
+            "lastName": "Panditharatna",
+            "firstName": "Eshini",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4530-7298"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Quinn T",
+            "lastName": "Quinn",
+            "firstName": "Thomas",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Oncologic Pathology and."
+                },
+                {
+                  "affiliation": "Center for Patient Derived Models, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schaefer DA",
+            "lastName": "Schaefer",
+            "firstName": "Daniel A",
+            "initials": "DA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0003-1959-5614"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jeong D",
+            "lastName": "Jeong",
+            "firstName": "Daeun",
+            "initials": "D",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8680-7459"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mayhew DL",
+            "lastName": "Mayhew",
+            "firstName": "David L",
+            "initials": "DL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Radiation Oncology, Tufts Medical Center, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hwang J",
+            "lastName": "Hwang",
+            "firstName": "Justin",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1686-7103"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine and."
+                },
+                {
+                  "affiliation": "Masonic Cancer Center, University of Minnesota-Twin Cities, Minneapolis, Minnesota, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Beroukhim R",
+            "lastName": "Beroukhim",
+            "firstName": "Rameen",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ligon KL",
+            "lastName": "Ligon",
+            "firstName": "Keith L",
+            "initials": "KL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Urology, Comprehensive Cancer Center, Medical University of Vienna, Vienna, Austria."
+                },
+                {
+                  "affiliation": "Department of Oncologic Pathology and."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Stegmaier K",
+            "lastName": "Stegmaier",
+            "firstName": "Kimberly",
+            "initials": "K",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0218-7895"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Filbin MG",
+            "lastName": "Filbin",
+            "firstName": "Mariella G",
+            "initials": "MG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Department of Pediatric Oncology, Dana-Farber/Boston Children's Cancer and Blood Disorder Center and Harvard Medical School, Boston, Massachusetts, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hahn WC",
+            "lastName": "Hahn",
+            "firstName": "William C",
+            "initials": "WC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA."
+                },
+                {
+                  "affiliation": "Broad Institute of MIT and Harvard, Cambridge, Massachusetts, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6303-3609"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7152-9655"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9919-2476"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2911-4058"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3032-2049"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3053-2919"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4530-7298"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8680-7459"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0218-7895"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1686-7103"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2675-652X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0003-1959-5614"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "19",
+        "volume": "7",
+        "journalIssueId": 3437385,
+        "dateOfPublication": "2022 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "JCI Insight",
+          "title": "JCI insight",
+          "essn": "2379-3708",
+          "issn": "2379-3708",
+          "nlmid": "101676073",
+          "isoabbreviation": "JCI Insight"
+        },
+        "printPublicationDate": "2022-10-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "e158755",
+      "abstractText": "Collateral lethality occurs when loss of a gene/protein renders cancer cells dependent on its remaining paralog. Combining genome-scale CRISPR/Cas9 loss-of-function screens with RNA sequencing in over 900 cancer cell lines, we found that cancers of nervous system lineage, including adult and pediatric gliomas and neuroblastomas, required the nuclear kinase vaccinia-related kinase 1 (VRK1) for their survival in vivo. VRK1 dependency was inversely correlated with expression of its paralog VRK2. VRK2 knockout sensitized cells to VRK1 loss, and conversely, VRK2 overexpression increased cell fitness in the setting of VRK1 loss. DNA methylation of the VRK2 promoter was associated with low VRK2 expression in human neuroblastomas and adult and pediatric gliomas. Mechanistically, depletion of VRK1 reduced barrier-to-autointegration factor phosphorylation during mitosis, resulting in DNA damage and apoptosis. Together, these studies identify VRK1 as a synthetic lethal target in VRK2 promoter-methylated adult and pediatric gliomas and neuroblastomas.",
+      "affiliation": "Department of Medical Oncology, Dana-Farber Cancer Institute, Harvard Medical School, Boston, Massachusetts, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Swiss National Science Foundation",
+            "grantId": "199691",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R03 TR 003343",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "U01 CA176058",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "F32 CA243290",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Cancer Institute",
+            "grantId": "F32 CA243290",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "F32 CA261035",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "K99 CA279915",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "R25 CA174650",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "R35 CA210030",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "U01 CA176058",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Cancer Institute",
+            "grantId": "F32 CA261035",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCATS NIH HHS",
+            "acronym": "TR",
+            "grantId": "R03 TR003343",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Cancer Institute",
+            "grantId": "R25 CA174650",
+            "orderIn": 0
+          },
+          {
+            "agency": "Austrian Science Fund FWF",
+            "grantId": "J-4311",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "P01 CA217959",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "grantId": "R35 CA210030",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "P01 CA217959",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Nervous System"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Vaccinia virus"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Vaccinia"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Glioma",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neuroblastoma",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Intracellular Signaling Peptides and Proteins"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Child"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Serine-Threonine Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Cancer",
+          "Molecular genetics",
+          "Brain cancer",
+          "Oncology"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Intracellular Signaling Peptides and Proteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "VRK1 protein, human",
+            "registryNumber": "EC 2.7.11.1"
+          },
+          {
+            "name": "VRK2 protein, human",
+            "registryNumber": "EC 2.7.11.1"
+          },
+          {
+            "name": "Protein Serine-Threonine Kinases",
+            "registryNumber": "EC 2.7.11.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "http://insight.jci.org/articles/view/158755/files/pdf"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1172/jci.insight.158755"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9675470"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9675470?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 28,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "Y",
+      "dbCrossReferenceList": {
+        "dbName": [
+          "PRIDE"
+        ]
+      },
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "arrayexpress",
+          "pxd",
+          "uniprot"
+        ]
+      },
+      "dateOfCompletion": "2022-10-11",
+      "dateOfCreation": "2022-08-30",
+      "dateOfRevision": "2024-06-07",
+      "electronicPublicationDate": "2022-10-10",
+      "firstPublicationDate": "2022-10-10",
+      "firstIndexDate": "2022-08-31",
+      "fullTextReceivedDate": "2026-10-12",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42633749",
+      "source": "MED",
+      "pmid": "42633749",
+      "pmcid": "PMC13500139",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13500139"
+        ]
+      },
+      "doi": "10.1002/1878-0261.70318",
+      "title": "Special Issue: EACR 2026 Congress: Innovative Cancer Science, 8-11 June 2026.",
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-2928-6474"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3140-7909"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4835-5359"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6777-0398"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4234-9086"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0002-7236-9387"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0008-6614-6578"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0009-7320-5764"
+          }
+        ]
+      },
+      "journalInfo": {
+        "volume": "20 Suppl 1",
+        "journalIssueId": 4247692,
+        "dateOfPublication": "2026 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Mol Oncol",
+          "title": "Molecular oncology",
+          "essn": "1878-0261",
+          "issn": "1574-7891",
+          "nlmid": "101308230",
+          "isoabbreviation": "Mol Oncol"
+        },
+        "printPublicationDate": "2026-08-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1-692",
+      "abstractText": "Abstracts submitted to the 'EACR 2026 Congress: Innovative Cancer Science', from 08-11 June 2026 and accepted by the Congress Organising Committee are published in this Supplement of Molecular Oncology, an affiliated journal of the European Association for Cancer Research (EACR).",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Conference Proceedings",
+          "abstract"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "TH",
+                  "qualifierName": "therapy"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1002/1878-0261.70318"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13500139"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13500139?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2026-08-23",
+      "dateOfCreation": "2026-08-23",
+      "dateOfRevision": "2026-08-26",
+      "firstPublicationDate": "2026-08-01",
+      "firstIndexDate": "2026-08-25",
+      "fullTextReceivedDate": "2026-09-10",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "26113877",
+      "source": "MED",
+      "pmid": "26113877",
+      "pmcid": "PMC4480902",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC4480902"
+        ]
+      },
+      "doi": "10.1186/s13073-015-0168-9",
+      "title": "Widespread intron retention diversifies most cancer transcriptomes.",
+      "authorString": "Dvinge H, Bradley RK.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Dvinge H",
+            "lastName": "Dvinge",
+            "firstName": "Heidi",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-1741-0738"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Computational Biology Program, Public Health Sciences Division, Fred Hutchinson Cancer Research Center, Seattle, WA USA ; Basic Sciences Division, Fred Hutchinson Cancer Research Center, Seattle, WA USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bradley RK",
+            "lastName": "Bradley",
+            "firstName": "Robert K",
+            "initials": "RK",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8046-1063"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Computational Biology Program, Public Health Sciences Division, Fred Hutchinson Cancer Research Center, Seattle, WA USA ; Basic Sciences Division, Fred Hutchinson Cancer Research Center, Seattle, WA USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8046-1063"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1741-0738"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "7",
+        "journalIssueId": 2534044,
+        "dateOfPublication": "2015 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2015,
+        "journal": {
+          "medlineAbbreviation": "Genome Med",
+          "title": "Genome medicine",
+          "essn": "1756-994X",
+          "issn": "1756-994X",
+          "nlmid": "101475844",
+          "isoabbreviation": "Genome Med"
+        },
+        "printPublicationDate": "2015-01-01"
+      },
+      "pubYear": "2015",
+      "pageInfo": "45",
+      "abstractText": "<h4>Background</h4>Somatic mutations affecting components of the RNA splicing machinery occur with high frequencies across many tumor types. These mutations give rise to distinct alterations in normal splice site and exon recognition, such as unusual 3' splice site preferences, that likely contribute to tumorigenesis.<h4>Methods</h4>We analyzed genome-wide patterns of RNA splicing across 805 matched tumor and normal control samples from 16 distinct cancer types to identify signals of abnormal cancer-associated splicing.<h4>Results</h4>We found that abnormal RNA splicing, typified by widespread intron retention, is common across cancers even in the absence of mutations directly affecting the RNA splicing machinery. Almost all liquid and solid cancer types exhibited frequent retention of both alternative and constitutive introns relative to control normal tissues. The sole exception was breast cancer, where intron retention typified adjacent normal rather than cancer tissue. Different introns were preferentially retained in specific cancer types, although a small subset of introns enriched for genes encoding RNA splicing and export factors exhibited frequent retention across diverse cancers. The extent of intron retention correlated with the presence of IDH1 and IDH2 mutations in acute myeloid leukemia and across molecular subtypes in breast cancer. Many introns that were preferentially retained in primary cancers were present at high levels in the cytoplasmic mRNA pools of cancer cell lines.<h4>Conclusions</h4>Our data indicate that abnormal RNA splicing is a common characteristic of cancers even in the absence of mutational insults to the splicing machinery, and suggest that intron-containing mRNAs contribute to the transcriptional diversity of many cancers.",
+      "affiliation": "Computational Biology Program, Public Health Sciences Division, Fred Hutchinson Cancer Research Center, Seattle, WA USA ; Basic Sciences Division, Fred Hutchinson Cancer Research Center, Seattle, WA USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "P30 CA015704",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "P50 CA138293",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "P50 CA097186",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1186/s13073-015-0168-9"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1186/s13073-015-0168-9"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC4480902"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC4480902?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 296,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "Y",
+      "dbCrossReferenceList": {
+        "dbName": [
+          "EMBL"
+        ]
+      },
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "go"
+        ]
+      },
+      "dateOfCompletion": "2015-06-26",
+      "dateOfCreation": "2015-06-27",
+      "dateOfRevision": "2018-11-13",
+      "electronicPublicationDate": "2015-05-15",
+      "firstPublicationDate": "2015-05-15",
+      "firstIndexDate": "2015-06-27",
+      "fullTextReceivedDate": "2020-07-12",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "28060271",
+      "source": "MED",
+      "pmid": "28060271",
+      "pmcid": "PMC5226468",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5226468"
+        ]
+      },
+      "doi": "10.3791/54738",
+      "title": "Utilizing Functional Genomics Screening to Identify Potentially Novel Drug Targets in Cancer Cell Spheroid Cultures.",
+      "authorString": "Morrison E, Wai P, Leonidou A, Bland P, Khalique S, Farnie G, Daley F, Peck B, Natrajan R.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Morrison E",
+            "lastName": "Morrison",
+            "firstName": "Eamonn",
+            "initials": "E",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4130-9819"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research; Division of Molecular Pathology, The Institute of Cancer Research."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wai P",
+            "lastName": "Wai",
+            "firstName": "Patty",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0001-8778-8106"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research; Division of Molecular Pathology, The Institute of Cancer Research."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Leonidou A",
+            "lastName": "Leonidou",
+            "firstName": "Andri",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research; Division of Molecular Pathology, The Institute of Cancer Research."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bland P",
+            "lastName": "Bland",
+            "firstName": "Philip",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0002-1370-0359"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research; Division of Molecular Pathology, The Institute of Cancer Research."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Khalique S",
+            "lastName": "Khalique",
+            "firstName": "Saira",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8015-9764"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research; Division of Molecular Pathology, The Institute of Cancer Research."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Farnie G",
+            "lastName": "Farnie",
+            "firstName": "Gillian",
+            "initials": "G",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1407-2529"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Cancer Sciences, University of Manchester."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Daley F",
+            "lastName": "Daley",
+            "firstName": "Frances",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Peck B",
+            "lastName": "Peck",
+            "firstName": "Barrie",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6687-8495"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research; Division of Molecular Pathology, The Institute of Cancer Research; barrie.peck@icr.ac.uk."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Natrajan R",
+            "lastName": "Natrajan",
+            "firstName": "Rachael",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9987-2946"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research; Division of Molecular Pathology, The Institute of Cancer Research; Rachael.Natrajan@icr.ac.uk."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8015-9764"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1407-2529"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4130-9819"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6687-8495"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9987-2946"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0001-8778-8106"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0002-1370-0359"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "issue": "118",
+        "journalIssueId": 2502676,
+        "dateOfPublication": "2016 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2016,
+        "journal": {
+          "medlineAbbreviation": "J Vis Exp",
+          "title": "Journal of visualized experiments : JoVE",
+          "essn": "1940-087X",
+          "issn": "1940-087X",
+          "nlmid": "101313252",
+          "isoabbreviation": "J Vis Exp"
+        },
+        "printPublicationDate": "2016-12-01"
+      },
+      "pubYear": "2016",
+      "abstractText": "The identification of functional driver events in cancer is central to furthering our understanding of cancer biology and indispensable for the discovery of the next generation of novel drug targets. It is becoming apparent that more complex models of cancer are required to fully appreciate the contributing factors that drive tumorigenesis in vivo and increase the efficacy of novel therapies that make the transition from pre-clinical models to clinical trials. Here we present a methodology for generating uniform and reproducible tumor spheroids that can be subjected to siRNA functional screening. These spheroids display many characteristics that are found in solid tumors that are not present in traditional two-dimension culture. We show that several commonly used breast cancer cell lines are amenable to this protocol. Furthermore, we provide proof-of-principle data utilizing the breast cancer cell line BT474, confirming their dependency on amplification of the epidermal growth factor receptor HER2 and mutation of phosphatidylinositol-4,5-biphosphate 3-kinase (PIK3CA) when grown as tumor spheroids. Finally, we are able to further investigate and confirm the spatial impact of these dependencies using immunohistochemistry.",
+      "affiliation": "The Breast Cancer Now Toby Robins Research Centre, Division of Breast Cancer, The Institute of Cancer Research; Division of Molecular Pathology, The Institute of Cancer Research.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "Video-Audio Media",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Breast Cancer Now",
+            "grantId": "2011MaySF01",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Spheroids, Cellular"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Antineoplastic Agents",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Genomics"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Phosphatidylinositol 3-Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Class I Phosphatidylinositol 3-Kinases"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Erb-b2 Receptor Tyrosine Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "PIK3CA protein, human",
+            "registryNumber": "EC 2.7.1.137"
+          },
+          {
+            "name": "Antineoplastic Agents",
+            "registryNumber": "0"
+          },
+          {
+            "name": "ERBB2 protein, human",
+            "registryNumber": "EC 2.7.10.1"
+          },
+          {
+            "name": "Phosphatidylinositol 3-Kinases",
+            "registryNumber": "EC 2.7.1.-"
+          },
+          {
+            "name": "Class I Phosphatidylinositol 3-Kinases",
+            "registryNumber": "EC 2.7.1.137"
+          },
+          {
+            "name": "Erb-b2 Receptor Tyrosine Kinases",
+            "registryNumber": "EC 2.7.10.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3791/54738"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5226468"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5226468?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 6,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2017-08-14",
+      "dateOfCreation": "2017-01-07",
+      "dateOfRevision": "2026-01-27",
+      "electronicPublicationDate": "2016-12-26",
+      "firstPublicationDate": "2016-12-26",
+      "firstIndexDate": "2017-01-13",
+      "fullTextReceivedDate": "2020-07-10",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41315667",
+      "source": "MED",
+      "pmid": "41315667",
+      "pmcid": "PMC12738383",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12738383"
+        ]
+      },
+      "doi": "10.1038/s41388-025-03584-w",
+      "title": "SLC7A5-ERBB2 axis drives olaparib resistance via de novo lipid synthesis in ovarian cancer.",
+      "authorString": "Liu S, He Y, Ning X, Xu W, Hu X, Qin L, Yang Y, Chen X, Ma R.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Liu S",
+            "lastName": "Liu",
+            "firstName": "Shuang",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gynecology, Harbin Medical University Cancer Hospital, Harbin, Heilongjiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "He Y",
+            "lastName": "He",
+            "firstName": "Yunlong",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Radiation Oncology, Harbin Medical University Cancer Hospital, Harbin, Heilongjiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ning X",
+            "lastName": "Ning",
+            "firstName": "Xin",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gynecology, Harbin Medical University Cancer Hospital, Harbin, Heilongjiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu W",
+            "lastName": "Xu",
+            "firstName": "Wei",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gynecology, Harbin Medical University Cancer Hospital, Harbin, Heilongjiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hu X",
+            "lastName": "Hu",
+            "firstName": "Xiaowei",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Head and Neck and Genito-Urinary Oncology, Harbin Medical University Cancer Hospital, Harbin, Heilongjiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Qin L",
+            "lastName": "Qin",
+            "firstName": "Ling",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, Harbin Medical University Cancer Hospital, Harbin, Heilongjiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang Y",
+            "lastName": "Yang",
+            "firstName": "Yupeng",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of General Surgery, Fourth Affiliated Hospital of Harbin Medical University, Harbin, Heilongjiang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen X",
+            "lastName": "Chen",
+            "firstName": "Xihai",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of General Surgery, Fourth Affiliated Hospital of Harbin Medical University, Harbin, Heilongjiang, China. maronghai@163.com."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ma R",
+            "lastName": "Ma",
+            "firstName": "Rong",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0009-2060-9853"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gynecology, Harbin Medical University Cancer Hospital, Harbin, Heilongjiang, China. 600543@hrbmu.edu.cn."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0009-2060-9853"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "45",
+        "journalIssueId": 4078689,
+        "dateOfPublication": "2026 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Oncogene",
+          "title": "Oncogene",
+          "essn": "1476-5594",
+          "issn": "0950-9232",
+          "nlmid": "8711562",
+          "isoabbreviation": "Oncogene"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "140-263",
+      "abstractText": "In the treatment of ovarian cancer, PARP inhibitors such as olaparib have shown promise, yet resistance in advanced cases remains a significant challenge. Our study identified SLC7A5 as a key gene associated with olaparib resistance through differential gene expression and prognostic analysis. High SLC7A5 expression was found to correlate with poor prognosis. In vivo and in vitro experiments revealed that SLC7A5 enhances olaparib resistance by stabilizing ACLY and promoting de novo lipid synthesis via the ERBB2 axis, independent of leucine. Mechanistically, SLC7A5 upregulates ERBB2 transcription through ELK1, and ERBB2 competes with CUL3 to prevent ACLY degradation. These findings suggest that targeting SLC7A5 may reverse olaparib resistance, offering new strategies for combination therapies and improving clinical outcomes in ovarian cancer treatment.",
+      "affiliation": "Department of Gynecology, Harbin Medical University Cancer Hospital, Harbin, Heilongjiang, China.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Natural Science Foundation of Heilongjiang Province",
+            "grantId": "No. LH2020H124",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Ovarian Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Piperazines",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Phthalazines",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Lipids",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BI",
+                  "qualifierName": "biosynthesis"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Amino Acid Transport System y+",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Xenograft Model Antitumor Assays"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Regulation, Neoplastic",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Drug Resistance, Neoplasm",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Poly(ADP-ribose) Polymerase Inhibitors",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Erb-b2 Receptor Tyrosine Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Lipids",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Piperazines",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Phthalazines",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Amino Acid Transport System y+",
+            "registryNumber": "0"
+          },
+          {
+            "name": "ERBB2 protein, human",
+            "registryNumber": "EC 2.7.10.1"
+          },
+          {
+            "name": "olaparib",
+            "registryNumber": "WOH1JD9AR8"
+          },
+          {
+            "name": "Poly(ADP-ribose) Polymerase Inhibitors",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Erb-b2 Receptor Tyrosine Kinases",
+            "registryNumber": "EC 2.7.10.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41388-025-03584-w"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12738383"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12738383?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 3,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "cellosaurus",
+          "uniprot"
+        ]
+      },
+      "dateOfCompletion": "2025-12-24",
+      "dateOfCreation": "2025-11-29",
+      "dateOfRevision": "2026-01-27",
+      "electronicPublicationDate": "2025-11-28",
+      "firstPublicationDate": "2025-11-28",
+      "firstIndexDate": "2025-11-30",
+      "fullTextReceivedDate": "2025-12-26",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "38845177",
+      "source": "MED",
+      "pmid": "38845177",
+      "pmcid": "PMC11156946",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11156946"
+        ]
+      },
+      "doi": "10.1002/1878-0261.13683",
+      "title": "EACR 2024: Innovative Cancer Science, 10-13 June 2024, Rotterdam, Netherlands.",
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-5193-5939"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6426-2999"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6987-9947"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8883-1834"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9019-7342"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-9199-8360"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0650-8193"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1725-4790"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1875-6645"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4724-1464"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4922-3980"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6532-2989"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-7255-6556"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8101-2219"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8789-4048"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9449-4181"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9668-6048"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0176-286X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1920-0742"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3139-5589"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3768-8470"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4302-2501"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4759-6617"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0000-4705-9294"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics"
+        ]
+      },
+      "journalInfo": {
+        "volume": "18 Suppl 1",
+        "journalIssueId": 3782980,
+        "dateOfPublication": "2024 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Mol Oncol",
+          "title": "Molecular oncology",
+          "essn": "1878-0261",
+          "issn": "1574-7891",
+          "nlmid": "101308230",
+          "isoabbreviation": "Mol Oncol"
+        },
+        "printPublicationDate": "2024-06-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "1-495",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Conference Proceedings",
+          "abstract"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1002/1878-0261.13683"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1002/1878-0261.13683"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11156946"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11156946?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "N",
+      "hasTextMinedTerms": "N",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "N",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2024-06-07",
+      "dateOfCreation": "2024-06-07",
+      "dateOfRevision": "2026-01-27",
+      "firstPublicationDate": "2024-06-01",
+      "firstIndexDate": "2024-06-08",
+      "fullTextReceivedDate": "2025-09-11",
+      "hasEvaluations": "N"
+    }
+  ]
+}

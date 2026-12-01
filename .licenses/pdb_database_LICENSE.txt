@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: pdb-database
+Terms URL: https://www.rcsb.org/pages/usage-policy
+Notice: Please review the RCSB PDB usage policy at https://www.rcsb.org/pages/usage-policy.

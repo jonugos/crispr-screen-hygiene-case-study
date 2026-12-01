@@ -1,0 +1,27 @@
+# Deliverable 9: Post-Audit Experimental Disposition & Go/No-Go Hold
+
+**Updated Go/No-Go Directive Decision (`NO-GO` — Zero Leads Recommended for Independent Wet-Lab Experimentation):** Following pipeline correction (`244 -> 240`, `57 "3D" -> 41 2DS / 0 DepMap 3D`), prospective `C3` testing (`U1` Sanger CMP `N=59` and `U2` authentic Sanger 3D tumour organoids `N=155`), and narrow `C2` identifiability checks (`Loss_HLA | TUBB_CN`), **neither `C3` nor `C2` clears novelty and evidence thresholds**, and `C4` (`HMGCS1 -> FDPS`) remains **on hold** per directive. The legacy tracks below are **archived / not triggered** unless future prospective evidence overcomes each specific falsification gate:
+
+## Archived Track 1: `C4` (`HMGCS1 -> FDPS`, On Hold) & `C3` (`ALAS1 -> UROD`, Rejected Beyond `Heme6`)
+- **`C3` Closure Basis:** `ALAS1_Expr -> UROD | Heme6` collapsed in both frozen prospective cohorts (`U1 N=59`: `beta_std=-0.0650, p=0.757`; `U2 3D N=155`: `+0.0597, p=0.527`, OOS RMSE `+0.48%` worse; Combined `RE=+0.0387, p=0.652`) because 3D culture synchronizes `ALAS1` with `Heme6` (`r=0.688`), where `Heme6` itself carries the `UROD` association (`p=0.0164`). Do **not** launch an `ALAS1`-specific `UROD` perturbation experiment.
+- **`C4` On-Hold Basis:** Left on hold per directive (`2DS N=41`: `beta=-0.1223, p=0.276`; authentic 3D `N=155`: `beta_std=-0.1075, p=0.189`; `AchillesSummary` whole-model `r=0.390–0.433` already ranks `HMGCS1` #1). Were `C4` ever revisited in future work, the legacy upstream-blockade rescue design below would distinguish intermediate intoxication from starvation:
+1. **Stage 1A — Isogenic Metabolic Overload & Rescue (3D Spheroids/Organoids):**
+   - Perturb `FDPS` (dTAG degron / CRISPRi) in `HMGCS1`-high vs `HMGCS1`-low 3D tumoroids (plus `HMGCS1` cDNA overexpression in low-flux lines), measuring viability alongside targeted LC-MS quantification of **IPP/DMAPP accumulation** vs rescue by upstream **HMGCS1 inhibition / low-dose statin co-treatment** (specifically testing the toxic intermediate buildup prediction rather than isoprenoid starvation!).
+   - Parallel design for `C3`: `UROD` CRISPRi/dTAG in `ALAS1`-high vs low models $\pm$ `ALAS1` siRNA or succinylacetone rescue, quantifying **uroporphyrinogen/coproporphyrin phototoxicity & ROS**.
+   - **Go/No-Go Criterion:** Blocking upstream `HMGCS1`/`ALAS1` flux must **rescue** (not worsen) `FDPS`/`UROD` depletion lethality in 3D culture; if upstream blockade worsens lethality, the "Faucet $\to$ Drain" intoxication model is falsified in favor of pathway starvation.
+2. **Stage 1B — Normal Primary Cell Therapeutic Window:**
+   - Compare IC50 / growth-inhibition curves in `HMGCS1`-high / `ALAS1`-high 3D tumor organoids vs normal human hepatocytes, renal proximal tubule epithelial cells, and bone marrow CD34+ progenitors.
+
+## Archived Track 2: `C2` (`6p21.3 HLA-LOH / TUBB -> TUBB4B`) — Closed on Narrow Novelty & Non-Identifiability
+- **Closure Basis:** `TUBB–TUBB4B` buffering is published (`PMC12803112`) and replicates in authentic Sanger 3D organoids (`N=155, Neg_TUBB_Expr beta_std=-0.2198, p=0.0118`), whereas `Loss_HLA` adds zero signal beyond `TUBB_CN` and `6p_Flank_CN` (`Holdout p=0.213`, `Sanger240 p=0.717`; `r(HLA,TUBB_CN)=0.682–0.825`; `0` `HLA-A/B` deletions in `N=155` paired 3D organoids). Do **not** launch an HLA-specific `TUBB4B` experiment without rare genomic separation (`HLA-A/B/C` KO sparing `TUBB`):
+1. **Stage 2A — Isogenic Focal `6p21` / `TUBB` Engineering (Diploid vs WGD+ in 3D Organoids):**
+   - Generate matched CRISPR/Cre-lox clones harboring: (a) focal `HLA-A/B/C` KO sparing `TUBB`, (b) heterozygous `TUBB` deletion alone, and (c) extended `6p21.3` hemizygous deletion in both diploid and isogenic WGD+ backgrounds.
+   - Quantify endogenous `TUBB` vs `TUBB4B` protein abundance by targeted PRM mass spectrometry (testing TTC5-mediated autoregulatory compensation) in 2D vs 3D Matrigel culture.
+   - Measure `TUBB4B` CRISPRi/dTAG sensitivity $\pm$ exogenous codon-optimized `TUBB` cDNA rescue.
+   - **Go/No-Go Criterion:** `TUBB4B` vulnerability must persist in 3D organoids specifically upon `TUBB` protein reduction and be rescued by physiological `TUBB` restoration; additionally, test reciprocal `TUBB` loss upon `TUBB4B` KO to establish therapeutic asymmetry vs generic paralog buffering.
+2. **Stage 2B — Resolving PRISM Microtubule Drug Resistance & Chemical-Probe Discovery:**
+   - Profile plinabulin, cevipabulin, paclitaxel, and vincristine in the Stage 2A isogenic `6p21` pairs to identify why `6p21`-loss lines resisted tubulin inhibitors in PRISM 24Q2 (`Delta_LFC = +0.44` to `+0.74`).
+   - Develop heterobifunctional degraders or covalent binders exploiting sequence-divergent C-terminal tail residues of `TUBB4B` (`P68371`) vs `TUBB` (`P07437`), benchmarking safety in GTEx-high primary human esophageal mucosa and peripheral neurons.
+
+## Track 3: `C1` (`PRKACA -> PRKAR1A`) — Narrow 2D vs 3D Boundary Falsification (Low Priority)
+1. Test inducible `PRKAR1A` dTAG degradation in matched `PRKACA`-high vs `PRKACA`-low tumor lines grown in **paired 2D FBS, 2D defined serum-free, and 3D Matrigel organoids**, measuring p-CREB/PKA substrates and **rescue by kinase-dead `PRKACA` or `H-89`/PKI** alongside human iPSC-cardiomyocyte beat-rate safety assays. Unless a specific 3D physiological niche restores differential lethality while sparing cardiomyocytes, `C1` should remain archived as a 2D plastic culture phenomenon.

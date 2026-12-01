@@ -1,0 +1,28 @@
+{
+  "ensembl_id": "ENSG00000196230",
+  "gene_symbol": "TUBB",
+  "subcellular_locations": [
+    "Microtubules",
+    "Cytokinetic bridge",
+    "Mitotic spindle",
+    "Primary cilium",
+    "Primary cilium tip",
+    "Basal body",
+    "Flagellar centriole",
+    "Principal piece",
+    "End piece"
+  ],
+  "main_locations": [
+    "Microtubules"
+  ],
+  "additional_locations": [
+    "Cytokinetic bridge",
+    "Mitotic spindle",
+    "Primary cilium",
+    "Primary cilium tip",
+    "Basal body",
+    "Flagellar centriole",
+    "Principal piece",
+    "End piece"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03057600",
+          "briefTitle": "Study of CB-839 in Combination w/ Paclitaxel in Participants of African Ancestry and Non-African Ancestry With Advanced Triple Negative Breast Cancer (TNBC)"
+        },
+        "statusModule": {
+          "overallStatus": "COMPLETED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Triple Negative Breast Cancer",
+            "TNBC - Triple-Negative Breast Cancer"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02771626",
+          "briefTitle": "Study CB-839 in Combination With Nivolumab in Patients With Melanoma, Clear Cell Renal Cell Carcinoma (ccRCC) and Non-Small Cell Lung Cancer (NSCLC)"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Clear Cell Renal Cell Carcinoma (ccRCC)",
+            "Melanoma",
+            "Non-small Cell Lung Cancer (NSCLC)"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04265534",
+          "briefTitle": "KEAPSAKE: A Study of Telaglenastat (CB-839) With Standard-of-Care Chemoimmunotherapy in 1L KEAP1/NRF2-Mutated, Nonsquamous NSCLC"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Non-Small Cell Lung Cancer",
+            "Non-squamous Non-small-cell Lung Cancer",
+            "Non-Squamous Non-Small Cell Neoplasm of Lung",
+            "KEAP1 Gene Mutation",
+            "NRF2 Gene Mutation",
+            "NFE2L2 Gene Mutation"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT07223528",
+          "briefTitle": "TEPH: Telaglenastat Efficacy in Pulmonary Hypertension"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Pulmonary Hypertension"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03831932",
+          "briefTitle": "Telaglenastat Hydrochloride and Osimertinib in Treating Patients With EGFR-Mutated Stage IV Non-small Cell Lung Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Lung Non-Small Cell Carcinoma",
+            "Metastatic Lung Non-Small Cell Carcinoma",
+            "Stage IV Lung Cancer AJCC v8"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03875313",
+          "briefTitle": "Study of CB-839 (Telaglenastat) in Combination With Talazoparib in Patients With Solid Tumors"
+        },
+        "statusModule": {
+          "overallStatus": "TERMINATED"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Solid Tumor",
+            "Clear Cell Renal Cell Carcinoma",
+            "TNBC - Triple-Negative Breast Cancer",
+            "Colorectal Cancer",
+            "CRC",
+            "RCC",
+            "ccRCC"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05521997",
+          "briefTitle": "Glutaminase Inhibition and Chemoradiation in Advanced Cervical Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "NOT_YET_RECRUITING"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Advanced Cervical Carcinoma",
+            "Cervical Cancer",
+            "Cervix Cancer",
+            "Cancer of the Cervix"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04824937",
+          "briefTitle": "Telaglenastat + Talazoparib In Prostate Cancer"
+        },
+        "statusModule": {
+          "overallStatus": "WITHDRAWN"
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Prostate Cancer Metastatic"
+          ]
+        },
+        "designModule": {
+          "phases": [
+            "PHASE2"
+          ]
+        }
+      }
+    }
+  ],
+  "nextPageToken": "ZVNj7o2Elu8o3lp9D4qg56mtmpOQJJxtbfWk1PcckA"
+}

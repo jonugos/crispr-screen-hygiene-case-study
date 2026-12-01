@@ -1,0 +1,4 @@
+User Notification Recorded: 2026-12-01T10:07:10Z
+Skill: chembl-database
+Terms URL: https://chembl.gitbook.io/chembl-interface-documentation/about
+Notice: Please review the ChEMBL interface documentation and license terms at https://chembl.gitbook.io/chembl-interface-documentation/about.

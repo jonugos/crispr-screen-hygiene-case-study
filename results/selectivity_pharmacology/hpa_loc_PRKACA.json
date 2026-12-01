@@ -1,0 +1,20 @@
+{
+  "ensembl_id": "ENSG00000072062",
+  "gene_symbol": "PRKACA",
+  "subcellular_locations": [
+    "Microtubules",
+    "Cytokinetic bridge",
+    "Primary cilium",
+    "Basal body",
+    "Cytosol"
+  ],
+  "main_locations": [
+    "Cytosol"
+  ],
+  "additional_locations": [
+    "Microtubules",
+    "Cytokinetic bridge",
+    "Primary cilium",
+    "Basal body"
+  ]
+}

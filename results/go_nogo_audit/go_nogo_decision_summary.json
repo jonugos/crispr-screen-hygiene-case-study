@@ -1,0 +1,55 @@
+{
+  "evaluated_utc": "2026-12-01T13:01:14Z",
+  "frozen_protocol_sha256": "6538c3791ccb34adef7461cb411640348b0d97838b40236d15c60ea61b881f89",
+  "C4_HMGCS1_FDPS": "ON_HOLD_PER_DIRECTIVE",
+  "C3_ALAS1_UROD": {
+    "U1_Unused_Sanger_CMP_CRISPR": {
+      "N": 59,
+      "beta_raw_cond_Heme6": -0.034696101761101716,
+      "ci95_raw": [
+        -0.25908499043597566,
+        0.18969278691377225
+      ],
+      "p_raw": 0.7573236415068535,
+      "beta_std_cond_Heme6": -0.06500110279599114,
+      "Delta_RMSE_Chronos": -0.005386045558527175,
+      "Delta_RMSE_CI95": [
+        -0.016868539482894546,
+        0.006267993391870062
+      ],
+      "PASS_U1_MUI": false
+    },
+    "U2_Authentic_Sanger_3D_Organoids_Dedup": {
+      "N": 155,
+      "beta_std_cond_Heme6": 0.059690092592184885,
+      "ci95_std": [
+        -0.12631325624224413,
+        0.2456934414266139
+      ],
+      "p_std": 0.5269586911113389,
+      "Delta_RMSE_Std_Frozen": 0.004852839196961112,
+      "Delta_RMSE_CI95": [
+        -0.01711359713385363,
+        0.029120037434615314
+      ],
+      "PASS_U2_MUI": false
+    },
+    "Combined_U1_U2_RE_Meta": {
+      "k": 2,
+      "mu_re": 0.038695635280727676,
+      "se_re": 0.08583641190909977,
+      "p_re": 0.6521288242382068,
+      "I2": 0.0,
+      "Q": 0.29547901180591335
+    },
+    "C3_CLEARS_GO_GATE": false
+  },
+  "C2_HLA_TUBB4B_Identifiability": {
+    "Holdout_HLA_beta_given_TUBB_6p": 0.08252989118463788,
+    "Holdout_HLA_p": 0.2133814714405676,
+    "Sanger240_HLA_beta_given_TUBB_6p": 0.006414931012666658,
+    "Sanger240_HLA_p": 0.7165029662437178,
+    "C2_ADVANCES": false
+  },
+  "FINAL_DECISION": "NO_GO_ZERO_LEADS_ADVANCE_METHODS_CONTRIBUTION"
+}

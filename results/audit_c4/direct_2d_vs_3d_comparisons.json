@@ -1,0 +1,27 @@
+{
+  "audit_note_misclassified_57": "Confirm_3D_Organoids (N=57) contains 0 IsNextGen==True organoids (53 Mixed, 4 Unknown traditional 2DS cell lines).",
+  "interaction_Mixed57_vs_True2D_HMGCS1_to_FDPS": {
+    "N_total": 1103,
+    "N_Mixed57": 57,
+    "delta_beta_interaction": -0.044029100395130756,
+    "se_hc3": 0.06250409157488046,
+    "CI95_low": -0.16667346962729304,
+    "CI95_high": 0.07861526883703152,
+    "p_interaction": 0.48132471033430285
+  },
+  "published_NextGen_true_3D_Organoids_vs_2D_Adherent_FDPS": {
+    "OrganoidsMean_N94": -1.0739351162938,
+    "AdherentMean_N433": -0.7597851644566711,
+    "MeanDifference_3D_minus_2D": -0.3141499518371289,
+    "MannWhitneyPValue": 2.4346112377441917e-10,
+    "MannWhitneyFDR": 5.3201089610345114e-09,
+    "FDPS_self_expression_addiction_NextGen_r_N146": -0.072299849,
+    "FDPS_self_expression_addiction_Traditional_r": -0.12756473,
+    "n_traditional_paired_in_ng3d_meta": 1090,
+    "Fisher_z_diff_r_NextGen_vs_Trad": 0.05583728636793048,
+    "Fisher_z_diff_CI95_low": -0.1185142731292827,
+    "Fisher_z_diff_CI95_high": 0.23018884586514365,
+    "Fisher_z_diff_p": 0.5301982028116962
+  },
+  "missing_artifact_blocking_HMGCS1_in_true_3D": "Individual-model CRISPR dependency & RNA-seq TPM matrices for the 314 IsNextGen==True models (specifically 146 3DO/2DO/3DN/2DN CRISPR+Expr models in Neiswender et al. Nature 2026) are absent from DepMap 24Q4 and Figshare 29472362 (available only behind anti-bot gated depmap.org/portal/data_page/?tab=allData 'NextGen Model Manuscript 2026'), preventing direct regression of FDPS_dep ~ HMGCS1_expr in genuine 3D organoids."
+}

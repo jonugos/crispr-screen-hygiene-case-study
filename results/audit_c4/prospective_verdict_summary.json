@@ -1,0 +1,9 @@
+{
+  "evaluated_utc": "2026-12-01T11:53:51Z",
+  "frozen_protocol_utc": "2026-12-01T11:40:42Z",
+  "marg_pass_Unused_Sanger_CMP": true,
+  "cond_MVA20_pass_Unused_Sanger_CMP": false,
+  "pooled_OOS_Delta_RMSE_M3_minus_M2_pass": true,
+  "demeter2_cond_direction_pass": false,
+  "FINAL_DECISION": "RETAIN_AS_EXPLORATORY"
+}

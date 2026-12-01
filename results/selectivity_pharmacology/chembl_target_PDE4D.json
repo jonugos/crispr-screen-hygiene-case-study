@@ -1,0 +1,4334 @@
+{
+  "page_meta": {
+    "limit": 5,
+    "next": "/chembl/api/data/target/search.json?limit=5&offset=5&q=PDE4D",
+    "offset": 0,
+    "previous": null,
+    "total_count": 9
+  },
+  "targets": [
+    {
+      "cross_references": [],
+      "organism": "Rattus norvegicus",
+      "pref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+      "score": 14.0,
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL2712",
+      "target_components": [
+        {
+          "accession": "P14270",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4D",
+          "component_id": 1048,
+          "component_type": "PROTEIN",
+          "relationship": "SINGLE PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4d",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "DPDE3",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0001542",
+              "xref_name": "ovulation from ovarian follicle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030593",
+              "xref_name": "neutrophil chemotaxis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035264",
+              "xref_name": "multicellular organism growth",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071222",
+              "xref_name": "cellular response to lipopolysaccharide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071372",
+              "xref_name": "cellular response to follicle-stimulating hormone stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1990266",
+              "xref_name": "neutrophil migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0004112",
+              "xref_name": "cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0019899",
+              "xref_name": "enzyme binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0030552",
+              "xref_name": "cAMP binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031698",
+              "xref_name": "beta-2 adrenergic receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044325",
+              "xref_name": "transmembrane transporter binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0047555",
+              "xref_name": "3',5'-cyclic-GMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0051117",
+              "xref_name": "ATPase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0097110",
+              "xref_name": "scaffold protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0002027",
+              "xref_name": "regulation of heart rate",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007613",
+              "xref_name": "memory",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010460",
+              "xref_name": "positive regulation of heart rate",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010880",
+              "xref_name": "regulation of release of sequestered calcium ion into cytosol by sarcoplasmic reticulum",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0014911",
+              "xref_name": "positive regulation of smooth muscle cell migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019933",
+              "xref_name": "cAMP-mediated signaling",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0022409",
+              "xref_name": "positive regulation of cell-cell adhesion",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030324",
+              "xref_name": "lung development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032729",
+              "xref_name": "positive regulation of type II interferon production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032743",
+              "xref_name": "positive regulation of interleukin-2 production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032754",
+              "xref_name": "positive regulation of interleukin-5 production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045822",
+              "xref_name": "negative regulation of heart contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0048661",
+              "xref_name": "positive regulation of smooth muscle cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0050852",
+              "xref_name": "T cell receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061028",
+              "xref_name": "establishment of endothelial barrier",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0065003",
+              "xref_name": "protein-containing complex assembly",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071320",
+              "xref_name": "cellular response to cAMP",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071872",
+              "xref_name": "cellular response to epinephrine stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071875",
+              "xref_name": "adrenergic receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0086004",
+              "xref_name": "regulation of cardiac muscle cell contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0106072",
+              "xref_name": "negative regulation of adenylate cyclase-activating G protein-coupled receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0141161",
+              "xref_name": "regulation of cAMP/PKA signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901844",
+              "xref_name": "regulation of cell communication by electrical coupling involved in cardiac conduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901898",
+              "xref_name": "negative regulation of relaxation of cardiac muscle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1902514",
+              "xref_name": "regulation of calcium ion transmembrane transport via high voltage-gated calcium channel",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005813",
+              "xref_name": "centrosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005856",
+              "xref_name": "cytoskeleton",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030016",
+              "xref_name": "myofibril",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005891",
+              "xref_name": "voltage-gated calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0032991",
+              "xref_name": "protein-containing complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034704",
+              "xref_name": "calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034705",
+              "xref_name": "potassium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "A1E347",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "A1EC59",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "F1M1H7",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "O35470",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q6TRI0",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8CG04",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8CG06",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P14270",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P14270",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P14270",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "R-RNO-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-RNO-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-RNO-9860927",
+              "xref_name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "P14270",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        }
+      ],
+      "target_type": "SINGLE PROTEIN",
+      "tax_id": 10116
+    },
+    {
+      "cross_references": [],
+      "organism": "Homo sapiens",
+      "pref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+      "score": 14.0,
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL288",
+      "target_components": [
+        {
+          "accession": "Q08499",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4D",
+          "component_id": 2079,
+          "component_type": "PROTEIN",
+          "relationship": "SINGLE PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "DPDE3",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "PDE4D",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "DPDE3",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "PDE43",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "3IAD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6NJJ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8XXS",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6NJI",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3G58",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3K4S",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6NJH",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3G4I",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3G4K",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3G4L",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1PTW",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7XBB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3G4G",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IAG",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "9LO7",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7CBQ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FTA",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5WH6",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7CBJ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6HWO",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FT0",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5WH5",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3IAK",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4W1O",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6ZBA",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8YLC",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7B9H",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6RCW",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FTW",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5WQA",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FDI",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4WCU",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IBF",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5TKB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FDC",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5LBO",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1Q9M",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FET",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6AKR",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1XON",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1XOM",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FEB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5K1I",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1ZKN",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FE7",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1XOR",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1XOQ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7AY6",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1MKD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IM6",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6LRM",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7AAG",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1Y2E",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5K32",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1Y2D",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "2PW3",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7YQF",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1Y2C",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1Y2B",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7F2M",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7F2K",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7F2L",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6FW3",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7A8Q",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IMR",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "2QYN",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IMT",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7ABJ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IMO",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "4OGB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1TB7",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IMB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IMD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7ABE",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7ABD",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1Y2K",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6F6U",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IMI",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7AB9",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8ZQ1",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8ZQ2",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6BOJ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7A9V",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7W4X",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7W4Y",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "2FM0",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6KK0",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1OYN",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6INK",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "2FM5",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6INM",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6IND",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8ZQW",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "1TBB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8ZQU",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8W4Q",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8W4R",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6F8X",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3SL4",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8WDO",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3SL5",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3SL6",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6F8R",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8WDN",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3SL8",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3V9B",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6F8U",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6F8T",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6F8W",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6F8V",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7XAB",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8K4C",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7XAA",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "6KJZ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "7YSX",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "8K4H",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "3SL3",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0019899",
+              "xref_name": "enzyme binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0030552",
+              "xref_name": "cAMP binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031698",
+              "xref_name": "beta-2 adrenergic receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044325",
+              "xref_name": "transmembrane transporter binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0047555",
+              "xref_name": "3',5'-cyclic-GMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0051117",
+              "xref_name": "ATPase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0097110",
+              "xref_name": "scaffold protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0002027",
+              "xref_name": "regulation of heart rate",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010460",
+              "xref_name": "positive regulation of heart rate",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010880",
+              "xref_name": "regulation of release of sequestered calcium ion into cytosol by sarcoplasmic reticulum",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019933",
+              "xref_name": "cAMP-mediated signaling",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032729",
+              "xref_name": "positive regulation of type II interferon production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032743",
+              "xref_name": "positive regulation of interleukin-2 production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032754",
+              "xref_name": "positive regulation of interleukin-5 production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0033137",
+              "xref_name": "negative regulation of peptidyl-serine phosphorylation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045822",
+              "xref_name": "negative regulation of heart contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0050852",
+              "xref_name": "T cell receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061028",
+              "xref_name": "establishment of endothelial barrier",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071875",
+              "xref_name": "adrenergic receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0086004",
+              "xref_name": "regulation of cardiac muscle cell contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0106072",
+              "xref_name": "negative regulation of adenylate cyclase-activating G protein-coupled receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901844",
+              "xref_name": "regulation of cell communication by electrical coupling involved in cardiac conduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901898",
+              "xref_name": "negative regulation of relaxation of cardiac muscle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1902514",
+              "xref_name": "regulation of calcium ion transmembrane transport via high voltage-gated calcium channel",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005813",
+              "xref_name": "centrosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005856",
+              "xref_name": "cytoskeleton",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005886",
+              "xref_name": "plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016324",
+              "xref_name": "apical plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005891",
+              "xref_name": "voltage-gated calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034704",
+              "xref_name": "calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "PA33130",
+              "xref_name": "phosphodiesterase 4D",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "1MKD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "O43433",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q13549",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q13550",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q13551",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q7Z2L8",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8IV84",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8IVA9",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8IVD2",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8IVD3",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q96HL4",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9HCX7",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q08499",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "1E9K",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1OYN",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1PTW",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1Q9M",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1TB7",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1TBB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1XOM",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1XON",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1XOQ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1XOR",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1Y2B",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1Y2C",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1Y2D",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1Y2E",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1Y2K",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "1ZKN",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2FM0",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2FM5",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2PW3",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "2QYN",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3G4G",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3G4I",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3G4K",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3G4L",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3G58",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3IAD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3IAK",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3K4S",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3SL3",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3SL4",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3SL5",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3SL6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3SL8",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "3V9B",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4OGB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4W1O",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "4WCU",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5K1I",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5K32",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5LBO",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5TKB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5WH5",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5WH6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5WQA",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6AKR",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6BOJ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6F6U",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6F8R",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6F8T",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6F8U",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6F8V",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6F8W",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6F8X",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FDC",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FDI",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FE7",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FEB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FET",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FT0",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FTA",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FTW",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6FW3",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6HWO",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IAG",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IBF",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IM6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IMB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IMD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IMI",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IMO",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IMR",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IMT",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6IND",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6INK",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6INM",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6KJZ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6KK0",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6LRM",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6NJH",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6NJI",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6NJJ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6RCW",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "6ZBA",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7A8Q",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7A9V",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7AAG",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7AB9",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7ABD",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7ABE",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7ABJ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7AY6",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7B9H",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7CBJ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7CBQ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7F2K",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7F2L",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7F2M",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7W4X",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7W4Y",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7XAA",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7XAB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7XBB",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7YQF",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "7YSX",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8K4C",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8K4H",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8W4Q",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8W4R",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8WDN",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8WDO",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8XXS",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8YLC",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8ZQ1",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8ZQ2",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8ZQU",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "8ZQW",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "9LO7",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "Q08499",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "Q08499",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "HGNC:8783",
+              "xref_name": "PDE4D",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "R-HSA-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9860927",
+              "xref_name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "Q08499",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "Q08499",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        }
+      ],
+      "target_type": "SINGLE PROTEIN",
+      "tax_id": 9606
+    },
+    {
+      "cross_references": [],
+      "organism": "Mus musculus",
+      "pref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+      "score": 14.0,
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL3846",
+      "target_components": [
+        {
+          "accession": "Q01063",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4D",
+          "component_id": 2163,
+          "component_type": "PROTEIN",
+          "relationship": "SINGLE PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4d",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "DPDE3",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0001542",
+              "xref_name": "ovulation from ovarian follicle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030593",
+              "xref_name": "neutrophil chemotaxis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035264",
+              "xref_name": "multicellular organism growth",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071222",
+              "xref_name": "cellular response to lipopolysaccharide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071372",
+              "xref_name": "cellular response to follicle-stimulating hormone stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1990266",
+              "xref_name": "neutrophil migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044325",
+              "xref_name": "transmembrane transporter binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0051117",
+              "xref_name": "ATPase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0002027",
+              "xref_name": "regulation of heart rate",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010880",
+              "xref_name": "regulation of release of sequestered calcium ion into cytosol by sarcoplasmic reticulum",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0033137",
+              "xref_name": "negative regulation of peptidyl-serine phosphorylation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045822",
+              "xref_name": "negative regulation of heart contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061028",
+              "xref_name": "establishment of endothelial barrier",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071320",
+              "xref_name": "cellular response to cAMP",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071872",
+              "xref_name": "cellular response to epinephrine stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0086004",
+              "xref_name": "regulation of cardiac muscle cell contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0141156",
+              "xref_name": "cAMP/PKA signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901844",
+              "xref_name": "regulation of cell communication by electrical coupling involved in cardiac conduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901898",
+              "xref_name": "negative regulation of relaxation of cardiac muscle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1902514",
+              "xref_name": "regulation of calcium ion transmembrane transport via high voltage-gated calcium channel",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005813",
+              "xref_name": "centrosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005856",
+              "xref_name": "cytoskeleton",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005886",
+              "xref_name": "plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016324",
+              "xref_name": "apical plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005891",
+              "xref_name": "voltage-gated calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034704",
+              "xref_name": "calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034705",
+              "xref_name": "potassium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "B2KF58",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q6TRH9",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8C4Q7",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8CG05",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q01063",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q01063",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "Q01063",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "R-MMU-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-MMU-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-MMU-9860927",
+              "xref_name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "Q01063",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        }
+      ],
+      "target_type": "SINGLE PROTEIN",
+      "tax_id": 10090
+    },
+    {
+      "cross_references": [],
+      "organism": "Mus musculus",
+      "pref_name": "Phosphodiesterase 4",
+      "score": 9.0,
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL2111373",
+      "target_components": [
+        {
+          "accession": "Q8VBU5",
+          "component_description": "Phosphodiesterase",
+          "component_id": 613,
+          "component_type": "PROTEIN",
+          "relationship": "GROUP MEMBER",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4b",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "Phosphodiesterase",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.-",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0001780",
+              "xref_name": "neutrophil homeostasis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030593",
+              "xref_name": "neutrophil chemotaxis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0050900",
+              "xref_name": "leukocyte migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071222",
+              "xref_name": "cellular response to lipopolysaccharide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071466",
+              "xref_name": "cellular response to xenobiotic stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0043015",
+              "xref_name": "gamma-tubulin binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005813",
+              "xref_name": "centrosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0014069",
+              "xref_name": "postsynaptic density",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0043197",
+              "xref_name": "dendritic spine",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0060076",
+              "xref_name": "excitatory synapse",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0071944",
+              "xref_name": "cell periphery",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0000930",
+              "xref_name": "gamma-tubulin complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "Q8VBU5",
+              "xref_name": "Phosphodiesterase",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8VBU5",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "Q8VBU5",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "Q8VBU5",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR003607",
+              "xref_name": "HD/PDEase_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        },
+        {
+          "accession": "Q3UEI1",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4C",
+          "component_id": 889,
+          "component_type": "PROTEIN",
+          "relationship": "GROUP MEMBER",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4c",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4C",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4C",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005929",
+              "xref_name": "cilium",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "Q8K0P4",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4C",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q3UEI1",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4C",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q3UEI1",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "Q3UEI1",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "R-MMU-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-MMU-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "Q3UEI1",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR003607",
+              "xref_name": "HD/PDEase_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        },
+        {
+          "accession": "O89084",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4A",
+          "component_id": 1034,
+          "component_type": "PROTEIN",
+          "relationship": "GROUP MEMBER",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4a",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4A",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0007608",
+              "xref_name": "sensory perception of smell",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071466",
+              "xref_name": "cellular response to xenobiotic stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0106070",
+              "xref_name": "regulation of adenylate cyclase-activating G protein-coupled receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0141161",
+              "xref_name": "regulation of cAMP/PKA signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0030552",
+              "xref_name": "cAMP binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005654",
+              "xref_name": "nucleoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005886",
+              "xref_name": "plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "Q8R078",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9JHQ4",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9QX48",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9QX49",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9QXI8",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "O89084",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "O89084",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "O89084",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "R-MMU-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-MMU-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "O89084",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR003607",
+              "xref_name": "HD/PDEase_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        },
+        {
+          "accession": "Q01063",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4D",
+          "component_id": 2163,
+          "component_type": "PROTEIN",
+          "relationship": "GROUP MEMBER",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4d",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "DPDE3",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0001542",
+              "xref_name": "ovulation from ovarian follicle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030593",
+              "xref_name": "neutrophil chemotaxis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035264",
+              "xref_name": "multicellular organism growth",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071222",
+              "xref_name": "cellular response to lipopolysaccharide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071372",
+              "xref_name": "cellular response to follicle-stimulating hormone stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1990266",
+              "xref_name": "neutrophil migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044325",
+              "xref_name": "transmembrane transporter binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0051117",
+              "xref_name": "ATPase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0002027",
+              "xref_name": "regulation of heart rate",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010880",
+              "xref_name": "regulation of release of sequestered calcium ion into cytosol by sarcoplasmic reticulum",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0033137",
+              "xref_name": "negative regulation of peptidyl-serine phosphorylation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045822",
+              "xref_name": "negative regulation of heart contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061028",
+              "xref_name": "establishment of endothelial barrier",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071320",
+              "xref_name": "cellular response to cAMP",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071872",
+              "xref_name": "cellular response to epinephrine stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0086004",
+              "xref_name": "regulation of cardiac muscle cell contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0141156",
+              "xref_name": "cAMP/PKA signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901844",
+              "xref_name": "regulation of cell communication by electrical coupling involved in cardiac conduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901898",
+              "xref_name": "negative regulation of relaxation of cardiac muscle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1902514",
+              "xref_name": "regulation of calcium ion transmembrane transport via high voltage-gated calcium channel",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005813",
+              "xref_name": "centrosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005856",
+              "xref_name": "cytoskeleton",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005886",
+              "xref_name": "plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016324",
+              "xref_name": "apical plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005891",
+              "xref_name": "voltage-gated calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034704",
+              "xref_name": "calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034705",
+              "xref_name": "potassium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "B2KF58",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q6TRH9",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8C4Q7",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8CG05",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q01063",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q01063",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "Q01063",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "R-MMU-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-MMU-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-MMU-9860927",
+              "xref_name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "Q01063",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        }
+      ],
+      "target_type": "PROTEIN FAMILY",
+      "tax_id": 10090
+    },
+    {
+      "cross_references": [],
+      "organism": "Rattus norvegicus",
+      "pref_name": "Phosphodiesterase 4",
+      "score": 8.0,
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL2094267",
+      "target_components": [
+        {
+          "accession": "P14270",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4D",
+          "component_id": 1048,
+          "component_type": "PROTEIN",
+          "relationship": "GROUP MEMBER",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4d",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "DPDE3",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4D",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0001542",
+              "xref_name": "ovulation from ovarian follicle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030593",
+              "xref_name": "neutrophil chemotaxis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035264",
+              "xref_name": "multicellular organism growth",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071222",
+              "xref_name": "cellular response to lipopolysaccharide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071372",
+              "xref_name": "cellular response to follicle-stimulating hormone stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1990266",
+              "xref_name": "neutrophil migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0004112",
+              "xref_name": "cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0019899",
+              "xref_name": "enzyme binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0030552",
+              "xref_name": "cAMP binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031698",
+              "xref_name": "beta-2 adrenergic receptor binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044325",
+              "xref_name": "transmembrane transporter binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0047555",
+              "xref_name": "3',5'-cyclic-GMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0051117",
+              "xref_name": "ATPase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0097110",
+              "xref_name": "scaffold protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0002027",
+              "xref_name": "regulation of heart rate",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007613",
+              "xref_name": "memory",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010460",
+              "xref_name": "positive regulation of heart rate",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010880",
+              "xref_name": "regulation of release of sequestered calcium ion into cytosol by sarcoplasmic reticulum",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0014911",
+              "xref_name": "positive regulation of smooth muscle cell migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019933",
+              "xref_name": "cAMP-mediated signaling",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0022409",
+              "xref_name": "positive regulation of cell-cell adhesion",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030324",
+              "xref_name": "lung development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032729",
+              "xref_name": "positive regulation of type II interferon production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032743",
+              "xref_name": "positive regulation of interleukin-2 production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032754",
+              "xref_name": "positive regulation of interleukin-5 production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045822",
+              "xref_name": "negative regulation of heart contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0048661",
+              "xref_name": "positive regulation of smooth muscle cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0050852",
+              "xref_name": "T cell receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061028",
+              "xref_name": "establishment of endothelial barrier",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0065003",
+              "xref_name": "protein-containing complex assembly",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071320",
+              "xref_name": "cellular response to cAMP",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071872",
+              "xref_name": "cellular response to epinephrine stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071875",
+              "xref_name": "adrenergic receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0086004",
+              "xref_name": "regulation of cardiac muscle cell contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0106072",
+              "xref_name": "negative regulation of adenylate cyclase-activating G protein-coupled receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0141161",
+              "xref_name": "regulation of cAMP/PKA signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901844",
+              "xref_name": "regulation of cell communication by electrical coupling involved in cardiac conduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901898",
+              "xref_name": "negative regulation of relaxation of cardiac muscle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1902514",
+              "xref_name": "regulation of calcium ion transmembrane transport via high voltage-gated calcium channel",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005813",
+              "xref_name": "centrosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005856",
+              "xref_name": "cytoskeleton",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030016",
+              "xref_name": "myofibril",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005891",
+              "xref_name": "voltage-gated calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0032991",
+              "xref_name": "protein-containing complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034704",
+              "xref_name": "calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0034705",
+              "xref_name": "potassium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "A1E347",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "A1EC59",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "F1M1H7",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "O35470",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q6TRI0",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8CG04",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8CG06",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P14270",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P14270",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P14270",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "R-RNO-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-RNO-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-RNO-9860927",
+              "xref_name": "Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "P14270",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        },
+        {
+          "accession": "P14646",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4B",
+          "component_id": 1705,
+          "component_type": "PROTEIN",
+          "relationship": "GROUP MEMBER",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4b",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4B",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "DPDE4",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4B",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0001780",
+              "xref_name": "neutrophil homeostasis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0030593",
+              "xref_name": "neutrophil chemotaxis",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0050900",
+              "xref_name": "leukocyte migration",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071222",
+              "xref_name": "cellular response to lipopolysaccharide",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071466",
+              "xref_name": "cellular response to xenobiotic stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0030552",
+              "xref_name": "cAMP binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0043015",
+              "xref_name": "gamma-tubulin binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0044325",
+              "xref_name": "transmembrane transporter binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0047555",
+              "xref_name": "3',5'-cyclic-GMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019933",
+              "xref_name": "cAMP-mediated signaling",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032729",
+              "xref_name": "positive regulation of type II interferon production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032743",
+              "xref_name": "positive regulation of interleukin-2 production",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0050852",
+              "xref_name": "T cell receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071872",
+              "xref_name": "cellular response to epinephrine stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071878",
+              "xref_name": "negative regulation of adenylate cyclase-activating adrenergic receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0086004",
+              "xref_name": "regulation of cardiac muscle cell contraction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1901898",
+              "xref_name": "negative regulation of relaxation of cardiac muscle",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:1902514",
+              "xref_name": "regulation of calcium ion transmembrane transport via high voltage-gated calcium channel",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005813",
+              "xref_name": "centrosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005886",
+              "xref_name": "plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0014069",
+              "xref_name": "postsynaptic density",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0030018",
+              "xref_name": "Z disc",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0043197",
+              "xref_name": "dendritic spine",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0060076",
+              "xref_name": "excitatory synapse",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0071944",
+              "xref_name": "cell periphery",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0000930",
+              "xref_name": "gamma-tubulin complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005891",
+              "xref_name": "voltage-gated calcium channel complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "Q5RKL0",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4B",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8VD81",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4B",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q8VD82",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4B",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P14646",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4B",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P14646",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "R-RNO-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "P14646",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "IPR003607",
+              "xref_name": "HD/PDEase_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        },
+        {
+          "accession": "P14644",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4C",
+          "component_id": 2879,
+          "component_type": "PROTEIN",
+          "relationship": "GROUP MEMBER",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Dpde1",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "Pde4c",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4C",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "DPDE1",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4C",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0047555",
+              "xref_name": "3',5'-cyclic-GMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019933",
+              "xref_name": "cAMP-mediated signaling",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0061179",
+              "xref_name": "negative regulation of insulin secretion involved in cellular response to glucose stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005929",
+              "xref_name": "cilium",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "P14644",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4C",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P14644",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "R-RNO-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-RNO-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "IPR003607",
+              "xref_name": "HD/PDEase_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        },
+        {
+          "accession": "P54748",
+          "component_description": "3',5'-cyclic-AMP phosphodiesterase 4A",
+          "component_id": 4979,
+          "component_type": "PROTEIN",
+          "relationship": "GROUP MEMBER",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "Pde4a",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "DPDE2",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "cAMP-specific phosphodiesterase 4A",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "3.1.4.53",
+              "syn_type": "EC_NUMBER"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "GO:0007608",
+              "xref_name": "sensory perception of smell",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071466",
+              "xref_name": "cellular response to xenobiotic stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0106070",
+              "xref_name": "regulation of adenylate cyclase-activating G protein-coupled receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0141161",
+              "xref_name": "regulation of cAMP/PKA signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0004114",
+              "xref_name": "3',5'-cyclic-nucleotide phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0004115",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0016787",
+              "xref_name": "hydrolase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0030552",
+              "xref_name": "cAMP binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0046872",
+              "xref_name": "metal ion binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0047555",
+              "xref_name": "3',5'-cyclic-GMP phosphodiesterase activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0006198",
+              "xref_name": "cAMP catabolic process",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007165",
+              "xref_name": "signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0019933",
+              "xref_name": "cAMP-mediated signaling",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0050804",
+              "xref_name": "modulation of chemical synaptic transmission",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0005634",
+              "xref_name": "nucleus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0048471",
+              "xref_name": "perinuclear region of cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0098685",
+              "xref_name": "Schaffer collateral - CA1 synapse",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "P14645",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q9EQR7",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P54748",
+              "xref_name": "3',5'-cyclic-AMP phosphodiesterase 4A",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "1LOI",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "P54748",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P54748",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "R-RNO-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-RNO-418555",
+              "xref_name": "G alpha (s) signalling events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "IPR003607",
+              "xref_name": "HD/PDEase_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR040844",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023088",
+              "xref_name": "PDEase",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR002073",
+              "xref_name": "PDEase_catalytic_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR036971",
+              "xref_name": "PDEase_catalytic_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR023174",
+              "xref_name": "PDEase_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11347",
+              "xref_name": "CYCLIC NUCLEOTIDE PHOSPHODIESTERASE",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PF18100",
+              "xref_name": "PDE4_UCR",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF00233",
+              "xref_name": "PDEase_I",
+              "xref_src_db": "Pfam"
+            }
+          ]
+        }
+      ],
+      "target_type": "PROTEIN FAMILY",
+      "tax_id": 10116
+    }
+  ],
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

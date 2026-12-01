@@ -1,0 +1,433 @@
+{
+  "page_meta": {
+    "limit": 5,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 1
+  },
+  "targets": [
+    {
+      "cross_references": [],
+      "organism": "Homo sapiens",
+      "pref_name": "cAMP-dependent protein kinase type I-alpha regulatory subunit",
+      "score": 16.0,
+      "species_group_flag": false,
+      "target_chembl_id": "CHEMBL4928",
+      "target_components": [
+        {
+          "accession": "P10644",
+          "component_description": "cAMP-dependent protein kinase type I-alpha regulatory subunit",
+          "component_id": 3241,
+          "component_type": "PROTEIN",
+          "relationship": "SINGLE PROTEIN",
+          "target_component_synonyms": [
+            {
+              "component_synonym": "cAMP-dependent protein kinase type I-alpha regulatory subunit",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "PKR1",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "PRKAR1",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "PRKAR1A",
+              "syn_type": "GENE_SYMBOL"
+            },
+            {
+              "component_synonym": "Tissue-specific extinguisher 1",
+              "syn_type": "UNIPROT"
+            },
+            {
+              "component_synonym": "TSE1",
+              "syn_type": "GENE_SYMBOL_OTHER"
+            },
+            {
+              "component_synonym": "TSE1",
+              "syn_type": "UNIPROT"
+            }
+          ],
+          "target_component_xrefs": [
+            {
+              "xref_id": "P10644",
+              "xref_name": null,
+              "xref_src_db": "AlphaFoldDB"
+            },
+            {
+              "xref_id": "P10644",
+              "xref_name": null,
+              "xref_src_db": "ExpressionAtlas"
+            },
+            {
+              "xref_id": "GO:0001772",
+              "xref_name": "immunological synapse",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005737",
+              "xref_name": "cytoplasm",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005771",
+              "xref_name": "multivesicular body",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005813",
+              "xref_name": "centrosome",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005829",
+              "xref_name": "cytosol",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005886",
+              "xref_name": "plasma membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005930",
+              "xref_name": "axoneme",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0005952",
+              "xref_name": "cAMP-dependent protein kinase complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0016020",
+              "xref_name": "membrane",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0031588",
+              "xref_name": "nucleotide-activated protein kinase complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0031594",
+              "xref_name": "neuromuscular junction",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0032991",
+              "xref_name": "protein-containing complex",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0044853",
+              "xref_name": "plasma membrane raft",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0045202",
+              "xref_name": "synapse",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0097546",
+              "xref_name": "ciliary base",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0098978",
+              "xref_name": "glutamatergic synapse",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0120212",
+              "xref_name": "sperm head-tail coupling apparatus",
+              "xref_src_db": "GoComponent"
+            },
+            {
+              "xref_id": "GO:0004862",
+              "xref_name": "cAMP-dependent protein kinase inhibitor activity",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0005515",
+              "xref_name": "protein binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0019904",
+              "xref_name": "protein domain specific binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0030552",
+              "xref_name": "cAMP binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0031625",
+              "xref_name": "ubiquitin protein ligase binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0034236",
+              "xref_name": "protein kinase A catalytic subunit binding",
+              "xref_src_db": "GoFunction"
+            },
+            {
+              "xref_id": "GO:0001707",
+              "xref_name": "mesoderm formation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007189",
+              "xref_name": "adenylate cyclase-activating G protein-coupled receptor signaling pathway",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0007507",
+              "xref_name": "heart development",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0010629",
+              "xref_name": "negative regulation of gene expression",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0032024",
+              "xref_name": "positive regulation of insulin secretion",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0035556",
+              "xref_name": "intracellular signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0045214",
+              "xref_name": "sarcomere organization",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0046007",
+              "xref_name": "negative regulation of activated T cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0060038",
+              "xref_name": "cardiac muscle cell proliferation",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0071377",
+              "xref_name": "cellular response to glucagon stimulus",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "GO:0141162",
+              "xref_name": "negative regulation of cAMP/PKA signal transduction",
+              "xref_src_db": "GoProcess"
+            },
+            {
+              "xref_id": "HGNC:9388",
+              "xref_name": "PRKAR1A",
+              "xref_src_db": "HGNC"
+            },
+            {
+              "xref_id": "P10644",
+              "xref_name": null,
+              "xref_src_db": "IntAct"
+            },
+            {
+              "xref_id": "IPR000595",
+              "xref_name": "cNMP-bd_dom",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR003117",
+              "xref_name": "cAMP_dep_PK_reg_su_I/II_a/b",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR012198",
+              "xref_name": "cAMP_dep_PK_reg_su",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR014710",
+              "xref_name": "RmlC-like_jellyroll",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR018488",
+              "xref_name": "cNMP-bd_CS",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR018490",
+              "xref_name": "cNMP-bd_dom_sf",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "IPR050503",
+              "xref_name": "cAMP-dep_PK_reg_su-like",
+              "xref_src_db": "InterPro"
+            },
+            {
+              "xref_id": "PTHR11635",
+              "xref_name": "CAMP-DEPENDENT PROTEIN KINASE REGULATORY CHAIN",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "PTHR11635:SF129",
+              "xref_name": "CAMP-DEPENDENT PROTEIN KINASE TYPE I-ALPHA REGULATORY SUBUNIT",
+              "xref_src_db": "PANTHER"
+            },
+            {
+              "xref_id": "5KJX",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5KJY",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5KJZ",
+              "xref_name": null,
+              "xref_src_db": "PDB"
+            },
+            {
+              "xref_id": "5KJX",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5KJY",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "5KJZ",
+              "xref_name": "A",
+              "xref_src_db": "PDBe"
+            },
+            {
+              "xref_id": "PF00027",
+              "xref_name": "cNMP_binding",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PF02197",
+              "xref_name": "RIIa",
+              "xref_src_db": "Pfam"
+            },
+            {
+              "xref_id": "PA33754",
+              "xref_name": "protein kinase cAMP-dependent type I regulatory subunit alpha",
+              "xref_src_db": "PharmGKB"
+            },
+            {
+              "xref_id": "P10644",
+              "xref_name": null,
+              "xref_src_db": "Pharos"
+            },
+            {
+              "xref_id": "R-HSA-163615",
+              "xref_name": "PKA activation",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-164378",
+              "xref_name": "PKA activation in glucagon signalling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-180024",
+              "xref_name": "DARPP-32 events",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-381676",
+              "xref_name": "Glucagon-like Peptide-1 (GLP1) regulates insulin secretion",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-432040",
+              "xref_name": "Vasopressin regulates renal water homeostasis via Aquaporins",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-442720",
+              "xref_name": "CREB1 phosphorylation through the activation of Adenylate Cyclase",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-5610787",
+              "xref_name": "Hedgehog 'off' state",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9634597",
+              "xref_name": "GPER1 signaling",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9660821",
+              "xref_name": "ADORA2B mediated anti-inflammatory cytokines production",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9664323",
+              "xref_name": "FCGR3A-mediated IL10 synthesis",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9700645",
+              "xref_name": "ALK mutants bind TKIs",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9725370",
+              "xref_name": "Signaling by ALK fusions and activated point mutants",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-983231",
+              "xref_name": "Factors involved in megakaryocyte development and platelet production",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "R-HSA-9856530",
+              "xref_name": "High laminar flow shear stress activates signaling by PIEZO1 and PECAM1:CDH5:KDR in endothelial cells",
+              "xref_src_db": "Reactome"
+            },
+            {
+              "xref_id": "K7ER48",
+              "xref_name": "cAMP-dependent protein kinase type I-alpha regulatory subunit",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "P10644",
+              "xref_name": "cAMP-dependent protein kinase type I-alpha regulatory subunit",
+              "xref_src_db": "UniProt"
+            },
+            {
+              "xref_id": "Q567S7",
+              "xref_name": "cAMP-dependent protein kinase type I-alpha regulatory subunit",
+              "xref_src_db": "UniProt"
+            }
+          ]
+        }
+      ],
+      "target_type": "SINGLE PROTEIN",
+      "tax_id": 9606
+    }
+  ],
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

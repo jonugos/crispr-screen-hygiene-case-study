@@ -1,0 +1,11 @@
+{
+  "ensembl_id": "ENSG00000108946",
+  "gene_symbol": "PRKAR1A",
+  "subcellular_locations": [
+    "Cytosol"
+  ],
+  "main_locations": [
+    "Cytosol"
+  ],
+  "additional_locations": null
+}

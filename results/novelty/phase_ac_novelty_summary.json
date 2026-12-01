@@ -1,0 +1,521 @@
+{
+  "ct_epacadostat.json": {
+    "count": 7,
+    "items": [
+      {
+        "nct": "NCT03260894",
+        "status": "COMPLETED",
+        "title": "Pembrolizumab (MK-3475) Plus Epacadostat vs Standard of Care in mRCC (KEYNOTE-679/ECHO-302)"
+      },
+      {
+        "nct": "NCT02752074",
+        "status": "COMPLETED",
+        "title": "A Phase 3 Study of Pembrolizumab + Epacadostat or Placebo in Subjects With Unresectable or Metastatic Melanoma (Keynote-252 / ECHO-301)"
+      },
+      {
+        "nct": "NCT03361865",
+        "status": "COMPLETED",
+        "title": "Pembrolizumab in Combination With Epacadostat or Placebo in Cisplatin-ineligible Urothelial Carcinoma (KEYNOTE-672/ECHO-307)"
+      },
+      {
+        "nct": "NCT03374488",
+        "status": "COMPLETED",
+        "title": "Pembrolizumab + Epacadostat vs Pembrolizumab + Placebo in Recurrent or Progressive Metastatic Urothelial Carcinoma"
+      },
+      {
+        "nct": "NCT03342352",
+        "status": "WITHDRAWN",
+        "title": "Nivolumab Plus Epacadostat in Combination With Chemotherapy Versus the EXTREME Regimen in Squamous Cell Carcinoma of the Head and Neck (CheckMate 9NA/ECHO-310)"
+      }
+    ]
+  },
+  "ct_iacs010759.json": {
+    "count": 2,
+    "items": [
+      {
+        "nct": "NCT03291938",
+        "status": "COMPLETED",
+        "title": "IACS-010759 in Advanced Cancers"
+      },
+      {
+        "nct": "NCT02882321",
+        "status": "TERMINATED",
+        "title": "Oxidative Phosphorylation Inhibitor IACS-010759 in Treating Patients With Relapsed or Refractory Acute Myeloid Leukemia"
+      }
+    ]
+  },
+  "ct_pevonedistat.json": {
+    "count": 3,
+    "items": [
+      {
+        "nct": "NCT03013998",
+        "status": "RECRUITING",
+        "title": "Study of Biomarker-Based Treatment of Acute Myeloid Leukemia"
+      },
+      {
+        "nct": "NCT04090736",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "title": "Study to Compare Azacitidine Plus Pevonedistat Versus Azacitidine in Patients With Acute Myeloid Leukemia Not Eligible for Standard Chemotherapy"
+      },
+      {
+        "nct": "NCT03268954",
+        "status": "COMPLETED",
+        "title": "Pevonedistat Plus Azacitidine Versus Single-Agent Azacitidine as First-Line Treatment for Participants With Higher-Risk Myelodysplastic Syndromes (HR MDS), Chronic Myelomonocytic Leukemia (CMML), or Low-Blast Acute Myelogenous Leukemia (AML)"
+      }
+    ]
+  },
+  "ct_telaglenastat.json": {
+    "count": 8,
+    "items": [
+      {
+        "nct": "NCT03057600",
+        "status": "COMPLETED",
+        "title": "Study of CB-839 in Combination w/ Paclitaxel in Participants of African Ancestry and Non-African Ancestry With Advanced Triple Negative Breast Cancer (TNBC)"
+      },
+      {
+        "nct": "NCT02771626",
+        "status": "TERMINATED",
+        "title": "Study CB-839 in Combination With Nivolumab in Patients With Melanoma, Clear Cell Renal Cell Carcinoma (ccRCC) and Non-Small Cell Lung Cancer (NSCLC)"
+      },
+      {
+        "nct": "NCT04265534",
+        "status": "TERMINATED",
+        "title": "KEAPSAKE: A Study of Telaglenastat (CB-839) With Standard-of-Care Chemoimmunotherapy in 1L KEAP1/NRF2-Mutated, Nonsquamous NSCLC"
+      },
+      {
+        "nct": "NCT07223528",
+        "status": "NOT_YET_RECRUITING",
+        "title": "TEPH: Telaglenastat Efficacy in Pulmonary Hypertension"
+      },
+      {
+        "nct": "NCT03831932",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "title": "Telaglenastat Hydrochloride and Osimertinib in Treating Patients With EGFR-Mutated Stage IV Non-small Cell Lung Cancer"
+      }
+    ]
+  },
+  "epmc_L1_6p21.json": {
+    "hitCount": 50,
+    "items": [
+      {
+        "pmid": "42384257",
+        "pmcid": "PMC13620109",
+        "doi": "10.1007/s13402-026-01247-w",
+        "pubYear": "2026",
+        "title": "Molecular classification identifies aggressive gastrointestinal stromal tumor subtype targetable by PARP inhibitors.",
+        "url": "https://europepmc.org/article/MED/42384257"
+      },
+      {
+        "pmid": "42774753",
+        "pmcid": "PMC13595197",
+        "doi": "10.3389/fonc.2026.1899836",
+        "pubYear": "2026",
+        "title": "Prognostic and therapeutic implications of BRCA1 and BRCA2 mutations in ovarian cancer.",
+        "url": "https://europepmc.org/article/MED/42774753"
+      },
+      {
+        "pmid": "42776262",
+        "pmcid": "PMC13601198",
+        "doi": "10.1007/s10555-026-10380-9",
+        "pubYear": "2026",
+        "title": "The dual immune landscape of homologous recombination-deficient tumors: mechanisms and therapeutic implications.",
+        "url": "https://europepmc.org/article/MED/42776262"
+      },
+      {
+        "pmid": "40392315",
+        "pmcid": "PMC12092559",
+        "doi": "10.1007/s00432-025-06224-8",
+        "pubYear": "2025",
+        "title": "Integration of transcriptome-wide association study and gene-based association analysis identifies candidate genes for Hodgkin lymphoma.",
+        "url": "https://europepmc.org/article/MED/40392315"
+      },
+      {
+        "pmid": "34793589",
+        "pmcid": "PMC8661506",
+        "doi": "10.1042/bsr20212026",
+        "pubYear": "2021",
+        "title": "ZNF76 predicts prognosis and response to platinum chemotherapy in human ovarian cancer.",
+        "url": "https://europepmc.org/article/MED/34793589"
+      },
+      {
+        "pmid": "41487593",
+        "pmcid": "PMC12757875",
+        "doi": "10.3389/fonc.2025.1680921",
+        "pubYear": "2025",
+        "title": "The DDR-immune fitness score: a biomarker for guiding parp and immunotherapy synergy in extensive-stage small cell lung cancer.",
+        "url": "https://europepmc.org/article/MED/41487593"
+      }
+    ]
+  },
+  "epmc_L2_castor.json": {
+    "hitCount": 99,
+    "items": [
+      {
+        "pmid": "42133161",
+        "pmcid": "PMC13635034",
+        "doi": "10.1007/s11030-026-11528-z",
+        "pubYear": "2026",
+        "title": "Unraveling the molecular landscape and therapeutic strategies for acute kidney injury: insights from transcriptomics, network pharmacology, virtual screening, and in vitro experiments.",
+        "url": "https://europepmc.org/article/MED/42133161"
+      },
+      {
+        "pmid": "40301572",
+        "pmcid": "PMC12187934",
+        "doi": "10.1038/s44319-025-00459-9",
+        "pubYear": "2025",
+        "title": "Time-resolved mitochondrial screen identifies regulatory components of oxidative metabolism.",
+        "url": "https://europepmc.org/article/MED/40301572"
+      },
+      {
+        "pmid": "41696530",
+        "pmcid": "PMC12905109",
+        "doi": "10.1177/11769351261417703",
+        "pubYear": "2026",
+        "title": "Identification of Novel Hub Genes and Potential Signaling Pathways with the Pathogenesis of Oral Cavity Squamous Cell Carcinoma Based on Bioinformatics Analysis.",
+        "url": "https://europepmc.org/article/MED/41696530"
+      },
+      {
+        "pmid": "42444486",
+        "pmcid": "PMC13371492",
+        "doi": "10.1080/19490976.2026.2698204",
+        "pubYear": "2026",
+        "title": "Branched-chain amino acids and gut microbiota: coregulation and impact on neurological function via the gut-brain axis.",
+        "url": "https://europepmc.org/article/MED/42444486"
+      },
+      {
+        "pmid": "39455059",
+        "pmcid": "PMC11711082",
+        "doi": "10.1111/obr.13856",
+        "pubYear": "2025",
+        "title": "Branched-chain amino acid metabolism: Pathophysiological mechanism and therapeutic intervention in metabolic diseases.",
+        "url": "https://europepmc.org/article/MED/39455059"
+      },
+      {
+        "pmid": "39025852",
+        "pmcid": "PMC11258138",
+        "doi": "10.1038/s41419-024-06893-2",
+        "pubYear": "2024",
+        "title": "Targeting valine catabolism to inhibit metabolic reprogramming in prostate cancer.",
+        "url": "https://europepmc.org/article/MED/39025852"
+      }
+    ]
+  },
+  "epmc_L2_dolichol.json": {
+    "hitCount": 56,
+    "items": [
+      {
+        "pmid": "41144153",
+        "pmcid": "PMC12559490",
+        "doi": "10.1007/s12672-025-03592-y",
+        "pubYear": "2025",
+        "title": "The correlation of DPM1 overexpression with immune infiltration and poor prognosis in hepatocellular carcinoma.",
+        "url": "https://europepmc.org/article/MED/41144153"
+      },
+      {
+        "pmid": "41982212",
+        "pmcid": "PMC13075117",
+        "doi": "10.3389/ebm.2026.10933",
+        "pubYear": "2026",
+        "title": "Genetics of epilepsy.",
+        "url": "https://europepmc.org/article/MED/41982212"
+      },
+      {
+        "pmid": "36166480",
+        "pmcid": "PMC9543880",
+        "doi": "10.1371/journal.pgen.1010430",
+        "pubYear": "2022",
+        "title": "A genome-wide CRISPR screen identifies DPM1 as a modifier of DPAGT1 deficiency and ER stress.",
+        "url": "https://europepmc.org/article/MED/36166480"
+      },
+      {
+        "pmid": "42807314",
+        "pmcid": "PMC13617582",
+        "doi": "10.1183/23120541.01674-2025",
+        "pubYear": "2026",
+        "title": "Blood DNA methylation profile is altered in severe bronchiectasis.",
+        "url": "https://europepmc.org/article/MED/42807314"
+      },
+      {
+        "pmid": "38927057",
+        "pmcid": "PMC11201933",
+        "doi": "10.3390/biom14060653",
+        "pubYear": "2024",
+        "title": "Application of Graph Models to the Identification of Transcriptomic Oncometabolic Pathways in Human Hepatocellular Carcinoma.",
+        "url": "https://europepmc.org/article/MED/38927057"
+      },
+      {
+        "pmid": "42791346",
+        "pmcid": "PMC13672358",
+        "doi": "10.1038/s44318-026-00911-z",
+        "pubYear": "2026",
+        "title": "Clustering of host N-glycans by the microneme MIC1/4/6 complex licenses Toxoplasma rhoptry discharge.",
+        "url": "https://europepmc.org/article/MED/42791346"
+      }
+    ]
+  },
+  "epmc_L2_sulfation.json": {
+    "hitCount": 32,
+    "items": [
+      {
+        "pmid": "42882838",
+        "pmcid": "PMC13664127",
+        "doi": "10.3390/cancers18193143",
+        "pubYear": "2026",
+        "title": "Beyond Sulfation: Integrated Immunohistochemical, Genomic, and Proteomic Profiling Identifies PAPSS1 as a Potential Regulator of Breast Cancer Progression.",
+        "url": "https://europepmc.org/article/MED/42882838"
+      },
+      {
+        "pmid": "43027342",
+        "pmcid": "PMC13761403",
+        "doi": "10.3390/cells15211985",
+        "pubYear": "2026",
+        "title": "Recent Advances in Protein Tyrosine Sulfation and Its Emerging Roles in Human Diseases.",
+        "url": "https://europepmc.org/article/MED/43027342"
+      },
+      {
+        "pmid": "40890110",
+        "pmcid": "PMC12402223",
+        "doi": "10.1038/s41392-025-02373-x",
+        "pubYear": "2025",
+        "title": "\"Good\" fats, bad news: HDL-delivered vitamin E shields tumors from ferroptosis.",
+        "url": "https://europepmc.org/article/MED/40890110"
+      },
+      {
+        "pmid": "42784577",
+        "pmcid": "PMC13606954",
+        "doi": "10.1371/journal.pcbi.1014655",
+        "pubYear": "2026",
+        "title": "Glycan reachability analysis: A bottleneck-aware framework for inferring tissue-specific glycan biosynthetic potential from transcriptomics.",
+        "url": "https://europepmc.org/article/MED/42784577"
+      },
+      {
+        "pmid": "35854076",
+        "pmcid": "PMC9296583",
+        "doi": "10.1038/s42003-022-03581-9",
+        "pubYear": "2022",
+        "title": "Genome-wide CRISPR screen for HSV-1 host factors reveals PAPSS1 contributes to heparan sulfate synthesis.",
+        "url": "https://europepmc.org/article/MED/35854076"
+      },
+      {
+        "pmid": "34552927",
+        "pmcid": "PMC8450405",
+        "doi": "10.3389/fcell.2021.709018",
+        "pubYear": "2021",
+        "title": "Novel Insight Into Glycosaminoglycan Biosynthesis Based on Gene Expression Profiles.",
+        "url": "https://europepmc.org/article/MED/34552927"
+      }
+    ]
+  },
+  "epmc_L3_entropy.json": {
+    "hitCount": 14,
+    "items": [
+      {
+        "pmid": "42343618",
+        "pmcid": "PMC13336296",
+        "doi": "10.1080/15476286.2026.2694854",
+        "pubYear": "2026",
+        "title": "The role of RNA modifications in cancer translational control.",
+        "url": "https://europepmc.org/article/MED/42343618"
+      },
+      {
+        "pmid": "40682778",
+        "pmcid": "PMC12809107",
+        "doi": "10.1016/j.celrep.2025.115985",
+        "pubYear": "2025",
+        "title": "Coordinated expression of retained introns and poison exons in renal cell carcinoma.",
+        "url": "https://europepmc.org/article/MED/40682778"
+      },
+      {
+        "pmid": "37350942",
+        "pmcid": "PMC10282757",
+        "doi": "10.3389/fonc.2023.1168143",
+        "pubYear": "2023",
+        "title": "Paralog-based synthetic lethality: rationales and applications.",
+        "url": "https://europepmc.org/article/MED/37350942"
+      },
+      {
+        "pmid": "36335095",
+        "pmcid": "PMC9637146",
+        "doi": "10.1038/s41420-022-01232-w",
+        "pubYear": "2022",
+        "title": "SMG6 regulates DNA damage and cell survival in Hippo pathway kinase LATS2-inactivated malignant mesothelioma.",
+        "url": "https://europepmc.org/article/MED/36335095"
+      },
+      {
+        "pmid": "35014671",
+        "pmcid": "PMC8764416",
+        "doi": "10.1242/dmm.049233",
+        "pubYear": "2022",
+        "title": "Alternative RNA splicing in tumour heterogeneity, plasticity and therapy.",
+        "url": "https://europepmc.org/article/MED/35014671"
+      },
+      {
+        "pmid": "40427188",
+        "pmcid": "PMC12109964",
+        "doi": "10.3390/cancers17101691",
+        "pubYear": "2025",
+        "title": "Interleukin-6 Is a Crucial Factor in Shaping the Inflammatory Tumor Microenvironment in Ovarian Cancer and Determining Its Hot or Cold Nature with Diagnostic and Prognostic Utilities.",
+        "url": "https://europepmc.org/article/MED/40427188"
+      }
+    ]
+  },
+  "epmc_L4_mesenchymal.json": {
+    "hitCount": 68,
+    "items": [
+      {
+        "pmid": "42835134",
+        "pmcid": "PMC13634947",
+        "doi": "10.3389/fonc.2026.1918692",
+        "pubYear": "2026",
+        "title": "TGF-\u03b2-induced epithelial to mesenchymal transition drives proteoglycan binding specificity of HPV-based drug conjugates for cancer cells.",
+        "url": "https://europepmc.org/article/MED/42835134"
+      },
+      {
+        "pmid": "42360519",
+        "pmcid": "PMC13309473",
+        "doi": "10.1007/s10555-026-10350-1",
+        "pubYear": "2026",
+        "title": "Spheroids and organoids to study long noncoding RNAs in cancer: how they could replace animal models.",
+        "url": "https://europepmc.org/article/MED/42360519"
+      },
+      {
+        "pmid": "41438585",
+        "pmcid": "PMC12719590",
+        "doi": "10.7150/jca.123965",
+        "pubYear": "2026",
+        "title": "Multi-Omics and Single-Cell Dissection of Exostosin Glycosyltransferases (EXT1/EXT2) Reveals Divergent Oncogenic Roles and Therapeutic Vulnerabilities in Gliomas.",
+        "url": "https://europepmc.org/article/MED/41438585"
+      },
+      {
+        "pmid": "41613787",
+        "pmcid": "PMC12848689",
+        "doi": "10.32604/or.2025.071523",
+        "pubYear": "2026",
+        "title": "Targeting Sphingolipids in Breast Cancer: From Tumor Biology to Therapeutic Strategies.",
+        "url": "https://europepmc.org/article/MED/41613787"
+      },
+      {
+        "pmid": "39674092",
+        "pmcid": "PMC11700287",
+        "doi": "10.1016/j.tranon.2024.102241",
+        "pubYear": "2025",
+        "title": "UGCG promotes chemoresistance and breast cancer progression via NF-\u03baB and Wnt/\u03b2-catenin pathway activation.",
+        "url": "https://europepmc.org/article/MED/39674092"
+      },
+      {
+        "pmid": "39979343",
+        "pmcid": "PMC11842828",
+        "doi": "10.1038/s41467-025-57163-4",
+        "pubYear": "2025",
+        "title": "Heparan sulfate regulates myofibroblast heterogeneity and function to mediate niche homeostasis during alveolar morphogenesis.",
+        "url": "https://europepmc.org/article/MED/39979343"
+      }
+    ]
+  },
+  "epmc_L5_wgd.json": {
+    "hitCount": 21,
+    "items": [
+      {
+        "pmid": "43028227",
+        "pmcid": "PMC13764445",
+        "doi": "10.3390/ijms27219980",
+        "pubYear": "2026",
+        "title": "In Vitro Models of Triple-Negative Breast Cancer of Sub-Saharan African Ancestry Suggest &lt;i&gt;BLM&lt;/i&gt;-Centred DNA Damage Repair Dependency and Pevonedistat Sensitivity.",
+        "url": "https://europepmc.org/article/MED/43028227"
+      },
+      {
+        "pmid": "41388546",
+        "pmcid": "PMC12822016",
+        "doi": "10.1186/s12920-025-02289-z",
+        "pubYear": "2025",
+        "title": "A pathway-informed mutual exclusivity framework to detect genetic interactions in pediatric cancer.",
+        "url": "https://europepmc.org/article/MED/41388546"
+      },
+      {
+        "pmid": "33327527",
+        "pmcid": "PMC7764993",
+        "doi": "10.3390/cancers12123764",
+        "pubYear": "2020",
+        "title": "Ubiquitination and Ubiquitin-Like Modifications in Multiple Myeloma: Biology and Therapy.",
+        "url": "https://europepmc.org/article/MED/33327527"
+      },
+      {
+        "pmid": "38781347",
+        "pmcid": "PMC11114247",
+        "doi": "10.1126/sciadv.adj1564",
+        "pubYear": "2024",
+        "title": "A synthetic lethal dependency on casein kinase 2 in response to replication-perturbing therapeutics in RB1-deficient cancer cells.",
+        "url": "https://europepmc.org/article/MED/38781347"
+      },
+      {
+        "pmid": "37296920",
+        "pmcid": "PMC10252053",
+        "doi": "10.3390/cancers15112958",
+        "pubYear": "2023",
+        "title": "Novel Investigational Agents and Pathways That May Influence the Future Management of Acute Myeloid Leukemia.",
+        "url": "https://europepmc.org/article/MED/37296920"
+      },
+      {
+        "pmid": "33071285",
+        "pmcid": "PMC7851129",
+        "doi": "10.1038/s41416-020-01119-6",
+        "pubYear": "2021",
+        "title": "The SUMO pathway in pancreatic cancer: insights and inhibition.",
+        "url": "https://europepmc.org/article/MED/33071285"
+      }
+    ]
+  },
+  "epmc_pos_controls.json": {
+    "hitCount": 391,
+    "items": [
+      {
+        "pmid": "42972022",
+        "pmcid": "PMC13728178",
+        "doi": "10.1038/s43856-026-01956-1",
+        "pubYear": "2026",
+        "title": "Co-targeting CDK2 and CDK9 inhibits MYC oncogenic programs and has anti-tumor effects in CIC-rearranged sarcoma.",
+        "url": "https://europepmc.org/article/MED/42972022"
+      },
+      {
+        "pmid": "42928170",
+        "pmcid": "PMC13700152",
+        "doi": "10.1186/s12885-026-16624-9",
+        "pubYear": "2026",
+        "title": "XPR1, key regulator of phosphate homeostasis and potential drug target for ovarian and lung cancer.",
+        "url": "https://europepmc.org/article/MED/42928170"
+      },
+      {
+        "pmid": "42107063",
+        "pmcid": "PMC13336104",
+        "doi": "10.1002/advs.202510542",
+        "pubYear": "2026",
+        "title": "Targeting UXS1-Dependent Glucuronate Detoxification Potentiates Metformin's Anti-Tumor Efficacy in Lung Adenocarcinoma.",
+        "url": "https://europepmc.org/article/MED/42107063"
+      },
+      {
+        "pmid": "42862494",
+        "pmcid": "PMC13658670",
+        "doi": "10.1186/s11671-026-04994-9",
+        "pubYear": "2026",
+        "title": "Copper single-atom carbon dots hydrogel resets oxidative and immune homeostasis for rheumatoid arthritis therapy.",
+        "url": "https://europepmc.org/article/MED/42862494"
+      },
+      {
+        "pmid": "42531087",
+        "pmcid": "PMC13450952",
+        "doi": "10.34067/kid.0000001274",
+        "pubYear": "2026",
+        "title": "Phosphate and Phosphate Transporters in Polycystic Kidney Disease.",
+        "url": "https://europepmc.org/article/MED/42531087"
+      },
+      {
+        "pmid": "42255480",
+        "pmcid": "PMC13233464",
+        "doi": "10.3389/fcell.2026.1856014",
+        "pubYear": "2026",
+        "title": "Targeting NRF2 addiction in cancer: synthetic lethal strategies beyond direct inhibition.",
+        "url": "https://europepmc.org/article/MED/42255480"
+      }
+    ]
+  }
+}

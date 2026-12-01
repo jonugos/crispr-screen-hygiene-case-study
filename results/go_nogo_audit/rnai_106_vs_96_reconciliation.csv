@@ -1,0 +1,107 @@
+ModelID,CCLE_ID,CellLineName,PatientID,OncotreeLineage,In_Frozen_Protocol_106,Has_FDPS_D2_Dep,Has_Broad_Expr,Has_OmicsCNGene_Row,Has_FDPS_CN,Exclusion_Reason
+ACH-000002,HL60_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,HL-60,PT-5qa3uk,Myeloid,True,True,True,True,True,Included_N96_Primary
+ACH-000016,SLR21_KIDNEY,SLR 21,PT-JnARLB,Kidney,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000044,MDAMB134VI_BREAST,MDA-MB-134-VI,PT-HMBfbj,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000046,ACHN_KIDNEY,ACHN,PT-zV8Sol,Kidney,True,True,True,True,True,Included_N96_Primary
+ACH-000049,HEKTE_KIDNEY,HEK TE,PT-qWYYgr,Kidney,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000062,RERFLCMS_LUNG,RERF-LC-MS,PT-Rt0hf4,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000065,OCIAML5_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,OCI-AML5,PT-EsXLcC,Myeloid,True,True,True,True,True,Included_N96_Primary
+ACH-000066,HCC4006_LUNG,HCC4006,PT-QxlnnP,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000109,NCIH3255_LUNG,NCI-H3255,PT-Zwpb82,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000110,NCCSTCK140_STOMACH,NCC-StC-K140,PT-5JFPe5,Esophagus/Stomach,True,True,True,True,True,Included_N96_Primary
+ACH-000117,EFM192A_BREAST,EFM-192A,PT-qkpbqp,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000121,NCIH2405_LUNG,NCI-H2405,PT-5S5Gmg,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000140,PFEIFFER_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,Pfeiffer,PT-IBKRSU,Lymphoid,True,True,True,True,True,Included_N96_Primary
+ACH-000157,A4FUK_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,A4/Fuk,PT-jcPkpq,Lymphoid,True,True,True,True,True,Included_N96_Primary
+ACH-000170,PRECLH_PROSTATE,PrEC LH,PT-fkfBUv,Prostate,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000177,NCIH660_PROSTATE,NCI-H660,PT-Noh10Y,Prostate,True,True,True,True,True,Included_N96_Primary
+ACH-000196,HCC1599_BREAST,HCC1599,PT-ZerhVq,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000201,A204_SOFT_TISSUE,A-204,PT-EY60tR,Kidney,True,True,True,True,True,Included_N96_Primary
+ACH-000236,SW1417_LARGE_INTESTINE,SW1417,PT-DDlBLT,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-000283,A1207_CENTRAL_NERVOUS_SYSTEM,A1207,PT-jCV3Db,CNS/Brain,True,True,True,True,True,Included_N96_Primary
+ACH-000299,HNT34_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,HNT-34,PT-OEqvYu,Myeloid,True,True,True,True,True,Included_N96_Primary
+ACH-000300,SLR25_KIDNEY,SLR 25,PT-QvcrZr,Kidney,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000301,LAMA84_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,LAMA-84,PT-qTtBxS,Myeloid,True,True,True,True,True,Included_N96_Primary
+ACH-000327,NCIH1395_LUNG,NCI-H1395,PT-oKf5lW,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000328,LN215_CENTRAL_NERVOUS_SYSTEM,LN-215,PT-EuirKR,CNS/Brain,True,True,True,True,True,Included_N96_Primary
+ACH-000347,QGP1_PANCREAS,QGP-1,PT-J6GNwJ,Pancreas,True,True,True,True,True,Included_N96_Primary
+ACH-000349,HCC1500_BREAST,HCC1500,PT-nuy7MI,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000351,MKN1_STOMACH,MKN1,PT-jfdGU1,Esophagus/Stomach,True,True,True,True,True,Included_N96_Primary
+ACH-000353,TE15_OESOPHAGUS,TE-15,PT-h9Imcs,Esophagus/Stomach,True,True,True,True,True,Included_N96_Primary
+ACH-000360,NCIH508_LARGE_INTESTINE,NCI-H508,PT-M0lnCb,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-000369,MOLM16_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,MOLM-16,PT-sUmz7V,Myeloid,True,True,True,True,True,Included_N96_Primary
+ACH-000380,KMS12BM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,KMS-12-BM,PT-n47XwC,Lymphoid,True,True,True,True,True,Included_N96_Primary
+ACH-000384,SW780_URINARY_TRACT,SW 780,PT-9PFG4H,Bladder/Urinary Tract,True,True,True,True,True,Included_N96_Primary
+ACH-000392,CALU3_LUNG,Calu-3,PT-v3MIz8,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000400,SKCO1_LARGE_INTESTINE,SK-CO-1,PT-cPXTdY,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-000409,OVSAHO_OVARY,OVSAHO,PT-eYKUfI,Ovary/Fallopian Tube,True,False,True,True,True,Missing non-null FDPS score in D2_combined_gene_dep_scores.csv (1 model)
+ACH-000418,SW1353_BONE,SW 1353,PT-4X60vq,Bone,True,True,True,True,True,Included_N96_Primary
+ACH-000419,KMS28BM_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,KMS-28BM,PT-01q6LP,Lymphoid,True,True,True,True,True,Included_N96_Primary
+ACH-000423,SKMEL3_SKIN,SK-MEL-3,PT-TEoeSm,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000429,A704_KIDNEY,A-704,PT-hu5eOQ,Kidney,True,True,True,True,True,Included_N96_Primary
+ACH-000447,NCIH2228_LUNG,NCI-H2228,PT-QmAMEj,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000457,CAL54_KIDNEY,CAL-54,PT-lO2Jn8,Kidney,True,True,True,True,True,Included_N96_Primary
+ACH-000494,OELE_OVARY,OELE,PT-dZGXnc,Ovary/Fallopian Tube,True,True,True,True,True,Included_N96_Primary
+ACH-000506,NCIH146_LUNG,NCI-H146,PT-VTukYY,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000508,CORL88_LUNG,COR-L88,PT-YUXlCn,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000530,DMS114_LUNG,DMS 114,PT-Dxq8HG,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000534,WSUDLCL2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,WSU-DLCL2,PT-kwERT7,Lymphoid,True,True,True,True,True,Included_N96_Primary
+ACH-000536,BT20_BREAST,BT-20,PT-jtQBfm,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000538,HUTU80_SMALL_INTESTINE,HUTU80,PT-AXbbCE,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-000553,SQ1_LUNG,Sq-1,PT-yEcMkf,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000555,A498_KIDNEY,A-498,PT-n8dkSy,Kidney,True,True,True,True,True,Included_N96_Primary
+ACH-000560,ECC10_STOMACH,ECC10,PT-mjQUio,Esophagus/Stomach,True,True,True,True,True,Included_N96_Primary
+ACH-000568,UACC812_BREAST,UACC-812,PT-4c0rgH,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000572,G361_SKIN,G-361,PT-GdtXdl,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000574,FUOV1_OVARY,FU-OV-1,PT-WpzPv5,Ovary/Fallopian Tube,True,True,True,True,True,Included_N96_Primary
+ACH-000575,HCC364_LUNG,HCC-364,PT-Gfa8CF,Lung,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000582,COLO741_SKIN,COLO 741,PT-l2xN1V,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000600,SLR26_KIDNEY,SLR 26,PT-d0vDzs,Kidney,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000611,SUDHL6_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,SU-DHL-6,PT-zkZBHL,Lymphoid,True,True,True,True,True,Included_N96_Primary
+ACH-000615,SKMEL28_SKIN,SK-MEL-28,PT-xtiBPE,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000617,OVCAR4_OVARY,OVCAR-4,PT-hZYskw,Ovary/Fallopian Tube,True,True,True,True,True,Included_N96_Primary
+ACH-000625,HEP3B217_LIVER,Hep 3B2.1-7,PT-oPfLLk,Liver,True,True,True,True,True,Included_N96_Primary
+ACH-000629,IOMMLEE_CENTRAL_NERVOUS_SYSTEM,IOMM-Lee,PT-Aw6i69,CNS/Brain,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000643,HDQP1_BREAST,HDQ-P1,PT-wBDiHn,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000644,COLO829_SKIN,COLO 829,PT-w6ABKA,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000670,SBC5_LUNG,SBC-5,PT-CGv0xl,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000678,MKN7_STOMACH,MKN7,PT-YUTQOS,Esophagus/Stomach,True,True,True,True,True,Included_N96_Primary
+ACH-000680,SW948_LARGE_INTESTINE,SW948,PT-R9aZKI,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-000690,HCC2814_LUNG,HCC-2814,PT-TTn4cT,Lung,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000710,NCIH854_LUNG,NCI-H854,PT-brxGNT,Bowel,True,True,True,False,False,Model absent from OmicsCNGene.csv / FDPS_CN missing (9 models)
+ACH-000712,HCC1833_LUNG,HCC-1833,PT-0H6Zc0,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000726,TE14_OESOPHAGUS,TE-14,PT-t6LEYh,Esophagus/Stomach,True,True,True,True,True,Included_N96_Primary
+ACH-000728,KASUMI2_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,KASUMI-2,PT-pKQIGg,Lymphoid,True,True,True,True,True,Included_N96_Primary
+ACH-000730,SKMEL5_SKIN,SK-MEL-5,PT-2vBUWf,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000733,NCIH1838_LUNG,NCI-H1838,PT-eGglPA,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000744,NCIH1623_LUNG,NCI-H1623,PT-9tlxuS,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000750,LOXIMVI_SKIN,LOX IMVI,PT-jI6Xhs,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000752,NCIH196_LUNG,NCI-H196,PT-8aORoW,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000755,HCC2218_BREAST,HCC2218,PT-DxHqyx,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000759,MDAMB175VII_BREAST,MDA-MB-175-VII,PT-maODOx,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000780,NCIH1105_LUNG,NCI-H1105,PT-SCGBeX,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000812,COLO783_SKIN,COLO-783,PT-WHZxXI,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000814,HS939T_SKIN,Hs 939.T,PT-2OcAGh,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000818,BT483_BREAST,BT-483,PT-EQndr2,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000828,ZR7530_BREAST,ZR-75-30,PT-mV0nNw,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000852,NCIH1435_LUNG,NCI-H1435,PT-9wHWAd,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-000857,CAL851_BREAST,CAL-85-1,PT-IcfZvW,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000883,SW1783_CENTRAL_NERVOUS_SYSTEM,SW 1783,PT-u7Vp6O,CNS/Brain,True,True,True,True,True,Included_N96_Primary
+ACH-000895,CL34_LARGE_INTESTINE,CL-34,PT-LoHukX,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-000902,CAL148_BREAST,CAL-148,PT-vbLgiZ,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000909,JHUEM2_ENDOMETRIUM,JHUEM-2,PT-4c7WBs,Uterus,True,True,True,True,True,Included_N96_Primary
+ACH-000927,BT474_BREAST,BT-474,PT-Az6j9u,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000930,HCC1569_BREAST,HCC1569,PT-AHaEgg,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-000940,AN3CA_ENDOMETRIUM,AN3 CA,PT-P1Vdpe,Uterus,True,True,True,True,True,Included_N96_Primary
+ACH-000952,MDAPCA2B_PROSTATE,MDA PCa 2b,PT-4e8Oiw,Prostate,True,True,True,True,True,Included_N96_Primary
+ACH-000955,SNU407_LARGE_INTESTINE,SNU-407,PT-lgLAoF,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-000967,SNUC2A_LARGE_INTESTINE,SNU-C2A,PT-GfrL06,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-000981,DND41_HAEMATOPOIETIC_AND_LYMPHOID_TISSUE,DND-41,PT-zhUnhJ,Lymphoid,True,True,True,True,True,Included_N96_Primary
+ACH-000987,MEWO_SKIN,MeWo,PT-1PBPXD,Skin,True,True,True,True,True,Included_N96_Primary
+ACH-000998,CW2_LARGE_INTESTINE,CW-2,PT-A55gCd,Bowel,True,True,True,True,True,Included_N96_Primary
+ACH-001086,HELA_CERVIX,HeLa,PT-c34xau,Cervix,True,True,True,True,True,Included_N96_Primary
+ACH-001113,LC1SQSF_LUNG,LC-1/sq-SF,PT-ZglKg6,Lung,True,True,True,True,True,Included_N96_Primary
+ACH-001201,SUMB002_CENTRAL_NERVOUS_SYSTEM,SU-MB-002,PT-ONhJf5,CNS/Brain,True,True,True,True,True,Included_N96_Primary
+ACH-001395,SUM44PE_BREAST,SUM-44PE,PT-VCE3zi,Breast,True,True,True,True,True,Included_N96_Primary
+ACH-001441,921_UVEA,92-1,PT-jIJ6sz,Eye,True,True,True,True,True,Included_N96_Primary
+ACH-002017,OMM1_UVEA,Omm1,PT-aDprgI,Eye,True,True,True,True,True,Included_N96_Primary

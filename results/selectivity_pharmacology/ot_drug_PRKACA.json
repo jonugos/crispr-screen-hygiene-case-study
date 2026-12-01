@@ -1,0 +1,213 @@
+{
+  "target": {
+    "id": "ENSG00000072062",
+    "approvedSymbol": "PRKACA",
+    "tractability": [
+      {
+        "modality": "SM",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Phase 1 Clinical",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "Structure with Ligand",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "High-Quality Ligand",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "High-Quality Pocket",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "Med-Quality Pocket",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Druggable Family",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt loc high conf",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "GO CC high conf",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt loc med conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt SigP or TMHMM",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "GO CC med conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Human Protein Atlas loc",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Literature",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "UniProt Ubiquitination",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Database Ubiquitination",
+        "value": true
+      },
+      {
+        "modality": "PR",
+        "label": "Half-life Data",
+        "value": true
+      },
+      {
+        "modality": "PR",
+        "label": "Small Molecule Binder",
+        "value": true
+      },
+      {
+        "modality": "OC",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "OC",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "OC",
+        "label": "Phase 1 Clinical",
+        "value": false
+      }
+    ],
+    "safetyLiabilities": [
+      {
+        "event": "regulation of catalytic activity",
+        "eventId": null,
+        "biosamples": [
+          {
+            "cellFormat": "cell-free",
+            "cellLabel": null,
+            "tissueLabel": null
+          }
+        ],
+        "effects": [],
+        "studies": [
+          {
+            "name": "NVS_ENZ_hPKA",
+            "type": "biochemical",
+            "description": "NVS_ENZ_hPKA, is one of one assay component(s) measured or calculated from the NVS_ENZ_hPKA assay. It is designed to make measurements of enzyme activity, a form of enzyme reporter, as detected with fluorescence intensity signals by Fluorescence and electrophoretic mobility shift technology."
+          }
+        ],
+        "datasource": "ToxCast"
+      },
+      {
+        "event": "cardiac arrhythmia",
+        "eventId": "EFO_0004269",
+        "biosamples": [
+          {
+            "cellFormat": null,
+            "cellLabel": null,
+            "tissueLabel": "cardiovascular system"
+          }
+        ],
+        "effects": [],
+        "studies": [
+          {
+            "name": null,
+            "type": "cell-based",
+            "description": "Listed among thirty kinases critical for cardiomyocyte function based on the following criteria: (1) pharmacological inhibition correlated with cardiomyocyte beat changes, (2) expression in both human-induced pluripotent stemcell-derived cardiomyocytes and adult heart tissue, and (3) effects on cardiomyocyte beating following single gene knockdown."
+          }
+        ],
+        "datasource": "Lamore et al. (2017)"
+      }
+    ],
+    "geneticConstraint": [
+      {
+        "constraintType": "syn",
+        "exp": 178.5500030517578,
+        "obs": 160,
+        "score": 0.8281599879264832,
+        "oe": 0.8961300253868103
+      },
+      {
+        "constraintType": "mis",
+        "exp": 458.57000732421875,
+        "obs": 238,
+        "score": 4.392899990081787,
+        "oe": 0.5189999938011169
+      },
+      {
+        "constraintType": "lof",
+        "exp": 45.76599884033203,
+        "obs": 9,
+        "score": 0.9999899864196777,
+        "oe": 0.19664999842643738
+      }
+    ]
+  }
+}

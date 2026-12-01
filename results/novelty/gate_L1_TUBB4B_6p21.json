@@ -1,0 +1,3740 @@
+{
+  "hitCount": 399,
+  "nextCursorMark": "AoIIQGhxmyg1MTc0Mjk5OA==",
+  "results": [
+    {
+      "id": "42091926",
+      "source": "MED",
+      "pmid": "42091926",
+      "pmcid": "PMC13351064",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13351064"
+        ]
+      },
+      "doi": "10.1038/s41525-026-00576-x",
+      "title": "Bridging the gap: an emerging link between tubulinopathies and ciliopathies.",
+      "authorString": "Steiman S, Omer S, Pastore S, Ivakine EA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Steiman S",
+            "lastName": "Steiman",
+            "firstName": "Sydney",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Physiology, University of Toronto, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Omer S",
+            "lastName": "Omer",
+            "firstName": "Safia",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Molecular and Cellular Biology, University of Guelph, Guelph, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pastore S",
+            "lastName": "Pastore",
+            "firstName": "Stephen",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ivakine EA",
+            "lastName": "Ivakine",
+            "firstName": "Evgueni A",
+            "initials": "EA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada. zhenya.ivakine@sickkids.ca."
+                },
+                {
+                  "affiliation": "Department of Physiology, University of Toronto, Toronto, ON, Canada. zhenya.ivakine@sickkids.ca."
+                },
+                {
+                  "affiliation": "Department of Molecular Genetics, University of Toronto, Toronto, ON, Canada. zhenya.ivakine@sickkids.ca."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "11",
+        "journalIssueId": 4229382,
+        "dateOfPublication": "2026 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "NPJ Genom Med",
+          "title": "NPJ genomic medicine",
+          "essn": "2056-7944",
+          "issn": "2056-7944",
+          "nlmid": "101685193",
+          "isoabbreviation": "NPJ Genom Med"
+        },
+        "printPublicationDate": "2026-05-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "40",
+      "abstractText": "Genetic neurodevelopmental disorders arise from variants in genes critical for brain development, including those causing ciliopathies and tubulinopathies. Both disorders are linked to brain malformations, intellectual disability, and motor impairments. Since cilia rely on microtubules for ciliogenesis, axoneme formation, and intraflagellar transport, defects in tubulin genes can directly disrupt ciliary function. This review highlights emerging evidence connecting these two disease groups and reveals how tubulin variants impact ciliopathy mechanisms.",
+      "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "CIHR-REDI",
+            "orderIn": 0
+          },
+          {
+            "agency": "Nicol Family Foundation",
+            "orderIn": 0
+          },
+          {
+            "agency": "Restracomp Fellowship",
+            "orderIn": 0
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41525-026-00576-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13351064"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13351064?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-10",
+      "dateOfCreation": "2026-05-06",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-05-06",
+      "firstPublicationDate": "2026-05-06",
+      "firstIndexDate": "2026-05-13",
+      "fullTextReceivedDate": "2026-09-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39890639",
+      "source": "MED",
+      "pmid": "39890639",
+      "pmcid": "PMC11785624",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11785624"
+        ]
+      },
+      "doi": "10.1007/s00011-025-01996-8",
+      "title": "A window into intracellular events in myositis through subcellular proteomics.",
+      "authorString": "Peterson JM, Leclair V, Oyebode OE, Herzallah DM, Nestor-Kalinoski AL, Morais J, Zahedi RP, Alamr M, Di Battista JA, Hudson M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Peterson JM",
+            "lastName": "Peterson",
+            "firstName": "Jennifer M",
+            "initials": "JM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-4596-0924"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Exercise and Rehabilitative Sciences, The University of Toledo, 2801 W. Bancroft St., MS 119, Toledo, OH, 43606, USA. jennifer.peterson@utoledo.edu."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Leclair V",
+            "lastName": "Leclair",
+            "firstName": "Val\u00e9rie",
+            "initials": "V",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Rheumatology, Department of Medicine, McGill University, Montreal, QC, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Oyebode OE",
+            "lastName": "Oyebode",
+            "firstName": "Olumide E",
+            "initials": "OE",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0006-8158-7641"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Exercise and Rehabilitative Sciences, The University of Toledo, 2801 W. Bancroft St., MS 119, Toledo, OH, 43606, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Herzallah DM",
+            "lastName": "Herzallah",
+            "firstName": "Dema M",
+            "initials": "DM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Exercise and Rehabilitative Sciences, The University of Toledo, 2801 W. Bancroft St., MS 119, Toledo, OH, 43606, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nestor-Kalinoski AL",
+            "lastName": "Nestor-Kalinoski",
+            "firstName": "Andrea L",
+            "initials": "AL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, Advanced Microscopy and Imaging Center, University of Toledo, Toledo, OH, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Morais J",
+            "lastName": "Morais",
+            "firstName": "Jose",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Geriatric Medicine and Research Institute, McGill University Health Centre, Montreal, QC, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zahedi RP",
+            "lastName": "Zahedi",
+            "firstName": "Ren\u00e9 P",
+            "initials": "RP",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Segal Cancer Proteomics Centre, Lady Davis Institute for Medical Research, Montreal, QC, Canada."
+                },
+                {
+                  "affiliation": "Manitoba Centre for Proteomics and Systems Biology, University of Manitoba, Winnipeg, MB, Canada."
+                },
+                {
+                  "affiliation": "Department of Internal Medicine, University of Manitoba, Winnipeg, MB, Canada."
+                },
+                {
+                  "affiliation": "Department of Biochemistry and Medical Genetics, University of Manitoba, Winnipeg, MB, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Alamr M",
+            "lastName": "Alamr",
+            "firstName": "Mazen",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology and Neurosurgery, McGill University, Montreal, QC, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Di Battista JA",
+            "lastName": "Di Battista",
+            "firstName": "John A",
+            "initials": "JA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine and Experimental Medicine, McGill University Health Centre Research Institute, Montreal, QC, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hudson M",
+            "lastName": "Hudson",
+            "firstName": "Marie",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Rheumatology, Department of Medicine, McGill University, Montreal, QC, Canada. marie.hudson@mcgill.ca."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-4596-0924"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0006-8158-7641"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "74",
+        "journalIssueId": 3882263,
+        "dateOfPublication": "2025 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Inflamm Res",
+          "title": "Inflammation research : official journal of the European Histamine Research Society ... [et al.]",
+          "essn": "1420-908X",
+          "issn": "1023-3830",
+          "nlmid": "9508160",
+          "isoabbreviation": "Inflamm Res"
+        },
+        "printPublicationDate": "2025-01-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "31",
+      "abstractText": "<h4>Objective and design</h4>Idiopathic inflammatory myopathies (IIM) are a heterogeneous group of inflammatory muscle disorders of unknown etiology. It is postulated that mitochondrial dysfunction and protein aggregation in skeletal muscle contribute to myofiber degeneration. However, molecular pathways that lead to protein aggregation in skeletal muscle are not well defined.<h4>Subjects</h4>Here we have isolated membrane-bound organelles (e.g., nuclei, mitochondria, sarcoplasmic/endoplasmic reticulum, Golgi apparatus, and plasma membrane) from muscle biopsies of normal (n\u2009=\u20093) and muscle disease patients (n\u2009=\u200911). Of the myopathy group, 10 patients displayed mitochondrial abnormalities (IIM (n\u2009=\u20099); mitochondrial myopathy (n\u2009=\u20091)), and one IIM patient did not show mitochondrial abnormalities (polymyositis).<h4>Methods</h4>Global proteomic analysis was performed using an Orbitrap Fusion mass spectrometer. Upon unsupervised clustering, normal and mitochondrial myopathy muscle samples clustered separately from IIM samples.<h4>Results</h4>We have confirmed previously known protein alterations in IIM and identified several new ones. For example, we found differential expression of (i) nuclear proteins that control cell division, transcription, RNA regulation, and stability, (ii) ER and Golgi proteins involved in protein folding, degradation, and protein trafficking in the cytosol, and (iii) mitochondrial proteins involved in energy production/metabolism and alterations in cytoskeletal and contractile machinery of the muscle.<h4>Conclusions</h4>Our data demonstrates that molecular alterations are not limited to protein aggregations in the cytosol (inclusions) and occur in nuclear, mitochondrial, and membrane compartments of IIM skeletal muscle.",
+      "affiliation": "Department of Exercise and Rehabilitative Sciences, The University of Toledo, 2801 W. Bancroft St., MS 119, Toledo, OH, 43606, USA. jennifer.peterson@utoledo.edu.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Myositis Canada",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Muscle, Skeletal",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Myositis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteomics"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Human",
+          "Proteomics",
+          "Muscle",
+          "Biopsy",
+          "Myositis"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s00011-025-01996-8"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11785624"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11785624?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR904779",
+            "type": "Preprint in",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 3,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "hpa",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-05-04",
+      "dateOfCreation": "2025-01-31",
+      "dateOfRevision": "2025-12-31",
+      "electronicPublicationDate": "2025-01-31",
+      "firstPublicationDate": "2025-01-31",
+      "firstIndexDate": "2025-02-03",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42286733",
+      "source": "MED",
+      "pmid": "42286733",
+      "pmcid": "PMC13263248",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13263248"
+        ]
+      },
+      "doi": "10.1111/jcmm.71244",
+      "title": "Exploring the Potential of Calebin-A in Targeting Obesity-Related Genes and Pathways.",
+      "authorString": "Mahmoudi A, Saeedi-Boroujeni A, Karav S, Kesharwani P, Sahebkar A.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mahmoudi A",
+            "lastName": "Mahmoudi",
+            "firstName": "Ali",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1864-4766"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Basic Medical Sciences, Faculty of Medicine, Abadan University of Medical Sciences, Abadan, Iran."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Saeedi-Boroujeni A",
+            "lastName": "Saeedi-Boroujeni",
+            "firstName": "Ali",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Basic Medical Sciences, Faculty of Medicine, Abadan University of Medical Sciences, Abadan, Iran."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Karav S",
+            "lastName": "Karav",
+            "firstName": "Sercan",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Molecular Biology and Genetics, Canakkale Onsekiz Mart University, Canakkale, Turkey."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kesharwani P",
+            "lastName": "Kesharwani",
+            "firstName": "Prashant",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0890-769X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Next-Generation Translational Nanomedicine Laboratory, Department of Pharmaceutical Sciences, Dr. Harisingh Gour Vishwavidyalaya, Sagar, Madhya Pradesh, India."
+                },
+                {
+                  "affiliation": "University Institute of Pharma Sciences, Chandigarh University, Mohali, Punjab, India."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sahebkar A",
+            "lastName": "Sahebkar",
+            "firstName": "Amirhossein",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8656-1444"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Biotechnology Research Center, Pharmaceutical Technology Institute, Mashhad University of Medical Sciences, Mashhad, Iran."
+                },
+                {
+                  "affiliation": "Centre for Research Impact and Outcome, Chitkara College of Pharmacy, Chitkara University, Rajpura, Punjab, India."
+                },
+                {
+                  "affiliation": "Center for Innovation and Inclusive Research, Sharda University, Greater Noida, Uttar Pradesh, India."
+                },
+                {
+                  "affiliation": "Applied Biomedical Research Center, Basic Sciences Research Institute, Mashhad University of Medical Sciences, Mashhad, Iran."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0890-769X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1864-4766"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8656-1444"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "30",
+        "journalIssueId": 4202808,
+        "dateOfPublication": "2026 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "J Cell Mol Med",
+          "title": "Journal of cellular and molecular medicine",
+          "essn": "1582-4934",
+          "issn": "1582-1838",
+          "nlmid": "101083777",
+          "isoabbreviation": "J Cell Mol Med"
+        },
+        "printPublicationDate": "2026-06-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "e71244",
+      "abstractText": "Obesity is a global health crisis affecting millions, associated with metabolic disorders such as type 2 diabetes and cardiovascular disease. Calebin-A, a bioactive compound derived from Curcuma species, has shown promise in managing obesity and its complications. This study utilized bioinformatics tools to explore the molecular mechanisms of Calebin-A in obesity. Transcriptomic data from obese and normal omental adipose tissue (GSE286454) were analysed, identifying 317 differentially expressed genes (DEGs). Functional enrichment analysis indicated a notable engagement of lysosomal activity, immune response, cell migration, axon guidance and apoptosis pathways. A STRING-based protein-protein interaction network revealed nine hub genes through a composite centrality score. Among these, CTSB, CTSZ, CTSA, GRN and TUBB exhibited upregulation and were prioritized for subsequent analysis. External validation (GSE59034; 16 obese vs. 16 controls) corroborated the consistent upregulation of CTSB, CTSZ, GRN and CTSA. Target prediction analysis identified 443 potential targets for Calebin-A, with pathway-level overlap suggesting a convergence on immune, lysosomal and cytoskeletal processes. Molecular docking studies indicated favourable binding affinities (-5.2 to -7.1\u2009kcal/mol), with CTSZ demonstrating the most robust interaction. A 100\u2009ns molecular dynamics simulation validated structural stability and indicated favourable binding free energy (MM-PBSA \u0394G\u2009\u2248\u2009-110\u2009kJ/mol). Results suggest that Calebin-A targets genes and proteins involved in energy balance and inflammation, offering insights into its anti-obesity potential. These findings provide a foundation for experimental validation and therapeutic development.",
+      "affiliation": "Department of Basic Medical Sciences, Faculty of Medicine, Abadan University of Medical Sciences, Abadan, Iran.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Abadan University of Medical Sciences",
+            "grantId": "2312",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Obesity",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Profiling"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Computational Biology",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Signal Transduction",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Gene Expression Regulation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Regulatory Networks"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Transcriptome"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Interaction Maps",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Molecular Docking Simulation"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Obesity",
+          "Bioinformatics",
+          "Molecular docking",
+          "Gene Expression",
+          "Pathway analysis",
+          "Calebin\u2010a"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1111/jcmm.71244"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13263248"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13263248?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "refsnp",
+          "go",
+          "uniprot",
+          "pdb",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-06-13",
+      "dateOfCreation": "2026-06-13",
+      "dateOfRevision": "2026-08-13",
+      "firstPublicationDate": "2026-06-01",
+      "firstIndexDate": "2026-06-13",
+      "fullTextReceivedDate": "2026-06-24",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41930558",
+      "source": "MED",
+      "pmid": "41930558",
+      "pmcid": "PMC13085978",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13085978"
+        ]
+      },
+      "doi": "10.3892/ijmm.2026.5822",
+      "title": "Astragaloside IV targets TUBB4B to inhibit proliferation and promote apoptosis of pituitary tumor cells via the STMN1/ERK pathway.",
+      "authorString": "Li J, Qu Y, Zhang W, Yang Z, Zeng Y, Xu J, Xie K, Liu Q.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Li J",
+            "lastName": "Li",
+            "firstName": "Jiale",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The First Affiliated Hospital of Shihezi University, Shihezi University, Shihezi, Xinjiang 832008, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Qu Y",
+            "lastName": "Qu",
+            "firstName": "Yufei",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The First Affiliated Hospital of Shihezi University, Shihezi University, Shihezi, Xinjiang 832008, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang W",
+            "lastName": "Zhang",
+            "firstName": "Wenge",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The First Affiliated Hospital of Shihezi University, Shihezi University, Shihezi, Xinjiang 832008, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang Z",
+            "lastName": "Yang",
+            "firstName": "Zexu",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "National Health Commission Key Laboratory of Prevention and Treatment of Central Asia High Incidence Diseases (Co\u2011construction), Shihezi University, Shihezi, Xinjiang 832008, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zeng Y",
+            "lastName": "Zeng",
+            "firstName": "Yangdong",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The First Affiliated Hospital of Shihezi University, Shihezi University, Shihezi, Xinjiang 832008, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu J",
+            "lastName": "Xu",
+            "firstName": "Jisheng",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The First Affiliated Hospital of Shihezi University, Shihezi University, Shihezi, Xinjiang 832008, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xie K",
+            "lastName": "Xie",
+            "firstName": "Kuncen",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The First Affiliated Hospital of Shihezi University, Shihezi University, Shihezi, Xinjiang 832008, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu Q",
+            "lastName": "Liu",
+            "firstName": "Qi",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The First Affiliated Hospital of Shihezi University, Shihezi University, Shihezi, Xinjiang 832008, P.R. China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "6",
+        "volume": "57",
+        "journalIssueId": 4163317,
+        "dateOfPublication": "2026 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Int J Mol Med",
+          "title": "International journal of molecular medicine",
+          "essn": "1791-244X",
+          "issn": "1107-3756",
+          "nlmid": "9810955",
+          "isoabbreviation": "Int J Mol Med"
+        },
+        "printPublicationDate": "2026-06-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "151",
+      "abstractText": "Pituitary tumors, as common intracranial neoplasms, present challenges in clinical management because of high postoperative recurrence rate, drug resistance and pronounced side effects. Astragaloside IV (AS\u2011IV), the primary active component of the traditional Chinese herb <i>Astragalus membranaceus</i>, has antitumor activity in numerous types of cancer. However, its effects and mechanisms in pituitary tumors remain unclear. The present study aimed to investigate the effects of AS\u2011IV on proliferation and apoptosis of pituitary tumor cells and to elucidate its molecular mechanisms. Cell Counting Kit\u20118 (CCK\u20118), TUNEL, EdU, immunohistochemistry (IHC), and Western blotting, among others, showed that AS\u2011IV significantly suppressed the viability of the rat pituitary tumor cell lines GH3 and MMQ in a concentration\u2011 and time\u2011dependent manner while inducing apoptosis. Tubulin \u03b24B Class IVb (TUBB4B) was highly expressed in pituitary tumor tissue and its overexpression promoted cell proliferation while inhibiting apoptosis. AS\u2011IV bound TUBB4B with high affinity, forming a stable complex. TUBB4B regulation influenced pituitary tumor cell sensitivity to AS\u2011IV, with AS\u2011IV demonstrating enhanced antitumor efficacy in TUBB4B\u2011overexpressing tumors. TUBB4B activated the ERK/MAPK signaling pathway by upregulating Stathmin 1 (STMN1) expression, which promoted G1/S phase transition. The ERK\u2011specific inhibitor U0126 reversed this pro-proliferative effect. To the best of our knowledge, the present study is the first to reveal that AS\u2011IV inhibits pituitary tumor proliferation and promotes apoptosis by targeting TUBB4B to regulate the STMN1\u2011ERK signaling axis, providing a novel theoretical basis and potential strategies for traditional Chinese medicine treatment and molecular targeted research on pituitary tumors.",
+      "affiliation": "Department of Neurosurgery, The First Affiliated Hospital of Shihezi University, Shihezi University, Shihezi, Xinjiang 832008, P.R. China.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Rats"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Pituitary Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DT",
+                  "qualifierName": "drug therapy"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Triterpenes",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Tubulin",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Saponins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PD",
+                  "qualifierName": "pharmacology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Apoptosis",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Proliferation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "MAP Kinase Signaling System",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DE",
+                  "qualifierName": "drug effects"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Stathmin",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Apoptosis",
+          "Astragaloside IV",
+          "Pituitary tumor",
+          "Erk Pathway",
+          "Stmn1",
+          "Tubb4b"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "stathmin",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Saponins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Tubulin",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Triterpenes",
+            "registryNumber": "0"
+          },
+          {
+            "name": "astragaloside A",
+            "registryNumber": "3A592W8XKE"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3892/ijmm.2026.5822"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13085978"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13085978?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "gen",
+          "refseq",
+          "uniprot",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-14",
+      "dateOfCreation": "2026-04-03",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-04-03",
+      "firstPublicationDate": "2026-04-03",
+      "firstIndexDate": "2026-04-03",
+      "fullTextReceivedDate": "2026-04-20",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42378051",
+      "source": "MED",
+      "pmid": "42378051",
+      "pmcid": "PMC13459540",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13459540"
+        ]
+      },
+      "doi": "10.1021/acs.jproteome.6c00172",
+      "title": "Proteomic Profiling of Extracellular Vesicle-Enriched Plasma Using Mag-Net for Biomarker Discovery in Pancreatic Ductal Adenocarcinoma.",
+      "authorString": "Buthelezi S, Elebo N, Naicker P, Mokoena R, Dubazana S, Govender I, Mamputha S, Ellero A, Stoychev S, Mazibuko J, Ojo D, Candy G, Devar J, Cacciatore S, Omoshoro-Jones J, Nweke EE.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Buthelezi S",
+            "lastName": "Buthelezi",
+            "firstName": "Sindisiwe",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6745-6155"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Future Production: Chemicals Cluster, Council for Scientific and Industrial Research, Pretoria0001, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Elebo N",
+            "lastName": "Elebo",
+            "firstName": "Nnenna",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, Faculty of Health Sciences, University of Witwatersrand, Johannesburg2193, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Naicker P",
+            "lastName": "Naicker",
+            "firstName": "Previn",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "ReSyn Biosciences , Gauteng1610, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mokoena R",
+            "lastName": "Mokoena",
+            "firstName": "Rethabile",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Future Production: Chemicals Cluster, Council for Scientific and Industrial Research, Pretoria0001, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dubazana S",
+            "lastName": "Dubazana",
+            "firstName": "Sinegugu",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, Faculty of Health Sciences, University of Witwatersrand, Johannesburg2193, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Govender I",
+            "lastName": "Govender",
+            "firstName": "Ireshyn",
+            "initials": "I",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Future Production: Chemicals Cluster, Council for Scientific and Industrial Research, Pretoria0001, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mamputha S",
+            "lastName": "Mamputha",
+            "firstName": "Sipho",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0004-4941-4674"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Future Production: Chemicals Cluster, Council for Scientific and Industrial Research, Pretoria0001, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ellero A",
+            "lastName": "Ellero",
+            "firstName": "Andrea",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9277-8965"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmacology, Faculty of Health Sciences, University of Pretoria, Pretoria0007, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Stoychev S",
+            "lastName": "Stoychev",
+            "firstName": "Stoyan",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Evosep Biosystems , Billedsk\u00e6rervej 15, Odense5230, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mazibuko J",
+            "lastName": "Mazibuko",
+            "firstName": "Jeanet",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, Faculty of Health Sciences, University of Witwatersrand, Johannesburg2193, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ojo D",
+            "lastName": "Ojo",
+            "firstName": "Dupe",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "ReSyn Biosciences , Gauteng1610, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Candy G",
+            "lastName": "Candy",
+            "firstName": "Geoffrey",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, Faculty of Health Sciences, University of Witwatersrand, Johannesburg2193, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Devar J",
+            "lastName": "Devar",
+            "firstName": "John",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, Faculty of Health Sciences, University of Witwatersrand, Johannesburg2193, South Africa."
+                },
+                {
+                  "affiliation": "Hepatopancreatobiliary Unit, Department of Surgery, Chris Hani-Baragwanath Academic Hospital, Soweto, Johannesburg, 1860, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cacciatore S",
+            "lastName": "Cacciatore",
+            "firstName": "Stefano",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Integrative Biomedical Sciences, Faculty of Health Sciences, University of Cape Town, Cape Town7701, South Africa."
+                },
+                {
+                  "affiliation": "Bioinformatics Unit, International Centre for Genetic Engineering and Biotechnology, Observatory, Cape Town7925, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Omoshoro-Jones J",
+            "lastName": "Omoshoro-Jones",
+            "firstName": "Jones",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, Faculty of Health Sciences, University of Witwatersrand, Johannesburg2193, South Africa."
+                },
+                {
+                  "affiliation": "Hepatopancreatobiliary Unit, Department of Surgery, Chris Hani-Baragwanath Academic Hospital, Soweto, Johannesburg, 1860, South Africa."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nweke EE",
+            "lastName": "Nweke",
+            "firstName": "Ekene Emmanuel",
+            "initials": "EE",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Surgery, Faculty of Health Sciences, University of Witwatersrand, Johannesburg2193, South Africa."
+                },
+                {
+                  "affiliation": "Department of Life and Consumer Sciences, College of Agriculture and Environmental Sciences, University of South Africa, Roodepoort, Florida1709, South Africa."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6745-6155"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9277-8965"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0004-4941-4674"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "8",
+        "volume": "25",
+        "journalIssueId": 4240444,
+        "dateOfPublication": "2026 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "J Proteome Res",
+          "title": "Journal of proteome research",
+          "essn": "1535-3907",
+          "issn": "1535-3893",
+          "nlmid": "101128775",
+          "isoabbreviation": "J Proteome Res"
+        },
+        "printPublicationDate": "2026-08-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "4120-4131",
+      "abstractText": "Pancreatic ductal adenocarcinoma (PDAC) is a highly aggressive cancer and was ranked among the top seven leading causes of cancer-related deaths in South Africa in 2020. Highlighting the urgent need for ongoing research to identify reliable biomarkers to improve clinical outcomes. This study compared the plasma proteomes of patients with PDAC, those with benign biliary pathologies (BBP), and healthy controls (HC). We used Mag-Net, a magnetic-bead-based method that enriches membrane-bound vesicles. Comparative analyses identified distinct and overlapping dysregulated proteins between PDAC, BBP, and HC. PDAC showed enrichment for epithelial-mesenchymal transition, complement activation, hypoxia, glycolysis, and extracellular matrix remodeling pathways, consistent with aggressive tumor biology. Proteins including SPP1, THBS2, PTX3, FBLN2, SDC1, CTSS, and VCAN were significantly increased in PDAC, with LRG1 showing the strongest association with disease severity. Proteins, namely GPNMB, H4C1, SAA1, and CCDC47, demonstrated progressive upregulation across disease comparisons, suggesting potential relevance to disease progression. These findings demonstrate that plasma proteomics provides discriminatory molecular insights and supports the development of population-relevant biomarker panels. While several candidate proteins show promise for inclusion in multianalyte panels, further validation in larger cohorts is necessary to establish their diagnostic and translational utility for early detection, risk stratification, and improved differential diagnosis of PDAC.",
+      "affiliation": "Future Production: Chemicals Cluster, Council for Scientific and Industrial Research, Pretoria0001, South Africa.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "South African Agency for Science and Technology Advancement",
+            "grantId": "CSRP240407212642",
+            "orderIn": 0
+          },
+          {
+            "agency": "South African Medical Research Council",
+            "grantId": "NA",
+            "orderIn": 0
+          },
+          {
+            "agency": "University of the Witwatersrand, Johannesburg",
+            "grantId": "NA",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Carcinoma, Pancreatic Ductal",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Pancreatic Neoplasms",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "DI",
+                  "qualifierName": "diagnosis"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Proteome",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Proteomics",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Middle Aged"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Extracellular Vesicles",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Biomarkers, Tumor",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "BL",
+                  "qualifierName": "blood"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Plasma",
+          "Proteomics",
+          "Biomarker",
+          "Extracellular Vesicles",
+          "Pancreatic Ductal Adenocarcinoma (Pdac)",
+          "Mag-net"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Proteome",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Biomarkers, Tumor",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1021/acs.jproteome.6c00172"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13459540"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13459540?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-08-07",
+      "dateOfCreation": "2026-06-30",
+      "dateOfRevision": "2026-08-13",
+      "firstPublicationDate": "2026-08-01",
+      "firstIndexDate": "2026-07-02",
+      "fullTextReceivedDate": "2026-09-09",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41309602",
+      "source": "MED",
+      "pmid": "41309602",
+      "pmcid": "PMC12660950",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12660950"
+        ]
+      },
+      "doi": "10.1038/s41467-025-65634-x",
+      "title": "Mutations in the \u03b2-tubulin TUBB impair ciliogenesis and are associated with ciliopathy-like phenotypes.",
+      "authorString": "Mollica A, Omer S, Forguson G, Steiman S, Evagelou SL, Naumenko S, Walker S, Li LY, Teeling A, Lindsay K, Erwood S, Visuvanathan S, Vig A, Vernon RM, Akman B, Smith-Hicks C, Forman-Kay JD, Shroff M, Pai V, Harrison RE, Cohn RD, Ivakine EA.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Mollica A",
+            "lastName": "Mollica",
+            "firstName": "Antonio",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0002-6775-9735"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Biochemistry, University of Toronto, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Omer S",
+            "lastName": "Omer",
+            "firstName": "Safia",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3009-4496"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biological Sciences, University of Toronto Scarborough, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Forguson G",
+            "lastName": "Forguson",
+            "firstName": "Georgiana",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Steiman S",
+            "lastName": "Steiman",
+            "firstName": "Sydney",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Physiology, University of Toronto, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Evagelou SL",
+            "lastName": "Evagelou",
+            "firstName": "Sonia L",
+            "initials": "SL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Naumenko S",
+            "lastName": "Naumenko",
+            "firstName": "Serhiy",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biostatistics, Harvard Chan School of Public Health, Boston, MA, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Walker S",
+            "lastName": "Walker",
+            "firstName": "Susan",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5016-6426"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "The Centre for Applied Genomics, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li LY",
+            "lastName": "Li",
+            "firstName": "Lu Yi",
+            "initials": "LY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0007-6468-9600"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Teeling A",
+            "lastName": "Teeling",
+            "firstName": "Aideen",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lindsay K",
+            "lastName": "Lindsay",
+            "firstName": "Kyle",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Erwood S",
+            "lastName": "Erwood",
+            "firstName": "Steven",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0001-2515-3367"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Molecular Genetics, University of Toronto, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Visuvanathan S",
+            "lastName": "Visuvanathan",
+            "firstName": "Shagana",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vig A",
+            "lastName": "Vig",
+            "firstName": "Anjali",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vernon RM",
+            "lastName": "Vernon",
+            "firstName": "Robert M",
+            "initials": "RM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Molecular Medicine Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Akman B",
+            "lastName": "Akman",
+            "firstName": "Benjamin",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology and Developmental Medicine, Kennedy Krieger Institute, Baltimore, MD, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Smith-Hicks C",
+            "lastName": "Smith-Hicks",
+            "firstName": "Constance",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurology and Developmental Medicine, Kennedy Krieger Institute, Baltimore, MD, USA."
+                },
+                {
+                  "affiliation": "Department of Neurology, Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Forman-Kay JD",
+            "lastName": "Forman-Kay",
+            "firstName": "Julie D",
+            "initials": "JD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8265-972X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry, University of Toronto, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Molecular Medicine Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Shroff M",
+            "lastName": "Shroff",
+            "firstName": "Manohar",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Neuroradiology, Department of Diagnostic and Interventional Radiology, The Hospital for Sick Children, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Medical Imaging, University of Toronto, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pai V",
+            "lastName": "Pai",
+            "firstName": "Vivek",
+            "initials": "V",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Division of Neuroradiology, Department of Diagnostic and Interventional Radiology, The Hospital for Sick Children, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Medical Imaging, University of Toronto, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Harrison RE",
+            "lastName": "Harrison",
+            "firstName": "Rene E",
+            "initials": "RE",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biological Sciences, University of Toronto Scarborough, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cohn RD",
+            "lastName": "Cohn",
+            "firstName": "Ronald D",
+            "initials": "RD",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6775-1496"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Molecular Genetics, University of Toronto, Toronto, ON, Canada."
+                },
+                {
+                  "affiliation": "Department of Pediatrics, The Hospital for Sick Children, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ivakine EA",
+            "lastName": "Ivakine",
+            "firstName": "Evgueni A",
+            "initials": "EA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-2132-4699"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada. zhenya.ivakine@sickkids.ca."
+                },
+                {
+                  "affiliation": "Department of Physiology, University of Toronto, Toronto, ON, Canada. zhenya.ivakine@sickkids.ca."
+                },
+                {
+                  "affiliation": "Department of Molecular Genetics, University of Toronto, Toronto, ON, Canada. zhenya.ivakine@sickkids.ca."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8265-972X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3009-4496"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5016-6426"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6775-1496"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-2132-4699"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0001-2515-3367"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0002-6775-9735"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0007-6468-9600"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "16",
+        "journalIssueId": 4040027,
+        "dateOfPublication": "2025 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Nat Commun",
+          "title": "Nature communications",
+          "essn": "2041-1723",
+          "issn": "2041-1723",
+          "nlmid": "101528555",
+          "isoabbreviation": "Nat Commun"
+        },
+        "printPublicationDate": "2025-11-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "10637",
+      "abstractText": "Tubulinopathies and neurodevelopmental ciliopathies are two groups of genetic disorders that cause structural brain malformations. Tubulinopathies result from mutations in tubulins, the building blocks of microtubules, most of which are dominant. Neurodevelopmental ciliopathies are mostly recessive disorders caused by defects in the primary cilium, an organelle that regulates key signaling pathways during brain development. Although more than 40 genes have been associated with neurodevelopmental ciliopathies, many patients still lack a known genetic cause. Here, we present a de novo heterozygous missense variant (p.G308S) in Tubulin Beta Class I (TUBB) identified in a patient showing features of both ciliopathy and tubulinopathy. While microtubules are essential for primary cilia formation and function, an association between tubulin mutations and neurodevelopmental ciliopathies has not been established. Using patient-derived cells and gene-edited isogenic cell lines, we show that the identified variant impairs the early stages of cilia formation by altering microtubule dynamics and structure. Consistent with this, mice carrying the variant display decreased ciliation in the cerebellum and kidney. Furthermore, we demonstrate that the disease mechanism is not haploinsufficiency and that other patient mutations in TUBB affect cilia formation, putting forward defective ciliogenesis as a contributing pathogenic factor in a subset of tubulinopathy patients.",
+      "affiliation": "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cerebellum",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Cilia",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Microtubules",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Tubulin",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Phenotype"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mutation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mutation, Missense"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Ciliopathies",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Tubulin",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41467-025-65634-x"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12660950"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12660950?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 3,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "omim",
+          "uniprot",
+          "pdb",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-11-27",
+      "dateOfCreation": "2025-11-27",
+      "dateOfRevision": "2025-11-30",
+      "electronicPublicationDate": "2025-11-27",
+      "firstPublicationDate": "2025-11-27",
+      "firstIndexDate": "2025-11-28",
+      "fullTextReceivedDate": "2025-12-23",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40793858",
+      "source": "MED",
+      "pmid": "40793858",
+      "pmcid": "PMC12364008",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12364008"
+        ]
+      },
+      "doi": "10.1167/iovs.66.11.28",
+      "title": "DNA 5-Hydroxymethylcytosine Landscape and Transcriptional Profile Highlight the TUBB4B-Mediated Th17/Th1/Treg Imbalance in Beh\u00e7et's Uveitis.",
+      "authorString": "Zhang W, Zhang P, Pu Y, Chen Z, Su G, Deng Y, Zhang Y, Ji Y, Huang Z, Zhou Q, Luo X, Lai Y, Yang P.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Zhang W",
+            "lastName": "Zhang",
+            "firstName": "Wanyun",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang P",
+            "lastName": "Zhang",
+            "firstName": "Pei",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pu Y",
+            "lastName": "Pu",
+            "firstName": "Yanlin",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen Z",
+            "lastName": "Chen",
+            "firstName": "Zhijun",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ophthalmology, Bishan Hospital of Chongqing, Bishan hospital of Chongqing medical university, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Su G",
+            "lastName": "Su",
+            "firstName": "Guannan",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Deng Y",
+            "lastName": "Deng",
+            "firstName": "Yang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang Y",
+            "lastName": "Zhang",
+            "firstName": "Yinan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Ophthalmology, The First Affiliated Hospital of Zhengzhou University, Henan Province Eye Hospital, Henan International Joint Research Laboratory for Ocular Immunology and Retinal Injury Repair, Zhengzhou, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ji Y",
+            "lastName": "Ji",
+            "firstName": "Yan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Huang Z",
+            "lastName": "Huang",
+            "firstName": "Ziqian",
+            "initials": "Z",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou Q",
+            "lastName": "Zhou",
+            "firstName": "Qian",
+            "initials": "Q",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Luo X",
+            "lastName": "Luo",
+            "firstName": "Xiang",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lai Y",
+            "lastName": "Lai",
+            "firstName": "Yujie",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Yang P",
+            "lastName": "Yang",
+            "firstName": "Peizeng",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China."
+                },
+                {
+                  "affiliation": "Department of Ophthalmology, The First Affiliated Hospital of Zhengzhou University, Henan Province Eye Hospital, Henan International Joint Research Laboratory for Ocular Immunology and Retinal Injury Repair, Zhengzhou, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0009-0007-7311-3654"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "66",
+        "journalIssueId": 3986338,
+        "dateOfPublication": "2025 Aug",
+        "monthOfPublication": 8,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Invest Ophthalmol Vis Sci",
+          "title": "Investigative ophthalmology & visual science",
+          "essn": "1552-5783",
+          "issn": "0146-0404",
+          "nlmid": "7703701",
+          "isoabbreviation": "Invest Ophthalmol Vis Sci"
+        },
+        "printPublicationDate": "2025-08-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "28",
+      "abstractText": "<h4>Purpose</h4>Beh\u00e7et's uveitis (BU) is an auto-inflammatory disease frequently with a poor prognosis. Here, we performed an integrated analysis of DNA 5-hydroxymethylcytosine (5-hmC) landscape and transcriptomic profiling in CD4+ T cells from active BU patients and healthy controls.<h4>Methods</h4>We conducted an integrated analysis of DNA 5-hmC modifications and transcriptomic data from CD4+ T cells of active BU patients and healthy individuals. Publicly available single-cell RNA-sequencing data were analyzed to validate findings across cell clusters. Functional experiments were performed to assess the effects of TUBB4B on cytokine production and T-cell frequencies.<h4>Results</h4>Bioinformatics analyses identify 801 downregulated and 2489 upregulated differential hydroxymethylated genes, predominantly enriched in pathways related to pathogen defense and various immune responses. RNA sequencing reveals 958 downregulated and 572 upregulated genes, with significant enrichment in pathways related to bacterial infection. Integration of epigenetic and transcriptional data highlights 74 candidate genes and three genes including TUBB4B, SKI and ZFPM1 are validated to be downregulated in active BU patients. Further analysis of publicly available single-cell RNA-sequencing data reveals TUBB4B downregulation across multiple cell clusters, particularly in na\u00efve CD4+ T cells. Functional experiments indicate that overexpressing TUBB4B could decrease the frequencies of IL-17+ and IFN-\u03b3+ CD4+ T cells and reduce the production of IL-17 and IFN-\u03b3, while upregulating the frequency of CD4+CD25+FOXP3+ T cells and enhancing secretion of IL-10.<h4>Conclusions</h4>This study underscores the pivotal role of pathogen-induced immune dysregulation in BU development and identifies TUBB4B as a potential therapeutic target for the study on prevention and treatment of this disease.",
+      "affiliation": "Ophthalmology Medical Center, The First Affiliated Hospital of Chongqing Medical University, Chongqing Key Laboratory for the Prevention and Treatment of Major Blinding Eye Diseases, Chongqing Branch (Municipality Division) of National Clinical Research Centre for Ocular Diseases, Chongqing, China.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Th1 Cells",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Behcet Syndrome",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "5-Methylcytosine",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "AA",
+                  "qualifierName": "analogs & derivatives"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Profiling"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "DNA Methylation"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Gene Expression Regulation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Adult"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Female"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "T-Lymphocytes, Regulatory",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Th17 Cells",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "IM",
+                  "qualifierName": "immunology"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "5-hydroxymethylcytosine",
+            "registryNumber": "1123-95-1"
+          },
+          {
+            "name": "5-Methylcytosine",
+            "registryNumber": "6R795CQT4H"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1167/iovs.66.11.28"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12364008"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12364008?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 5,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo"
+        ]
+      },
+      "dateOfCompletion": "2025-08-12",
+      "dateOfCreation": "2025-08-12",
+      "dateOfRevision": "2026-08-11",
+      "firstPublicationDate": "2025-08-01",
+      "firstIndexDate": "2025-08-21",
+      "fullTextReceivedDate": "2025-12-02",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "42148296",
+      "source": "MED",
+      "pmid": "42148296",
+      "pmcid": "PMC13173468",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13173468"
+        ]
+      },
+      "doi": "10.3389/fcell.2026.1824475",
+      "title": "Limitations in the clinical translation of mesenchymal stromal cells: standardisation, heterogeneity and the recipient.",
+      "authorString": "Etzenberger A, Hernandez D.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Etzenberger A",
+            "lastName": "Etzenberger",
+            "firstName": "Anna",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Anthony Nolan Research Institute, Immunotherapy, London, United Kingdom."
+                },
+                {
+                  "affiliation": "Cancer Institute, University College London, London, United Kingdom."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hernandez D",
+            "lastName": "Hernandez",
+            "firstName": "Diana",
+            "initials": "D",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Anthony Nolan Research Institute, Immunotherapy, London, United Kingdom."
+                },
+                {
+                  "affiliation": "Cancer Institute, University College London, London, United Kingdom."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "14",
+        "journalIssueId": 4110764,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Front Cell Dev Biol",
+          "title": "Frontiers in cell and developmental biology",
+          "essn": "2296-634X",
+          "issn": "2296-634X",
+          "nlmid": "101630250",
+          "isoabbreviation": "Front Cell Dev Biol"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "1824475",
+      "abstractText": "The therapeutic efficacy of Mesenchymal Stromal Cells (MSCs) has been demonstrated in a multitude of pre-clinical studies and clinical trials, yet the translation of MSC therapies is limited by biological factors such as inter- and intra-donor variability in the function, differentiation capacity and proliferation rate of MSCs, as well as extrinsic factors such as the implementation of standardised reporting and characterisation guidelines. The complex relationship between MSC heterogeneity and recipient heterogeneity further contributes to the challenging interpretation of results and complicates the comparison of outcomes between studies. Efforts to enhance the therapeutic efficacy of MSCs have been made, however only a few focus on addressing heterogeneity. Aside from this, a clear understanding of the mechanism of action of MSCs and the development of appropriate functional/potency assays could aid in the standardisation of MSC therapies and provide information for the stratification of recipients. This review discusses the challenges associated with the clinical translation of MSCs and critically evaluates recent advancements in the strategies to enhance the therapeutic efficacy of MSCs.",
+      "affiliation": "Anthony Nolan Research Institute, Immunotherapy, London, United Kingdom.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Anthony Nolan Research Institute",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Cell therapy",
+          "immunology",
+          "Clinical Trials",
+          "Mesenchymal Stromal Cells",
+          "Cell Heterogeneity"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fcell.2026.1824475"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13173468"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13173468?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 4,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "nct",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-05-18",
+      "dateOfCreation": "2026-05-18",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-04-30",
+      "firstPublicationDate": "2026-04-30",
+      "firstIndexDate": "2026-05-19",
+      "fullTextReceivedDate": "2026-05-20",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41597217",
+      "source": "MED",
+      "pmid": "41597217",
+      "pmcid": "PMC12839053",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12839053"
+        ]
+      },
+      "doi": "10.3390/cells15020142",
+      "title": "Candidate Interaction Partners of Calpain-5 Suggest Clues to Its Involvement in Neovascular Inflammatory Vitreoretinopathy.",
+      "authorString": "Gal J, Bondada V, Crasta R, Croall DE, Vary CP, Geddes JW.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Gal J",
+            "lastName": "Gal",
+            "firstName": "Jozsef",
+            "initials": "J",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-5865-6534"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Spinal Cord and Brain Injury Research Center (SCoBIRC), University of Kentucky, Lexington, KY 40536, USA."
+                },
+                {
+                  "affiliation": "Department of Neuroscience, University of Kentucky, Lexington, KY 40536, USA."
+                },
+                {
+                  "affiliation": "Department of Radiation Medicine, University of Kentucky, Lexington, KY 40536, USA."
+                },
+                {
+                  "affiliation": "Markey Cancer Center, University of Kentucky, Lexington, KY 40536, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bondada V",
+            "lastName": "Bondada",
+            "firstName": "Vimala",
+            "initials": "V",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Spinal Cord and Brain Injury Research Center (SCoBIRC), University of Kentucky, Lexington, KY 40536, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Crasta R",
+            "lastName": "Crasta",
+            "firstName": "Rachel",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Spinal Cord and Brain Injury Research Center (SCoBIRC), University of Kentucky, Lexington, KY 40536, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Croall DE",
+            "lastName": "Croall",
+            "firstName": "Dorothy E",
+            "initials": "DE",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8214-8911"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Molecular and Biomedical Sciences, University of Maine, Orono, ME 04469, USA."
+                },
+                {
+                  "affiliation": "Graduate School of Biomedical Sciences and Engineering, University of Maine, Orono, ME 04469, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vary CP",
+            "lastName": "Vary",
+            "firstName": "Calvin P",
+            "initials": "CP",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Graduate School of Biomedical Sciences and Engineering, University of Maine, Orono, ME 04469, USA."
+                },
+                {
+                  "affiliation": "Center for Molecular Medicine, MaineHealth Institute for Research, Scarborough, ME 04074, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Geddes JW",
+            "lastName": "Geddes",
+            "firstName": "James W",
+            "initials": "JW",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Spinal Cord and Brain Injury Research Center (SCoBIRC), University of Kentucky, Lexington, KY 40536, USA."
+                },
+                {
+                  "affiliation": "Department of Neuroscience, University of Kentucky, Lexington, KY 40536, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8214-8911"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-5865-6534"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "2",
+        "volume": "15",
+        "journalIssueId": 4095813,
+        "dateOfPublication": "2026 Jan",
+        "monthOfPublication": 1,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Cells",
+          "title": "Cells",
+          "essn": "2073-4409",
+          "issn": "2073-4409",
+          "nlmid": "101600052",
+          "isoabbreviation": "Cells"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "142",
+      "abstractText": "Although calpain-5/CAPN5 is widely expressed in mammals, little is known regarding its functions. Pathogenic mutations of CAPN5 are causal for a devastating autoimmune eye disease, neovascular inflammatory vitreoretinopathy (NIV). To provide insight into both the physiological and pathological roles of CAPN5, it is essential to identify candidate interaction partners and possible substrates. Human SH-SY5Y neuroblastoma cells, transfected with full-length catalytically dead (Cys81Ala) CAPN5-3\u00d7FLAG, were used for anti-FLAG co-immunoprecipitation (co-IP) and quantitative proteomics using Sequential Window Acquisition of all THeoretical mass spectra (SWATH-MS). Fifty-one proteins were enriched at least four-fold, <i>p</i> < 0.01, relative to cells transfected with an empty FLAG vector. A high proportion (24/51) of candidate CAPN5 interaction partners are associated with protein quality control, including components of the chaperonin, chaperone, and ubiquitin-proteasome systems. Additional candidate interactors include tubulins, kinases, phosphatases, G proteins, and mitochondrial proteins. CAPN5 interactions for 14 of the candidate proteins were confirmed by co-IP and immunoblotting. Of these 14 proteins, 11 exhibited in vitro calcium-induced proteolysis following co-IP with WT CAPN5-3\u00d7FLAG. Impaired calcium-induced proteolysis of co-IP proteins was observed for the pathogenic CAPN5 variants R243L and R289W. Further studies are needed to validate the association of candidate CAPN5 interactors with proteins and complexes suggested by the SWATH-MS and co-IP results, and the possible role of CAPN5 within such complexes. The possible involvement of CAPN5 in protein quality control is relevant to NIV, as defects in protein quality control have been implicated in inherited retinal disorders. Proteomic data are available via ProteomeXchange with identifier PXD068008.",
+      "affiliation": "Spinal Cord and Brain Injury Research Center (SCoBIRC), University of Kentucky, Lexington, KY 40536, USA.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NINDS NIH HHS",
+            "acronym": "NS",
+            "grantId": "R01 NS095229",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIH HHS",
+            "acronym": "NH",
+            "grantId": "5R01NS095229-05",
+            "orderIn": 0
+          },
+          {
+            "agency": "Kentucky Spinal Cord and Head Injury Research Trust",
+            "grantId": "N/A",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Vitreoretinopathy, Proliferative",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Calpain",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Immunoprecipitation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteomics"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Binding"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteolysis"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Interaction",
+          "Substrate",
+          "Membrane",
+          "Disease",
+          "Proteomics",
+          "Neurodegeneration",
+          "Niv",
+          "Vitreoretinopathy",
+          "Capn5"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Calpain",
+            "registryNumber": "EC 3.4.22.-"
+          },
+          {
+            "name": "Capn5 protein, human",
+            "registryNumber": "EC 3.4.22.-"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/cells15020142"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12839053"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12839053?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "Y",
+      "dbCrossReferenceList": {
+        "dbName": [
+          "PRIDE"
+        ]
+      },
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-01",
+      "dateOfCreation": "2026-01-28",
+      "dateOfRevision": "2026-11-22",
+      "electronicPublicationDate": "2026-01-13",
+      "firstPublicationDate": "2026-01-13",
+      "firstIndexDate": "2026-01-28",
+      "fullTextReceivedDate": "2026-01-28",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "39459187",
+      "source": "MED",
+      "pmid": "39459187",
+      "pmcid": "PMC11510507",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC11510507"
+        ]
+      },
+      "doi": "10.3390/molecules29204818",
+      "title": "Impact of Protein Coronas on Lipid Nanoparticle Uptake and Endocytic Pathways in Cells.",
+      "authorString": "Wang R, He J, Xu Y, Peng B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Wang R",
+            "lastName": "Wang",
+            "firstName": "Rui",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6212-2052"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmacy, Dali University, No. 2 Hongsheng Road, Dali 671003, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "He J",
+            "lastName": "He",
+            "firstName": "Jing",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmacy, Dali University, No. 2 Hongsheng Road, Dali 671003, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu Y",
+            "lastName": "Xu",
+            "firstName": "Yuhong",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmacy, Dali University, No. 2 Hongsheng Road, Dali 671003, China."
+                },
+                {
+                  "affiliation": "Yunnan Key Laboratory of Screening and Research on Anti-Pathogenic Plant Resources from Western Yunnan, Dali University, Xueren Road, Dali 671003, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Peng B",
+            "lastName": "Peng",
+            "firstName": "Baowei",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0004-7844-2391"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Pharmacy, Dali University, No. 2 Hongsheng Road, Dali 671003, China."
+                },
+                {
+                  "affiliation": "Yunnan Key Laboratory of Screening and Research on Anti-Pathogenic Plant Resources from Western Yunnan, Dali University, Xueren Road, Dali 671003, China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6212-2052"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0004-7844-2391"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "20",
+        "volume": "29",
+        "journalIssueId": 3842795,
+        "dateOfPublication": "2024 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2024,
+        "journal": {
+          "medlineAbbreviation": "Molecules",
+          "title": "Molecules (Basel, Switzerland)",
+          "essn": "1420-3049",
+          "issn": "1420-3049",
+          "nlmid": "100964009",
+          "isoabbreviation": "Molecules"
+        },
+        "printPublicationDate": "2024-10-01"
+      },
+      "pubYear": "2024",
+      "pageInfo": "4818",
+      "abstractText": "Lipid nanoparticles (LNPs), widely used in disease diagnosis and drug delivery, face the challenge of being surrounded by biological macromolecules such as proteins upon entering the human body. These molecules compete for binding sites on the nanoparticle surfaces, forming a protein corona. The impact of different types of protein coronas on LNP delivery remains unclear. In this study, we employed a newly developed, highly sensitive LNP labeling platform and analyzed the endocytosis of HeLa cells under different nutritional conditions using proteomics to address this critical issue. Our research found that under conditions of complete medium and amino acid starvation, most DNA-FITC vesicles in HeLa cells were located in the perinuclear region 4 h after transfection. In contrast, under serum starvation conditions, only a small portion of DNA-FITC vesicles were in the perinuclear region. On the other hand, through proteomics, we discovered that cells that were enriched in amino acids and complete medium contained more proteins, whereas those under serum starvation had relatively fewer enriched proteins. Through KEGG pathway enrichment analysis, we identified the phagosome and endocytosis pathways as particularly important. Lastly, differential analysis of proteins in these pathways revealed that proteins such as F-actin, Coronin, vATPase, TUBA, TUBB, MHCII, and TSP may have significant impacts on cellular endocytosis. Our research findings indicate that it is necessary to regulate cellular endocytosis based on different protein coronas to achieve optimal cytoplasmic release.",
+      "affiliation": "College of Pharmacy, Dali University, No. 2 Hongsheng Road, Dali 671003, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Program for Talents and Teams of Science and Technology in Universities of Yunnan Province",
+            "grantId": "2024Y879",
+            "orderIn": 0
+          },
+          {
+            "agency": "Scientific Research Fund project of Yunnan Provincial Department of Education",
+            "grantId": "2024Y879",
+            "orderIn": 0
+          },
+          {
+            "agency": "Program for Talents and Teams of Science and Technology in Universities of Yunnan Province",
+            "grantId": "202105AE160010",
+            "orderIn": 0
+          },
+          {
+            "agency": "Scientific Research Fund project of Yunnan Provincial Department of Education",
+            "grantId": "202105AE160010",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Hela Cells"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Lipids",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Liposomes"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Proteomics",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "MT",
+                  "qualifierName": "methods"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Endocytosis"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Nanoparticles",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Protein Corona",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Endocytosis",
+          "Phagosome",
+          "Protein Corona",
+          "Lnp"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Lipids",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Liposomes",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Protein Corona",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Lipid Nanoparticles",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3390/molecules29204818"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11510507"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC11510507?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "41900161",
+            "reference": "Molecules. 2026 Mar 11;31(6):930. doi: 10.3390/molecules31060930.",
+            "type": "Erratum in",
+            "orderIn": 1
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 15,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "N",
+      "dateOfCompletion": "2024-10-26",
+      "dateOfCreation": "2024-10-26",
+      "dateOfRevision": "2026-03-28",
+      "electronicPublicationDate": "2024-10-11",
+      "firstPublicationDate": "2024-10-11",
+      "firstIndexDate": "2024-10-27",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    }
+  ]
+}

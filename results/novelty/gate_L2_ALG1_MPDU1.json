@@ -1,0 +1,3330 @@
+{
+  "hitCount": 9,
+  "nextCursorMark": "",
+  "results": [
+    {
+      "id": "41144153",
+      "source": "MED",
+      "pmid": "41144153",
+      "pmcid": "PMC12559490",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12559490"
+        ]
+      },
+      "doi": "10.1007/s12672-025-03592-y",
+      "title": "The correlation of DPM1 overexpression with immune infiltration and poor prognosis in hepatocellular carcinoma.",
+      "authorString": "You L, Zhou Y, Cheng Y, Wang H, Li H, Guo J.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "You L",
+            "lastName": "You",
+            "firstName": "Laiwei",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Postgraduate Training Base at Shanghai Gongli Hospital, Ningxia Medical University, Shanghai, 200135, China."
+                },
+                {
+                  "affiliation": "Department of Anesthesiology, Gongli Hospital, Shanghai University of Medicine & Health Sciences, No. 135 Miaopu road, Pudong New Area, Shanghai, 200135, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhou Y",
+            "lastName": "Zhou",
+            "firstName": "Yang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Gongli Hospital, Shanghai University of Medicine & Health Sciences, No. 135 Miaopu road, Pudong New Area, Shanghai, 200135, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Cheng Y",
+            "lastName": "Cheng",
+            "firstName": "Yong",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Gongli Hospital, Shanghai University of Medicine & Health Sciences, No. 135 Miaopu road, Pudong New Area, Shanghai, 200135, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang H",
+            "lastName": "Wang",
+            "firstName": "Huan",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Gongli Hospital, Shanghai University of Medicine & Health Sciences, No. 135 Miaopu road, Pudong New Area, Shanghai, 200135, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li H",
+            "lastName": "Li",
+            "firstName": "Hao",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Postgraduate Training Base at Shanghai Gongli Hospital, Ningxia Medical University, Shanghai, 200135, China."
+                },
+                {
+                  "affiliation": "Department of Anesthesiology, Gongli Hospital, Shanghai University of Medicine & Health Sciences, No. 135 Miaopu road, Pudong New Area, Shanghai, 200135, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guo J",
+            "lastName": "Guo",
+            "firstName": "Jianrong",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Anesthesiology, Gongli Hospital, Shanghai University of Medicine & Health Sciences, No. 135 Miaopu road, Pudong New Area, Shanghai, 200135, China. jianrguo@126.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "16",
+        "journalIssueId": 4024711,
+        "dateOfPublication": "2025 Oct",
+        "monthOfPublication": 10,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Discov Oncol",
+          "title": "Discover oncology",
+          "essn": "2730-6011",
+          "issn": "2730-6011",
+          "nlmid": "101775142",
+          "isoabbreviation": "Discov Oncol"
+        },
+        "printPublicationDate": "2025-10-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "1969",
+      "abstractText": "<h4>Background</h4>The DPM1 gene, crucial for glycosylation processes, has shown abnormal expression in various cancers, raising interest in its potential oncogenic role and as a biomarker in hepatocellular carcinoma (HCC).<h4>Methods</h4>Transcriptomic data were obtained from The Cancer Genome Atlas (TCGA) and Gene Expression Omnibus (GEO) databases. DPM1 expression levels were compared between HCC tissues and adjacent normal tissues. Clinical correlations were assessed using statistical analyses, including survival analysis and multivariate Cox regression. Immune microenvironment profiling was conducted to evaluate associations between DPM1 expression and immune cell infiltration patterns.<h4>Results</h4>Elevated DPM1 levels were associated with advanced tumor stages (P\u2009<\u20090.001), higher pathologic T stage (P\u2009<\u20090.001), increased histologic grade (P\u2009<\u20090.001), tumor positivity (P\u2009<\u20090.001), tissue inflammation (P\u2009<\u20090.001), and elevated alpha-fetoprotein levels (AFP\u2009>\u2009400 ng/mL, P\u2009<\u20090.05). Multivariate Cox regression analysis identified DPM1 as an independent prognostic factor for reduced overall survival (HR\u2009=\u20091.990, 95% CI 1.390-2.848). Immunological analysis revealed that DPM1 expression was positively correlated with T helper cells (R\u2009=\u20090.268, P\u2009<\u20090.001) and Th2 cells (R\u2009=\u20090.295, P\u2009<\u20090.001), and negatively correlated with plasmacytoid dendritic cells (R=-0.291, P\u2009<\u20090.001) and cytotoxic cells (R=-0.284, P\u2009<\u20090.001).<h4>Conclusions</h4>DPM1 serves as a promising prognostic biomarker in HCC, with its expression correlating with unfavorable clinical outcomes and immune landscape alterations. Future studies should further validate DPM1's impact on ferroptosis and immune evasion in HCC, and explore its potential as a therapeutic target.",
+      "affiliation": "Postgraduate Training Base at Shanghai Gongli Hospital, Ningxia Medical University, Shanghai, 200135, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Hepatocellular carcinoma",
+          "Prognosis",
+          "Biomarker",
+          "Dpm1",
+          "Immune Infiltration"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1007/s12672-025-03592-y"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12559490"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12559490?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "gen",
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2025-10-27",
+      "dateOfCreation": "2025-10-27",
+      "dateOfRevision": "2026-09-17",
+      "electronicPublicationDate": "2025-10-27",
+      "firstPublicationDate": "2025-10-27",
+      "firstIndexDate": "2025-10-27",
+      "fullTextReceivedDate": "2025-12-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "41982212",
+      "source": "MED",
+      "pmid": "41982212",
+      "pmcid": "PMC13075117",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC13075117"
+        ]
+      },
+      "doi": "10.3389/ebm.2026.10933",
+      "title": "Genetics of epilepsy.",
+      "authorString": "Piacentini K, Gaitatzis A, K\u00f5ks S.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Piacentini K",
+            "lastName": "Piacentini",
+            "firstName": "Kynen",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Perron Institute for Neurological and Translational Science, Perth, WA, Australia."
+                },
+                {
+                  "affiliation": "Centre for Molecular Medicine and Innovative Therapeutics, Murdoch University, Perth, WA, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gaitatzis A",
+            "lastName": "Gaitatzis",
+            "firstName": "Athanasios",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8623-4128"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Perron Institute for Neurological and Translational Science, Perth, WA, Australia."
+                },
+                {
+                  "affiliation": "Neurology Department, Sir Charles Gairdner Hospital, Nedlands, WA, Australia."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "K\u00f5ks S",
+            "lastName": "K\u00f5ks",
+            "firstName": "Sulev",
+            "initials": "S",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6087-6643"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Perron Institute for Neurological and Translational Science, Perth, WA, Australia."
+                },
+                {
+                  "affiliation": "Centre for Molecular Medicine and Innovative Therapeutics, Murdoch University, Perth, WA, Australia."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6087-6643"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8623-4128"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "251",
+        "journalIssueId": 4117509,
+        "dateOfPublication": "2026 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2026,
+        "journal": {
+          "medlineAbbreviation": "Exp Biol Med (Maywood)",
+          "title": "Experimental biology and medicine (Maywood, N.J.)",
+          "essn": "1535-3699",
+          "issn": "1535-3702",
+          "nlmid": "100973463",
+          "isoabbreviation": "Exp Biol Med (Maywood)"
+        },
+        "printPublicationDate": "2026-01-01"
+      },
+      "pubYear": "2026",
+      "pageInfo": "10933",
+      "abstractText": "Epilepsy is one of the most common neurological diseases in the world, but it is also complex and difficult to study. There is a significant genetic component to epilepsy and more information is being published frequently. It is difficult to group and summarise all of this information in a way that is beneficial for both researchers and clinicians. The aim of this paper is to create a summary of all currently known epilepsy associated genes in order to aid epilepsy research to better understand the aetiology of the disease. This was achieved through gathering genetic data from three databases: Online Mendelian Inheritance in Man (OMIM), Clincal Genome (ClinGen), and PubMed. Genes were filtered based on specific criteria and were summarised into three tables: Epilepsy genes, Epilepsy associated genes and Predicted epilepsy associated genes. A fourth table was produced to showcase all epilepsy genes that were identified in all three databases. A total of 2,536 genes were identified to have some level of association with epilepsy. A total of 238 genes were classified as Epilepsy genes, 1,317 genes were classified as Epilepsy associated genes and 981 genes were classified as Predicted epilepsy genes. Finally, 86 genes were identified to be epilepsy genes that were found in all three genetic databases and represent the highest confidence in association with epilepsy. The significance of this study involves the ability to give researchers an up-to-date list of genes that have an association to epilepsy and a summary of information about said genes.",
+      "affiliation": "Perron Institute for Neurological and Translational Science, Perth, WA, Australia.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "review-article",
+          "Review",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Epilepsy",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Genetic Predisposition to Disease"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Databases, Genetic"
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Epilepsy",
+          "Inheritance Pattern",
+          "Disease Phenotype",
+          "Epilepsy Associated Genes",
+          "Predicted Epilepsy Associated Genes"
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/ebm.2026.10933"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13075117"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC13075117?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 1,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "doi"
+        ]
+      },
+      "dateOfCompletion": "2026-07-15",
+      "dateOfCreation": "2026-04-15",
+      "dateOfRevision": "2026-08-13",
+      "electronicPublicationDate": "2026-03-19",
+      "firstPublicationDate": "2026-03-19",
+      "firstIndexDate": "2026-04-15",
+      "fullTextReceivedDate": "2026-04-20",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36166480",
+      "source": "MED",
+      "pmid": "36166480",
+      "pmcid": "PMC9543880",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9543880"
+        ]
+      },
+      "doi": "10.1371/journal.pgen.1010430",
+      "title": "A genome-wide CRISPR screen identifies DPM1 as a modifier of DPAGT1 deficiency and ER stress.",
+      "authorString": "Dalton HM, Viswanatha R, Brathwaite R, Zuno JS, Berman AR, Rushforth R, Mohr SE, Perrimon N, Chow CY.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Dalton HM",
+            "lastName": "Dalton",
+            "firstName": "Hans M",
+            "initials": "HM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Human Genetics, University of Utah School of Medicine, Salt Lake City, Utah, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Viswanatha R",
+            "lastName": "Viswanatha",
+            "firstName": "Raghuvir",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Genetics, Blavatnik Institute, Harvard Medical School, Boston, Massachusetts, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Brathwaite R Jr",
+            "lastName": "Brathwaite",
+            "firstName": "Roderick",
+            "initials": "R",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-1304-856X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Genetics, Blavatnik Institute, Harvard Medical School, Boston, Massachusetts, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zuno JS",
+            "lastName": "Zuno",
+            "firstName": "Jae Sophia",
+            "initials": "JS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Human Genetics, University of Utah School of Medicine, Salt Lake City, Utah, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Berman AR",
+            "lastName": "Berman",
+            "firstName": "Alexys R",
+            "initials": "AR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Human Genetics, University of Utah School of Medicine, Salt Lake City, Utah, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rushforth R",
+            "lastName": "Rushforth",
+            "firstName": "Rebekah",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Human Genetics, University of Utah School of Medicine, Salt Lake City, Utah, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mohr SE",
+            "lastName": "Mohr",
+            "firstName": "Stephanie E",
+            "initials": "SE",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Genetics, Blavatnik Institute, Harvard Medical School, Boston, Massachusetts, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Perrimon N",
+            "lastName": "Perrimon",
+            "firstName": "Norbert",
+            "initials": "N",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7542-472X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Genetics, Blavatnik Institute, Harvard Medical School, Boston, Massachusetts, United States of America."
+                },
+                {
+                  "affiliation": "Howard Hughes Medical Institute, Boston, Massachusetts, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chow CY",
+            "lastName": "Chow",
+            "firstName": "Clement Y",
+            "initials": "CY",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3104-7923"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Human Genetics, University of Utah School of Medicine, Salt Lake City, Utah, United States of America."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7542-472X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-1304-856X"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3104-7923"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data",
+          "related_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "9",
+        "volume": "18",
+        "journalIssueId": 3415377,
+        "dateOfPublication": "2022 Sep",
+        "monthOfPublication": 9,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "PLoS Genet",
+          "title": "PLoS genetics",
+          "essn": "1553-7404",
+          "issn": "1553-7390",
+          "nlmid": "101239074",
+          "isoabbreviation": "PLoS Genet"
+        },
+        "printPublicationDate": "2022-09-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "e1010430",
+      "abstractText": "Partial loss-of-function mutations in glycosylation pathways underlie a set of rare diseases called Congenital Disorders of Glycosylation (CDGs). In particular, DPAGT1-CDG is caused by mutations in the gene encoding the first step in N-glycosylation, DPAGT1, and this disorder currently lacks effective therapies. To identify potential therapeutic targets for DPAGT1-CDG, we performed CRISPR knockout screens in Drosophila cells for genes associated with better survival and glycoprotein levels under DPAGT1 inhibition. We identified hundreds of candidate genes that may be of therapeutic benefit. Intriguingly, inhibition of the mannosyltransferase Dpm1, or its downstream glycosylation pathways, could rescue two in vivo models of DPAGT1 inhibition and ER stress, even though impairment of these pathways alone usually causes CDGs. While both in vivo models ostensibly cause cellular stress (through DPAGT1 inhibition or a misfolded protein), we found a novel difference in fructose metabolism that may indicate glycolysis as a modulator of DPAGT1-CDG. Our results provide new therapeutic targets for DPAGT1-CDG, include the unique finding of Dpm1-related pathways rescuing DPAGT1 inhibition, and reveal a novel interaction between fructose metabolism and ER stress.",
+      "affiliation": "Department of Human Genetics, University of Utah School of Medicine, Salt Lake City, Utah, United States of America.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "National Institute of General Medical Sciences",
+            "grantId": "R35GM124780",
+            "orderIn": 0
+          },
+          {
+            "agency": "Howard Hughes Medical Institute",
+            "orderIn": 0
+          },
+          {
+            "agency": "Primary Children\u2019s Hospital Center for Personalized Medicine",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "R35 GM124780",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "F32 GM136057",
+            "orderIn": 0
+          },
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "P41 GM132087",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of General Medical Sciences",
+            "grantId": "P41GM132087",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institute of General Medical Sciences",
+            "grantId": "F32GM136057",
+            "orderIn": 0
+          },
+          {
+            "agency": "University of Utah Undergraduate Research Opportunities Program",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "N-Acetylglucosaminyltransferases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Mannosyltransferases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glycoproteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Fructose"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Genome"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Congenital Disorders of Glycosylation",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Clustered Regularly Interspaced Short Palindromic Repeats"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "dolichyl-phosphate alpha-N-acetylglucosaminyltransferase",
+            "registryNumber": "EC 2.4.1.153"
+          },
+          {
+            "name": "Glycoproteins",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Fructose",
+            "registryNumber": "30237-26-4"
+          },
+          {
+            "name": "N-Acetylglucosaminyltransferases",
+            "registryNumber": "EC 2.4.1.-"
+          },
+          {
+            "name": "Mannosyltransferases",
+            "registryNumber": "EC 2.4.1.-"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1010430&type=printable"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1371/journal.pgen.1010430"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9543880"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9543880?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR428711",
+            "type": "Preprint in",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 18,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen",
+          "go"
+        ]
+      },
+      "dateOfCompletion": "2022-10-11",
+      "dateOfCreation": "2022-09-27",
+      "dateOfRevision": "2023-02-24",
+      "electronicPublicationDate": "2022-09-27",
+      "firstPublicationDate": "2022-09-27",
+      "firstIndexDate": "2022-09-28",
+      "fullTextReceivedDate": "2022-10-10",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "36959829",
+      "source": "MED",
+      "pmid": "36959829",
+      "pmcid": "PMC10028086",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10028086"
+        ]
+      },
+      "doi": "10.3389/fgene.2023.955631",
+      "title": "Construction of copy number variation landscape and characterization of associated genes in a Bangladeshi cohort of neurodevelopmental disorders.",
+      "authorString": "Akter H, Rahman MM, Sarker S, Basiruzzaman M, Islam MM, Rahaman MA, Rahaman MA, Eshaque TB, Dity NJ, Sarker S, Amin MR, Hossain MM, Lopa M, Jahan N, Hossain S, Islam A, Mondol A, Faruk MO, Saha N, Kundu GK, Kanta SI, Kazal RK, Fatema K, Rahman MA, Hasan M, Hossain Mollah MA, Hosen MI, Karuvantevida N, Begum G, Zehra B, Nassir N, Nabi AHMN, Uddin KMF, Uddin M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Akter H",
+            "lastName": "Akter",
+            "firstName": "Hosneara",
+            "initials": "H",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0777-5426"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genomic Medicine Centre, NeuroGen Healthcare, Dhaka, Bangladesh."
+                },
+                {
+                  "affiliation": "Department of Biochemistry and Molecular Biology, University of Dhaka, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rahman MM",
+            "lastName": "Rahman",
+            "firstName": "Muhammad Mizanur",
+            "initials": "MM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Paediatric Neurology, Bangabandhu Sheikh Mujib Medical University, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sarker S",
+            "lastName": "Sarker",
+            "firstName": "Shaoli",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Child Neurology, NeuroGen Healthcare, Dhaka, Bangladesh."
+                },
+                {
+                  "affiliation": "Department of Paediatric Neuroscience, Dhaka Shishu Hospital, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Basiruzzaman M",
+            "lastName": "Basiruzzaman",
+            "firstName": "Mohammed",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Child Neurology, NeuroGen Healthcare, Dhaka, Bangladesh."
+                },
+                {
+                  "affiliation": "Department of Neurology, National Institute of Neurosciences and Hospital, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Islam MM",
+            "lastName": "Islam",
+            "firstName": "Md Mazharul",
+            "initials": "MM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Child Neurology, NeuroGen Healthcare, Dhaka, Bangladesh."
+                },
+                {
+                  "affiliation": "Department of Neurology, National Institute of Neurosciences and Hospital, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rahaman MA",
+            "lastName": "Rahaman",
+            "firstName": "Md Atikur",
+            "initials": "MA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genomic Medicine Centre, NeuroGen Healthcare, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rahaman MA",
+            "lastName": "Rahaman",
+            "firstName": "Md Ashiquir",
+            "initials": "MA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Centre for Precision Therapeutics, NeuroGen Healthcare, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Eshaque TB",
+            "lastName": "Eshaque",
+            "firstName": "Tamannyat Binte",
+            "initials": "TB",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genomic Medicine Centre, NeuroGen Healthcare, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dity NJ",
+            "lastName": "Dity",
+            "firstName": "Nushrat Jahan",
+            "initials": "NJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genomic Medicine Centre, NeuroGen Healthcare, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sarker S",
+            "lastName": "Sarker",
+            "firstName": "Shouvik",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute of Plant Genetics, Department of Plant Biotechnology, Leibniz University Hannover, Hanover, Germany."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Amin MR",
+            "lastName": "Amin",
+            "firstName": "Md Robed",
+            "initials": "MR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Medicine, Dhaka Medical College, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hossain MM",
+            "lastName": "Hossain",
+            "firstName": "Mohammad Monir",
+            "initials": "MM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Paediatric Neurology, National Institute of Neuroscience and Hospital, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lopa M",
+            "lastName": "Lopa",
+            "firstName": "Maksuda",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Centre for Precision Therapeutics, NeuroGen Healthcare, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Jahan N",
+            "lastName": "Jahan",
+            "firstName": "Nargis",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Centre for Precision Therapeutics, NeuroGen Healthcare, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hossain S",
+            "lastName": "Hossain",
+            "firstName": "Shafaat",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biology and Biochemistry, University of Houston, Houston, TX, United States."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Islam A",
+            "lastName": "Islam",
+            "firstName": "Amirul",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genomic Medicine Centre, NeuroGen Healthcare, Dhaka, Bangladesh."
+                },
+                {
+                  "affiliation": "Cellular Intelligence Lab, GenomeArc Inc, Toronto, ON, Canada."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mondol A",
+            "lastName": "Mondol",
+            "firstName": "Ashaduzzaman",
+            "initials": "A",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Centre for Precision Therapeutics, NeuroGen Healthcare, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Faruk MO",
+            "lastName": "Faruk",
+            "firstName": "Md Omar",
+            "initials": "MO",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-6401-3861"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Centre for Precision Therapeutics, NeuroGen Healthcare, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Saha N",
+            "lastName": "Saha",
+            "firstName": "Narayan",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Paediatric Neurology, National Institute of Neuroscience and Hospital, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kundu GK",
+            "lastName": "Kundu",
+            "firstName": "Gopen Kumar",
+            "initials": "GK",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Child Neurology, Bangabandhu Sheikh Mujib Medical University, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kanta SI",
+            "lastName": "Kanta",
+            "firstName": "Shayla Imam",
+            "initials": "SI",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Paediatric Neuroscience, Dhaka Shishu Hospital, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kazal RK",
+            "lastName": "Kazal",
+            "firstName": "Rezaul Karim",
+            "initials": "RK",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Obstetrics and Gynaecology, Bangabandhu Sheikh Mujib Medical University, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Fatema K",
+            "lastName": "Fatema",
+            "firstName": "Kanij",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Paediatric Neurology, Bangabandhu Sheikh Mujib Medical University, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rahman MA",
+            "lastName": "Rahman",
+            "firstName": "Md Ashrafur",
+            "initials": "MA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutical Sciences, Wilkes University, Pennsylvania, PA, United States."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hasan M",
+            "lastName": "Hasan",
+            "firstName": "Maruf",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biomedical Engineering, Military Institute of Science and Technology, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hossain Mollah MA",
+            "lastName": "Hossain Mollah",
+            "firstName": "Md Abid",
+            "initials": "MA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Paediatrics, BIRDEM General Hospital, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hosen MI",
+            "lastName": "Hosen",
+            "firstName": "Md Ismail",
+            "initials": "MI",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-0862-7206"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Molecular Biology, University of Dhaka, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Karuvantevida N",
+            "lastName": "Karuvantevida",
+            "firstName": "Noushad",
+            "initials": "N",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-9836-0316"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Medicine, Mohammed Bin Rashid University of Medicine and Health Sciences, Dubai, United Arab Emirates."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Begum G",
+            "lastName": "Begum",
+            "firstName": "Ghausia",
+            "initials": "G",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Medicine, Mohammed Bin Rashid University of Medicine and Health Sciences, Dubai, United Arab Emirates."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zehra B",
+            "lastName": "Zehra",
+            "firstName": "Binte",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Medicine, Mohammed Bin Rashid University of Medicine and Health Sciences, Dubai, United Arab Emirates."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nassir N",
+            "lastName": "Nassir",
+            "firstName": "Nasna",
+            "initials": "N",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-8883-9630"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Medicine, Mohammed Bin Rashid University of Medicine and Health Sciences, Dubai, United Arab Emirates."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nabi AHMN",
+            "lastName": "Nabi",
+            "firstName": "A H M Nurun",
+            "initials": "AHMN",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0504-6556"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Biochemistry and Molecular Biology, University of Dhaka, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Uddin KMF",
+            "lastName": "Uddin",
+            "firstName": "K M Furkan",
+            "initials": "KMF",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics and Genomic Medicine Centre, NeuroGen Healthcare, Dhaka, Bangladesh."
+                },
+                {
+                  "affiliation": "Department of Biochemistry, Holy Family Red Crescent Medical College, Dhaka, Bangladesh."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Uddin M",
+            "lastName": "Uddin",
+            "firstName": "Mohammed",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "College of Medicine, Mohammed Bin Rashid University of Medicine and Health Sciences, Dubai, United Arab Emirates."
+                },
+                {
+                  "affiliation": "Cellular Intelligence (Ci) Lab, GenomeArc Inc, Toronto, ON, Canada."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6401-3861"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0001-6429-5555"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0504-6556"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-8883-9630"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-9836-0316"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0146-5312"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0777-5426"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-0862-7206"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-1261-4520"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0006-5301-3819"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0009-2041-946X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "volume": "14",
+        "journalIssueId": 3497122,
+        "dateOfPublication": "2023 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Front Genet",
+          "title": "Frontiers in genetics",
+          "essn": "1664-8021",
+          "issn": "1664-8021",
+          "nlmid": "101560621",
+          "isoabbreviation": "Front Genet"
+        },
+        "printPublicationDate": "2023-01-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "955631",
+      "abstractText": "<b>Introduction:</b> Copy number variations (CNVs) play a critical role in the pathogenesis of neurodevelopmental disorders (NDD) among children. In this study, we aim to identify clinically relevant CNVs, genes and their phenotypic characteristics in an ethnically underrepresented homogenous population of Bangladesh. <b>Methods:</b> We have conducted chromosomal microarray analysis (CMA) for 212 NDD patients with male to female ratio of 2.2:1.0 to identify rare CNVs. To identify candidate genes within the rare CNVs, gene constraint metrics [i.e., \"Critical-Exon Genes (CEGs)\"] were applied to the population data. Autism Diagnostic Observation Schedule-Second Edition (ADOS-2) was followed in a subset of 95 NDD patients to assess the severity of autism and all statistical tests were performed using the R package. <b>Results:</b> Of all the samples assayed, 12.26% (26/212) and 57.08% (121/212) patients carried pathogenic and variant of uncertain significance (VOUS) CNVs, respectively. While 2.83% (6/212) patients' pathogenic CNVs were found to be located in the subtelomeric regions. Further burden test identified females are significant carriers of pathogenic CNVs compared to males (OR = 4.2; <i>p</i> = 0.0007). We have observed an increased number of Loss of heterozygosity (LOH) within cases with 23.85% (26/109) consanguineous parents. Our analyses on imprinting genes show, 36 LOH variants disrupting 69 unique imprinted genes and classified these variants as VOUS. ADOS-2 subset shows severe social communication deficit (<i>p</i> = 0.014) and overall ASD symptoms severity (<i>p</i> = 0.026) among the patients carrying duplication CNV compared to the CNV negative group. Candidate gene analysis identified 153 unique CEGs in pathogenic CNVs and 31 in VOUS. Of the unique genes, 18 genes were found to be in smaller (<1 MB) focal CNVs in our NDD cohort and we identified <i>PSMC3</i> gene as a strong candidate gene for Autism Spectrum Disorder (ASD). Moreover, we hypothesized that <i>KMT2B</i> gene duplication might be associated with intellectual disability. <b>Conclusion:</b> Our results show the utility of CMA for precise genetic diagnosis and its integration into the diagnosis, therapy and management of NDD patients.",
+      "affiliation": "Genetics and Genomic Medicine Centre, NeuroGen Healthcare, Dhaka, Bangladesh.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Mohammed Bin Rashid University of Medicine and Health Sciences",
+            "orderIn": 0
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Copy Number Variation (Cnv)",
+          "Autism Spectrum Disorder (Asd)",
+          "Chromosomal Microarray Analysis (Cma)",
+          "Neurodevelopmental Disorders (Ndds)",
+          "Autism Diagnostic Observation Schedule-second Edition (Ados-2)",
+          "Critical Exon Gene (Ceg)",
+          "Variant Of Uncertain Significance (Vous)"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3389/fgene.2023.955631"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10028086"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10028086?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 14,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "omim",
+          "go",
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2023-03-24",
+      "dateOfRevision": "2023-03-25",
+      "electronicPublicationDate": "2023-03-07",
+      "firstPublicationDate": "2023-03-07",
+      "firstIndexDate": "2023-03-25",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "28901445",
+      "source": "MED",
+      "pmid": "28901445",
+      "pmcid": "PMC5865838",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC5865838"
+        ]
+      },
+      "doi": "10.3892/mmr.2017.7488",
+      "title": "Identification of genes associated with castration\u2011resistant prostate cancer by gene expression profile analysis.",
+      "authorString": "Huang CG, Li FX, Pan S, Xu CB, Dai JQ, Zhao XH.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Huang CG",
+            "lastName": "Huang",
+            "firstName": "Chui Guo",
+            "initials": "CG",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-3442-4760"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Urology, The Second Affiliated Hospital, Zhengzhou University, Zhengzhou, Henan 450014, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li FX",
+            "lastName": "Li",
+            "firstName": "Feng Xi",
+            "initials": "FX",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Gastrointestinal Glands Surgery, The First Affiliated Hospital, Guangxi Medical University, Nanning, Guangxi 530000, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Pan S",
+            "lastName": "Pan",
+            "firstName": "Song",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Urology, The First Affiliated Hospital, Zhengzhou University, Zhengzhou, Henan 450014, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Xu CB",
+            "lastName": "Xu",
+            "firstName": "Chang Bao",
+            "initials": "CB",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Urology, The Second Affiliated Hospital, Zhengzhou University, Zhengzhou, Henan 450014, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Dai JQ",
+            "lastName": "Dai",
+            "firstName": "Jun Qiang",
+            "initials": "JQ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Neurosurgery, The Second Affiliated Hospital, Lanzhou University, Lanzhou, Gansu 730030, P.R. China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhao XH",
+            "lastName": "Zhao",
+            "firstName": "Xing Hua",
+            "initials": "XH",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0003-1038-9929"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Urology, The Second Affiliated Hospital, Zhengzhou University, Zhengzhou, Henan 450014, P.R. China."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0003-3442-4760"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0003-1038-9929"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "5",
+        "volume": "16",
+        "journalIssueId": 2609643,
+        "dateOfPublication": "2017 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2017,
+        "journal": {
+          "medlineAbbreviation": "Mol Med Rep",
+          "title": "Molecular medicine reports",
+          "essn": "1791-3004",
+          "issn": "1791-2997",
+          "nlmid": "101475259",
+          "isoabbreviation": "Mol Med Rep"
+        },
+        "printPublicationDate": "2017-11-01"
+      },
+      "pubYear": "2017",
+      "pageInfo": "6803-6813",
+      "abstractText": "Prostate cancer (CaP) is a serious and common genital tumor. Generally, men with metastatic CaP can easily develop castration\u2011resistant prostate cancer (CRPC). However, the pathogenesis and tumorigenic pathways of CRPC remain to be elucidated. The present study performed a comprehensive analysis on the gene expression profile of CRPC in order to determine the pathogenesis and tumorigenic of CRPC. The GSE33316 microarray, which consisted of 5 non\u2011castrated samples and 5 castrated samples, was downloaded from the gene expression omnibus database. Subsequently, 201 upregulated and 161 downregulated differentially expressed genes (DEGs) were identified using the limma package in R and those genes were classified and annotated by plugin Mcode of Cytoscape. Gene ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analyses were performed using Database for Annotation, Visualization and Integrated Discovery and KEGG Orthology Based Annotation System 2.0 online tools to investigate the function of different gene modules. The BiNGO tool was used to visualize the level of enriched GO terms. Protein\u2011protein interaction network was constructed using STRING and analyzed with Cytoscape. In conclusion, the present study determined that aldo\u2011keto reductase 3, cyclin B2, regulator of G protein signaling 2, nuclear factor of activated T\u2011cells and protein kinase C a may have important roles in the development of CRPC.",
+      "affiliation": "Department of Urology, The Second Affiliated Hospital, Zhengzhou University, Zhengzhou, Henan 450014, P.R. China.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print-Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "RGS Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cluster Analysis"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Expression Profiling"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Down-Regulation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Up-Regulation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Databases, Genetic"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Male"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cyclin B2",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Interaction Maps",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prostatic Neoplasms, Castration-Resistant",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "PA",
+                  "qualifierName": "pathology"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "cyclin B2",
+            "registryNumber": "0"
+          },
+          {
+            "name": "RGS Proteins",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.3892/mmr.2017.7488"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5865838"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC5865838?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 11,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc-nd",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "geo",
+          "go"
+        ]
+      },
+      "dateOfCompletion": "2018-06-04",
+      "dateOfCreation": "2017-09-14",
+      "dateOfRevision": "2018-11-13",
+      "electronicPublicationDate": "2017-09-13",
+      "firstPublicationDate": "2017-09-13",
+      "firstIndexDate": "2017-09-14",
+      "fullTextReceivedDate": "2025-02-03",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "25314669",
+      "source": "MED",
+      "pmid": "25314669",
+      "pmcid": "PMC4196966",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC4196966"
+        ]
+      },
+      "doi": "10.1371/journal.pone.0110345",
+      "title": "Mannose phosphate isomerase regulates fibroblast growth factor receptor family signaling and glioma radiosensitivity.",
+      "authorString": "Cazet A, Charest J, Bennett DC, Sambrooks CL, Contessa JN.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Cazet A",
+            "lastName": "Cazet",
+            "firstName": "Aur\u00e9lie",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-7075-8448"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Therapeutic Radiology, Yale School of Medicine, New Haven, Connecticut, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Charest J",
+            "lastName": "Charest",
+            "firstName": "Jonathan",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Therapeutic Radiology, Yale School of Medicine, New Haven, Connecticut, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Bennett DC",
+            "lastName": "Bennett",
+            "firstName": "Daniel C",
+            "initials": "DC",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Therapeutic Radiology, Yale School of Medicine, New Haven, Connecticut, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sambrooks CL",
+            "lastName": "Sambrooks",
+            "firstName": "Cecilia Lopez",
+            "initials": "CL",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Therapeutic Radiology, Yale School of Medicine, New Haven, Connecticut, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Contessa JN",
+            "lastName": "Contessa",
+            "firstName": "Joseph N",
+            "initials": "JN",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Therapeutic Radiology, Yale School of Medicine, New Haven, Connecticut, United States of America."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-7075-8448"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "10",
+        "volume": "9",
+        "journalIssueId": 2213695,
+        "dateOfPublication": "2014 ",
+        "monthOfPublication": 0,
+        "yearOfPublication": 2014,
+        "journal": {
+          "medlineAbbreviation": "PLoS One",
+          "title": "PloS one",
+          "essn": "1932-6203",
+          "issn": "1932-6203",
+          "nlmid": "101285081",
+          "isoabbreviation": "PLoS One"
+        },
+        "printPublicationDate": "2014-01-01"
+      },
+      "pubYear": "2014",
+      "pageInfo": "e110345",
+      "abstractText": "Asparagine-linked glycosylation is an endoplasmic reticulum co- and post-translational modification that enables the transit and function of receptor tyrosine kinase (RTK) glycoproteins. To gain insight into the regulatory role of glycosylation enzymes on RTK function, we investigated shRNA and siRNA knockdown of mannose phosphate isomerase (MPI), an enzyme required for mature glycan precursor biosynthesis. Loss of MPI activity reduced phosphorylation of FGFR family receptors in U-251 and SKMG-3 malignant glioma cell lines and also resulted in significant decreases in FRS2, Akt, and MAPK signaling. However, MPI knockdown did not affect ligand-induced activation or signaling of EGFR or MET RTKs, suggesting that FGFRs are more susceptible to MPI inhibition. The reductions in FGFR signaling were not caused by loss of FGF ligands or receptors, but instead were caused by interference with receptor dimerization. Investigations into the cellular consequences of MPI knockdown showed that cellular programs driven by FGFR signaling, and integral to the clinical progression of malignant glioma, were impaired. In addition to a blockade of cellular migration, MPI knockdown also significantly reduced glioma cell clonogenic survival following ionizing radiation. Therefore our results suggest that targeted inhibition of enzymes required for cell surface receptor glycosylation can be manipulated to produce discrete and limited consequences for critical client glycoproteins expressed by tumor cells. Furthermore, this work identifies MPI as a potential enzymatic target for disrupting cell surface receptor-dependent survival signaling and as a novel approach for therapeutic radiosensitization.",
+      "affiliation": "Department of Therapeutic Radiology, Yale School of Medicine, New Haven, Connecticut, United States of America.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "T32CA009259",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "R01 CA172391",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "T32 CA009259",
+            "orderIn": 0
+          },
+          {
+            "agency": "NCI NIH HHS",
+            "acronym": "CA",
+            "grantId": "1R01CA172391",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Line, Tumor"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Membrane",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Humans"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Glioma",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "RT",
+                  "qualifierName": "radiotherapy"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mannose-6-Phosphate Isomerase",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Receptor Protein-Tyrosine Kinases",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Receptors, Fibroblast Growth Factor",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "Y",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "RNA, Small Interfering"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Signal Transduction"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Proliferation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cell Movement",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Transport"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Radiation Tolerance",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Receptor, Fibroblast Growth Factor, Type 2",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                },
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Multimerization"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Gene Knockdown Techniques"
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Mannose-6-Phosphate Isomerase",
+            "registryNumber": "EC 5.3.1.8"
+          },
+          {
+            "name": "Receptors, Fibroblast Growth Factor",
+            "registryNumber": "0"
+          },
+          {
+            "name": "RNA, Small Interfering",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Receptor Protein-Tyrosine Kinases",
+            "registryNumber": "EC 2.7.10.1"
+          },
+          {
+            "name": "Receptor, Fibroblast Growth Factor, Type 2",
+            "registryNumber": "EC 2.7.10.1"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0110345&type=printable"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1371/journal.pone.0110345"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC4196966"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC4196966?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 13,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "gen"
+        ]
+      },
+      "dateOfCompletion": "2015-12-17",
+      "dateOfCreation": "2014-10-15",
+      "dateOfRevision": "2024-11-05",
+      "electronicPublicationDate": "2014-10-14",
+      "firstPublicationDate": "2014-10-14",
+      "firstIndexDate": "2014-10-15",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "37217505",
+      "source": "MED",
+      "pmid": "37217505",
+      "pmcid": "PMC10203365",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10203365"
+        ]
+      },
+      "doi": "10.1038/s41439-023-00238-9",
+      "title": "Clinical diagnosis of genetic disorders at both single-nucleotide and chromosomal levels based on BGISEQ-500 platform.",
+      "authorString": "Liu Y, Mao L, Huang H, Li W, Man J, Zhang W, Wang L, Li L, Sun Y, Zhai T, Guo X, Du L, Huang J, Li H, Wan Y, Wei X.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Liu Y",
+            "lastName": "Liu",
+            "firstName": "Yanqiu",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Genetics, Jiangxi Maternal and Child Health Hospital, 330006, Nanchang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Mao L",
+            "lastName": "Mao",
+            "firstName": "Liangwei",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Anhui Clinical Laboratory, BGI-Shenzhen, 236000, Fuyang, China."
+                },
+                {
+                  "affiliation": "The State Key Laboratory of Biocatalysis and Enzyme Engineering, College of Life Sciences, Hubei University, 430062, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Huang H",
+            "lastName": "Huang",
+            "firstName": "Hui",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI Genomics, BGI-Shenzhen, 518083, Shenzhen, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li W",
+            "lastName": "Li",
+            "firstName": "Wei",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI Genomics, BGI-Shenzhen, 518083, Shenzhen, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Man J",
+            "lastName": "Man",
+            "firstName": "Jianfen",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Wuhan Clinical Laboratory, BGI-Shenzhen, 430074, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhang W",
+            "lastName": "Zhang",
+            "firstName": "Wenqian",
+            "initials": "W",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI Genomics, BGI-Shenzhen, 518083, Shenzhen, China."
+                },
+                {
+                  "affiliation": "BGI-Wuhan Clinical Laboratory, BGI-Shenzhen, 430074, Wuhan, China."
+                },
+                {
+                  "affiliation": "Department of Biology, University of Copenhagen, Copenhagen, DK-2200, Denmark."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang L",
+            "lastName": "Wang",
+            "firstName": "Lina",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Wuhan Clinical Laboratory, BGI-Shenzhen, 430074, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li L",
+            "lastName": "Li",
+            "firstName": "Long",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Wuhan Clinical Laboratory, BGI-Shenzhen, 430074, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Sun Y",
+            "lastName": "Sun",
+            "firstName": "Yan",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI Genomics, BGI-Shenzhen, 518083, Shenzhen, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Zhai T",
+            "lastName": "Zhai",
+            "firstName": "Teng",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI Genomics, BGI-Shenzhen, 518083, Shenzhen, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guo X",
+            "lastName": "Guo",
+            "firstName": "Xueqin",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-6325-0432"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Wuhan Clinical Laboratory, BGI-Shenzhen, 430074, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Du L",
+            "lastName": "Du",
+            "firstName": "Lique",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Wuhan Clinical Laboratory, BGI-Shenzhen, 430074, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Huang J",
+            "lastName": "Huang",
+            "firstName": "Jin",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Wuhan Clinical Laboratory, BGI-Shenzhen, 430074, Wuhan, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Li H",
+            "lastName": "Li",
+            "firstName": "Hao",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Anhui Clinical Laboratory, BGI-Shenzhen, 236000, Fuyang, China."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wan Y",
+            "lastName": "Wan",
+            "firstName": "Yang",
+            "initials": "Y",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Obstetrics and Gynecology, Fuyang People's Hospital, 236000, Fuyang, China. 498045210@qq.com."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wei X",
+            "lastName": "Wei",
+            "firstName": "Xiaoming",
+            "initials": "X",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0003-4475-531X"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "BGI-Wuhan Clinical Laboratory, BGI-Shenzhen, 430074, Wuhan, China. weixm@bgi.com."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-6325-0432"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0003-4475-531X"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "10",
+        "journalIssueId": 3570217,
+        "dateOfPublication": "2023 May",
+        "monthOfPublication": 5,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Hum Genome Var",
+          "title": "Human genome variation",
+          "essn": "2054-345X",
+          "issn": "2054-345X",
+          "nlmid": "101652445",
+          "isoabbreviation": "Hum Genome Var"
+        },
+        "printPublicationDate": "2023-05-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "15",
+      "abstractText": "Most variations in the human genome refer to single-nucleotide variation (SNV), small fragment insertions and deletions, and genomic copy number variation (CNV). Many human diseases including genetic disorders are associated with variations in the genome. These disorders are often difficult to be diagnosed because of their complex clinical conditions, therefore, an effective detection method is needed to facilitate clinical diagnosis and prevent birth defects. With the development of high-throughput sequencing technology, the method of targeted sequence capture chip has been extensively used owing to its high throughput, high accuracy, fast speed, and low cost. In this study, we designed a chip that potentially captured the coding region of 3043 genes associated with 4013 monogenic diseases, with an addition of 148 chromosomal abnormalities that can be identified by targeting specific regions. To assess the efficiency, a strategy of combining the BGISEQ500 sequencing platform with the designed chip was utilized to screen variants in 63 patients. Eventually, 67 disease-associated variants were found, 31 of which were novel. The results of the evaluation test also show that this combined strategy complies with the requirements of clinical testing and has proper clinical application value.",
+      "affiliation": "Department of Genetics, Jiangxi Maternal and Child Health Hospital, 330006, Nanchang, China.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1038/s41439-023-00238-9"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10203365"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10203365?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "omim",
+          "refseq",
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2023-05-22",
+      "dateOfRevision": "2024-01-12",
+      "electronicPublicationDate": "2023-05-22",
+      "firstPublicationDate": "2023-05-22",
+      "firstIndexDate": "2023-05-23",
+      "fullTextReceivedDate": "2025-02-05",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "40718208",
+      "source": "MED",
+      "pmid": "40718208",
+      "pmcid": "PMC12296885",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC12296885"
+        ]
+      },
+      "doi": "10.7759/cureus.86797",
+      "title": "The Promise of Exome Sequencing for the Differential Diagnosis of Late-Onset End-Stage Renal Disease in Turkish Cypriots.",
+      "authorString": "Kazan HH, Ozadali S, Oygar DD, Neild GH, Gurkan C.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Kazan HH",
+            "lastName": "Kazan",
+            "firstName": "Hasan H",
+            "initials": "HH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Medical Biology, University of Health Sciences, Ankara, TUR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ozadali S",
+            "lastName": "Ozadali",
+            "firstName": "Simge",
+            "initials": "S",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics, Dr. Faz\u0131l K\u00fc\u00e7\u00fck Faculty of Medicine, Eastern Mediterranean University, Famagusta, CYP."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Oygar DD",
+            "lastName": "Oygar",
+            "firstName": "D\u00fcriye Deren",
+            "initials": "DD",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Nephrology, Burhan Nalbanto\u011flu State Hospital, Lefko\u015fa, CYP."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Neild GH",
+            "lastName": "Neild",
+            "firstName": "Guy H",
+            "initials": "GH",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Nephrology, University College of London - Centre for Nephrology, London, GBR."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gurkan C",
+            "lastName": "Gurkan",
+            "firstName": "Cemal",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Genetics, Dr. Faz\u0131l K\u00fc\u00e7\u00fck Faculty of Medicine, Eastern Mediterranean University, Famagusta, CYP."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "6",
+        "volume": "17",
+        "journalIssueId": 3950788,
+        "dateOfPublication": "2025 Jun",
+        "monthOfPublication": 6,
+        "yearOfPublication": 2025,
+        "journal": {
+          "medlineAbbreviation": "Cureus",
+          "title": "Cureus",
+          "essn": "2168-8184",
+          "issn": "2168-8184",
+          "nlmid": "101596737",
+          "isoabbreviation": "Cureus"
+        },
+        "printPublicationDate": "2025-06-01"
+      },
+      "pubYear": "2025",
+      "pageInfo": "e86797",
+      "abstractText": "End-stage renal disease (ESRD) is a pathophysiological condition that requires radical solutions for treatment. Although ESRD is a worldwide health problem, the incidence of the disease is relatively high in the Mediterranean island of Cyprus. Moreover, the etiology of the disease largely remains poorly understood. Overlapping diseases such as diabetes mellitus may pose a challenge during the differential diagnosis of ESRD. Hence, molecular diagnosis could be powerful in terms of ESRD diagnosis. Nevertheless, the genetic isolation of Cyprus and the complexity of the disease necessitate more comprehensive, population-based approaches. In the current study, exome sequencing (ES) data obtained from 24 Turkish Cypriot patients with ESRD were re-analyzed. Variants were filtered according to the allele frequencies in population databases and the renal anomalies-related gene list. Variants were then prioritized according to the guidelines of the American College of Medical Genetics. The re-analysis underscored that different genes and their variants could explain the molecular mechanisms of the disease. However, numerous variants were found to be prevalent in all patients, limiting the ability to reach a population-based conclusion about the aetiology of ESRD in Cyprus. Although ES could be useful for the molecular diagnosis of ESRD, further population-based cohort studies and a whole genome database with data from healthy participants are still needed.",
+      "affiliation": "Medical Biology, University of Health Sciences, Ankara, TUR.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "Isolated population",
+          "Cyprus",
+          "End-stage Renal Disease",
+          "Exome Sequencing",
+          "Nephrogenetics"
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.7759/cureus.86797"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12296885"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC12296885?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "N",
+      "hasLabsLinks": "N",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "refsnp",
+          "omim",
+          "doi"
+        ]
+      },
+      "dateOfCreation": "2025-07-28",
+      "dateOfRevision": "2025-07-31",
+      "electronicPublicationDate": "2025-06-26",
+      "firstPublicationDate": "2025-06-26",
+      "firstIndexDate": "2025-07-28",
+      "fullTextReceivedDate": "2025-11-27",
+      "hasEvaluations": "N"
+    },
+    {
+      "id": "PPR269346",
+      "source": "PPR",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PPR269346"
+        ]
+      },
+      "doi": "10.1101/2021.01.19.427194",
+      "title": "BRD2 inhibition blocks SARS-CoV-2 infection by reducing transcription of the host cell receptor ACE2",
+      "authorString": "Samelson AJ, Tran QD, Robinot R, Carrau L, Rezelj VV, Kain AM, Chen M, Ramadoss GN, Guo X, Lim SA, Lui I, Nunez J, Rockwood SJ, Wang J, Liu N, Carlson-Stevermer J, Oki J, Maures T, Holden K, Weissman JS, Wells JA, Conklin BR, TenOever BR, Chakrabarti LA, Vignuzzi M, Tian R, Kampmann M.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Samelson AJ",
+            "lastName": "Samelson",
+            "firstName": "Avi",
+            "initials": "AJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Neurodegenerative Diseases, Department of Biochemistry and Biophysics, University of California, San Francisco, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Chan-Zuckerberg Biohub, San Francisco, CA 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tran QD",
+            "lastName": "Tran",
+            "firstName": "Quang Dinh",
+            "initials": "QD",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institut Pasteur, Viral Populations and Pathogenesis Unit, CNRS UMR 3569, 75015 Paris, France"
+                },
+                {
+                  "affiliation": "\u00c9cole Doctorale BioSPC, Universit\u00e9 de Paris, Sorbonne Paris Cit\u00e9, 75006 Paris, France"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Robinot R",
+            "lastName": "Robinot",
+            "firstName": "R\u00e9my",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institut Pasteur, CIVIC Group, Virus and Immunity Unit, CNRS UMR 3569, 75015 Paris, France"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Carrau L",
+            "lastName": "Carrau",
+            "firstName": "Lucia",
+            "initials": "L",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Microbiology, Icahn School of Medicine, New York, NY 10029"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rezelj VV",
+            "lastName": "Rezelj",
+            "firstName": "Veronica",
+            "initials": "VV",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institut Pasteur, Viral Populations and Pathogenesis Unit, CNRS UMR 3569, 75015 Paris, France"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kain AM",
+            "lastName": "Kain",
+            "firstName": "Alice Mac",
+            "initials": "AM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institut Pasteur, Viral Populations and Pathogenesis Unit, CNRS UMR 3569, 75015 Paris, France"
+                },
+                {
+                  "affiliation": "\u00c9cole Doctorale BioSPC, Universit\u00e9 de Paris, Sorbonne Paris Cit\u00e9, 75006 Paris, France"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chen M",
+            "lastName": "Chen",
+            "firstName": "Merissa",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Neurodegenerative Diseases, Department of Biochemistry and Biophysics, University of California, San Francisco, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Chan-Zuckerberg Biohub, San Francisco, CA 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Ramadoss GN",
+            "lastName": "Ramadoss",
+            "firstName": "Gokul",
+            "initials": "GN",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gladstone Institutes, San Francisco, 94158, CA, USA"
+                },
+                {
+                  "affiliation": "Biomedical Sciences PhD Program, University of California, San Francisco, CA, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Guo X",
+            "lastName": "Guo",
+            "firstName": "Xiaoyan",
+            "initials": "X",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Neurodegenerative Diseases, Department of Biochemistry and Biophysics, University of California, San Francisco, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Chan-Zuckerberg Biohub, San Francisco, CA 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lim SA",
+            "lastName": "Lim",
+            "firstName": "Shion",
+            "initials": "SA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutical Chemistry, University of California San Francisco, San Francisco, California, 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Lui I",
+            "lastName": "Lui",
+            "firstName": "Irene",
+            "initials": "I",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pharmaceutical Chemistry, University of California San Francisco, San Francisco, California, 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Nunez J",
+            "lastName": "Nunez",
+            "firstName": "James",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cellular and Molecular Pharmacology, University of California, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Synthego Corporation, Redwood City, CA 94063, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Rockwood SJ",
+            "lastName": "Rockwood",
+            "firstName": "Sarah",
+            "initials": "SJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gladstone Institutes, San Francisco, 94158, CA, USA"
+                },
+                {
+                  "affiliation": "Biomedical Sciences PhD Program, University of California, San Francisco, CA, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wang J",
+            "lastName": "Wang",
+            "firstName": "Jianhui",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Howard Hughes Medical Institute, University of California, San Francisco, CA 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Liu N",
+            "lastName": "Liu",
+            "firstName": "Na",
+            "initials": "N",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Howard Hughes Medical Institute, University of California, San Francisco, CA 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Carlson-Stevermer J",
+            "lastName": "Carlson-Stevermer",
+            "firstName": "Jared",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Medicine, Southern University of Science and Technology, Shenzhen, China 518055"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Oki J",
+            "lastName": "Oki",
+            "firstName": "Jennifer",
+            "initials": "J",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Medicine, Southern University of Science and Technology, Shenzhen, China 518055"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Maures T",
+            "lastName": "Maures",
+            "firstName": "Travis",
+            "initials": "T",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Medicine, Southern University of Science and Technology, Shenzhen, China 518055"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Holden K",
+            "lastName": "Holden",
+            "firstName": "Kevin",
+            "initials": "K",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "School of Medicine, Southern University of Science and Technology, Shenzhen, China 518055"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Weissman JS",
+            "lastName": "Weissman",
+            "firstName": "Jonathan",
+            "initials": "JS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Cellular and Molecular Pharmacology, University of California, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Synthego Corporation, Redwood City, CA 94063, USA"
+                },
+                {
+                  "affiliation": "Department of Biology, Massachusetts Institute of Technology, Cambridge, 02142, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Wells JA",
+            "lastName": "Wells",
+            "firstName": "James",
+            "initials": "JA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Chan-Zuckerberg Biohub, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Department of Pharmaceutical Chemistry, University of California San Francisco, San Francisco, California, 94158, USA"
+                },
+                {
+                  "affiliation": "Department of Cellular and Molecular Pharmacology, University of California, San Francisco, CA 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Conklin BR",
+            "lastName": "Conklin",
+            "firstName": "Bruce",
+            "initials": "BR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Gladstone Institutes, San Francisco, 94158, CA, USA"
+                },
+                {
+                  "affiliation": "Department of Cellular and Molecular Pharmacology, University of California, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Innovative Genomics Institute, Berkeley, 94720, CA, USA"
+                },
+                {
+                  "affiliation": "Department of Ophthalmology, University of California, San Francisco, San Francisco, CA. 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "TenOever BR",
+            "lastName": "TenOever",
+            "firstName": "Benjamin",
+            "initials": "BR",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Microbiology, Icahn School of Medicine, New York, NY 10029"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Chakrabarti LA",
+            "lastName": "Chakrabarti",
+            "firstName": "Lisa",
+            "initials": "LA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institut Pasteur, CIVIC Group, Virus and Immunity Unit, CNRS UMR 3569, 75015 Paris, France"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Vignuzzi M",
+            "lastName": "Vignuzzi",
+            "firstName": "Marco",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institut Pasteur, Viral Populations and Pathogenesis Unit, CNRS UMR 3569, 75015 Paris, France"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tian R",
+            "lastName": "Tian",
+            "firstName": "Ruilin",
+            "initials": "R",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Neurodegenerative Diseases, Department of Biochemistry and Biophysics, University of California, San Francisco, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Chan-Zuckerberg Biohub, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Howard Hughes Medical Institute, University of California, San Francisco, CA 94158, USA"
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kampmann M",
+            "lastName": "Kampmann",
+            "firstName": "Martin",
+            "initials": "M",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Institute for Neurodegenerative Diseases, Department of Biochemistry and Biophysics, University of California, San Francisco, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Chan-Zuckerberg Biohub, San Francisco, CA 94158, USA"
+                },
+                {
+                  "affiliation": "Department of Medicine, University of California, San Francisco, San Francisco, CA, 94158, USA"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "recommended_reviews",
+          "supporting_data"
+        ]
+      },
+      "pubYear": "2021",
+      "abstractText": "SARS-CoV-2 infection of human cells is initiated by the binding of the viral Spike protein to its cell-surface receptor ACE2. We conducted a targeted CRISPRi screen to uncover druggable pathways controlling Spike protein binding to human cells. We found that the protein BRD2 is required for  ACE2 transcription in human lung epithelial cells and cardiomyocytes, and BRD2 inhibitors currently evaluated in clinical trials potently block endogenous  ACE2 expression and SARS-CoV-2 infection of human cells, including those of human nasal epithelia. Moreover, pharmacological BRD2 inhibition with the drug ABBV-744 inhibited SARS-CoV-2 replication in Syrian hamsters. We also found that BRD2 controls transcription of several other genes induced upon SARS-CoV-2 infection, including the interferon response, which in turn regulates the antiviral response. Together, our results pinpoint BRD2 as a potent and essential regulator of the host response to SARS-CoV-2 infection and highlight the potential of BRD2 as a novel therapeutic target for COVID-19.",
+      "pubTypeList": {
+        "pubType": [
+          "Preprint"
+        ]
+      },
+      "bookOrReportDetails": {
+        "publisher": "bioRxiv",
+        "yearOfPublication": 2021
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Unpaywall",
+            "url": "https://www.biorxiv.org/content/biorxiv/early/2021/09/20/2021.01.19.427194.full.pdf"
+          },
+          {
+            "availability": "Free",
+            "availabilityCode": "F",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1101/2021.01.19.427194"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/article/PPR/PPR269346"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/api/fulltextRepo?pprId=PPR269346&type=FILE&fileName=EMS112261-pdf.pdf&mimeType=application/pdf"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "MED",
+            "id": "35027731",
+            "reference": "Nature cell biology. 2022 Jan;24(1):24-34",
+            "type": "Preprint of",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10001
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "N",
+      "citedByCount": 0,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by",
+      "authMan": "N",
+      "epmcAuthMan": "Y",
+      "nihAuthMan": "N",
+      "manuscriptId": "EMS112261",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "ensembl",
+          "nct"
+        ]
+      },
+      "dateOfCreation": "2021-01-21",
+      "firstPublicationDate": "2021-01-19",
+      "firstIndexDate": "2021-01-21",
+      "fullTextReceivedDate": "2021-10-24",
+      "hasEvaluations": "N"
+    }
+  ]
+}

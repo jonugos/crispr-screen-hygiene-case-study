@@ -1,0 +1,7 @@
+Cohort_A,N_A,Cohort_B,N_B,ModelID_Overlap,DonorDerivativeComponent_Overlap,Status
+Exploratory_Broad2D,567,Holdout_Broad2D,238,0,0,PASS
+Exploratory_Broad2D,567,Confirm_Sanger_StrictDisjoint,240,0,0,PASS
+Exploratory_Broad2D,567,Confirm_MixedUnknown_2DS_Disjoint,41,0,0,PASS
+Holdout_Broad2D,238,Confirm_Sanger_StrictDisjoint,240,0,0,PASS
+Holdout_Broad2D,238,Confirm_MixedUnknown_2DS_Disjoint,41,0,0,PASS
+Confirm_Sanger_StrictDisjoint,240,Confirm_MixedUnknown_2DS_Disjoint,41,0,0,PASS
