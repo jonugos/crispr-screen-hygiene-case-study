@@ -1,0 +1,405 @@
+{
+  "manifest_version": "v1.0.0",
+  "generated_utc": "2026-12-01T15:23:11Z",
+  "data_dir_resolved": "./data",
+  "n_files": 47,
+  "files": [
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/AchillesScreenQCReport.csv",
+      "Filename": "AchillesScreenQCReport.csv",
+      "Bytes": 327473,
+      "SHA256": "e48741c3f67536fa446f997cf7861cc081cd6a88ed41a48e04b2bef541b6033d",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/CRISPRGeneEffect.csv",
+      "Filename": "CRISPRGeneEffect.csv",
+      "Bytes": 428678699,
+      "SHA256": "3d8f3ec6dbf2db7ff834b79b508622ec0b226f3518003fe96ecf5a4fcf167e3b",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/CRISPRGeneEffectUncorrected.csv",
+      "Filename": "CRISPRGeneEffectUncorrected.csv",
+      "Bytes": 417714039,
+      "SHA256": "fe543b5ba83b70f530326cca31f9438a8d645b7807234d3ed6850f00b1c8a76e",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/CRISPRInferredModelEfficacy.csv",
+      "Filename": "CRISPRInferredModelEfficacy.csv",
+      "Bytes": 41488,
+      "SHA256": "bb036b5374b578f1cb316370be91112da9e2f24bd511756261f7e2bd92a58262",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/CRISPRInferredModelGrowthRate.csv",
+      "Filename": "CRISPRInferredModelGrowthRate.csv",
+      "Bytes": 41408,
+      "SHA256": "e47ccea8f90be1c323c120a6ebfb4ea202beec1c413fbed4a9487b0f4003ea9c",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/CRISPRScreenMap.csv",
+      "Filename": "CRISPRScreenMap.csv",
+      "Bytes": 36443,
+      "SHA256": "668347965c7d5283da79ef7b6d315951d0cf6c5313551305971e8eec9503b3be",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/Model.csv",
+      "Filename": "Model.csv",
+      "Bytes": 645696,
+      "SHA256": "b7a0c1385e6cef30132b56aff61f1261d11e3f490490b355c430d32ee0dbdcfa",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/ng3d_minipool_chronos.csv",
+      "Filename": "ng3d_minipool_chronos.csv",
+      "Bytes": 231483,
+      "SHA256": "c5c7918f80cf020ada112bb853fc5140fac63cef1b17415866108843f3443503",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/ng3d_minipool_serum_tests.csv",
+      "Filename": "ng3d_minipool_serum_tests.csv",
+      "Bytes": 20125,
+      "SHA256": "360c55c4ce19b437bb98abcd1da95f992927819e2031f3d0312c408b5d88716a",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/ng3d_model_metadata.csv",
+      "Filename": "ng3d_model_metadata.csv",
+      "Bytes": 272338,
+      "SHA256": "a000a5ee1ebe2b2488a146b2a413ec4b93472488e6ad31b56126f522d652557c",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/ng3d_organoids_vs_2d_tests.csv",
+      "Filename": "ng3d_organoids_vs_2d_tests.csv",
+      "Bytes": 2360446,
+      "SHA256": "e20ef98705e0f2e590ba5011c9683c883a3e585b6052adc1b3488502101dc40f",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/OmicsCNGene.csv",
+      "Filename": "OmicsCNGene.csv",
+      "Bytes": 1394554236,
+      "SHA256": "4851d3e939d48837a39a0f01294deb90fa507a85703586a927b77474f999134c",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+      "Filename": "OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+      "Bytes": 506628654,
+      "SHA256": "2a71dc94110efcc0221eae821bb93a9f03b54bea16f005818911a09d33383d56",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/OmicsSomaticMutationsMatrixDamaging.csv",
+      "Filename": "OmicsSomaticMutationsMatrixDamaging.csv",
+      "Bytes": 147655356,
+      "SHA256": "1b33be5c3bebf30f52421384e268016afbd5e2257b75d65cfe2c09e21daba0f9",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/OmicsSomaticMutationsMatrixHotspot.csv",
+      "Filename": "OmicsSomaticMutationsMatrixHotspot.csv",
+      "Bytes": 4210723,
+      "SHA256": "6444ce819a28d4228ff7b748e309611c5830c551620d8d2c7f86052e2675e3d8",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/prism_compounds.csv",
+      "Filename": "prism_compounds.csv",
+      "Bytes": 719567,
+      "SHA256": "7e78f5901c1a97d2baab0789ab89832e716388da4eacaa9f094e7d2f2f5a3463",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/prism_extended_matrix.csv",
+      "Filename": "prism_extended_matrix.csv",
+      "Bytes": 72456953,
+      "SHA256": "3b6554cfc6c765af53088a676edc7bce00ee7d84fe808b93bbfa892de607bc3d",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/prism_lfc_collapsed.csv",
+      "Filename": "prism_lfc_collapsed.csv",
+      "Bytes": 150056831,
+      "SHA256": "4e9cb6933d6cccc32f83e89383ddc79c79edccfc07aacddc64b9a680ce5bde31",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/prism_treatment_meta.csv",
+      "Filename": "prism_treatment_meta.csv",
+      "Bytes": 1510417,
+      "SHA256": "6be6422ba804ad0775e78b457677bdf088707b9354746a03e110ae63f5eb2061",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/sanger_common_essentials.csv",
+      "Filename": "sanger_common_essentials.csv",
+      "Bytes": 30096,
+      "SHA256": "56188e29b85ab4409a95cc04041df2b63f9b83e875849b9e2829355e9740983b",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/sanger_gene_effect.csv",
+      "Filename": "sanger_gene_effect.csv",
+      "Bytes": 113806824,
+      "SHA256": "a4dc3a61509ed8a9bbb662bc050de5b098afd5e16b28cc5008251081814600dd",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
+      "Relative_Path_In_Data": "raw/sanger_growth_rate.csv",
+      "Filename": "sanger_growth_rate.csv",
+      "Bytes": 9473,
+      "SHA256": "f2983aa8e0bf548eb3ea8de315cd28227518ad6ae725c8696687774babc27ba8",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/cmp_unused59_fdps_cnv.csv",
+      "Filename": "cmp_unused59_fdps_cnv.csv",
+      "Bytes": 83,
+      "SHA256": "6f171f550fdab9596709d006a38d4aa7684a74627adad8fc3c95102aa34e04ea",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/cmp_unused59_heme_rnaseq.csv",
+      "Filename": "cmp_unused59_heme_rnaseq.csv",
+      "Bytes": 30557,
+      "SHA256": "f79aa54e556c46c97e42e07ca59775e4e6664209b4910dfbc368285ced157b5e",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/cmp_unused59_mevalonate_rnaseq.csv",
+      "Filename": "cmp_unused59_mevalonate_rnaseq.csv",
+      "Bytes": 165473,
+      "SHA256": "98ee5833c46dd0867146e8a01a35cc928e7b28a26df7cbe8381fc18c6e1abc9a",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/demeter2_unused106_fdps.csv",
+      "Filename": "demeter2_unused106_fdps.csv",
+      "Bytes": 3758,
+      "SHA256": "414a8069c7934c4d826dfb86a885ff56c56a089e1de202331b71624dee873cfb",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/han_2020_pmc7368463/41586_2020_2099_MOESM4_ESM.xlsx",
+      "Filename": "41586_2020_2099_MOESM4_ESM.xlsx",
+      "Bytes": 9795,
+      "SHA256": "afdaf7cc669f09f877d44f17aa89e20ee069bce94f9917e7a632a022d1f3fb94",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/han_2020_pmc7368463/41586_2020_2099_MOESM5_ESM.xlsx",
+      "Filename": "41586_2020_2099_MOESM5_ESM.xlsx",
+      "Bytes": 910548,
+      "SHA256": "cc22d683553bac7614505cffd5c8d0a662479c27d5bb5e2447637025167fb4d5",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/han_2020_pmc7368463/41586_2020_2099_MOESM7_ESM.xlsx",
+      "Filename": "41586_2020_2099_MOESM7_ESM.xlsx",
+      "Bytes": 473047,
+      "SHA256": "b889c628df8c96593d78a51037dcfc93dc9a59940a00d4c4eafbd12ed5827df5",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/msk_chord_2024_clinical_PATIENT.parquet",
+      "Filename": "msk_chord_2024_clinical_PATIENT.parquet",
+      "Bytes": 298195,
+      "SHA256": "33db775d78f3a213d8140935b1d30c9adad55f8b0f17064282dfe42840634420",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/msk_chord_2024_clinical_SAMPLE.parquet",
+      "Filename": "msk_chord_2024_clinical_SAMPLE.parquet",
+      "Bytes": 519518,
+      "SHA256": "b0b46fc142f117033eb77859fdb471aa0a6033eee1fb50395033327a39748191",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/msk_impact_50k_2026_clinical_PATIENT.parquet",
+      "Filename": "msk_impact_50k_2026_clinical_PATIENT.parquet",
+      "Bytes": 492327,
+      "SHA256": "bb18d177dd02c8b3ebb1201d0757553e372a18b3a0d616d3f2f370ed545377a5",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/msk_impact_50k_2026_clinical_SAMPLE.parquet",
+      "Filename": "msk_impact_50k_2026_clinical_SAMPLE.parquet",
+      "Bytes": 1261688,
+      "SHA256": "a66ca81e0c6f5f5a71f4ba7030fa2c759add7bf3056f920aa636f8e578224004",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/reactome_metabolism_pathways.json",
+      "Filename": "reactome_metabolism_pathways.json",
+      "Bytes": 77931,
+      "SHA256": "f5e242be58fdbe33398ba44c2eff61ce535d876737ab1d79a3548152f5a8c2ac",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/CRISPR_supplemental_information_20260723.csv",
+      "Filename": "CRISPR_supplemental_information_20260723.csv",
+      "Bytes": 765643,
+      "SHA256": "02126d22c86b69d06d80d773d9cfdc3e358b9476199d91b29563a4187fc04ca8",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/curated_BAGEL_essential_genes_organoids_downsampling.csv",
+      "Filename": "curated_BAGEL_essential_genes_organoids_downsampling.csv",
+      "Bytes": 9692,
+      "SHA256": "7d4a0cca8b8fa83afd9d82aed4ccb77ba3450dd604502c2c27466543d27edec9",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/curated_BAGEL_non-essential_genes_organoids_downsampling.csv",
+      "Filename": "curated_BAGEL_non-essential_genes_organoids_downsampling.csv",
+      "Bytes": 22317,
+      "SHA256": "aca6a25862a614b705f4ce04e9e5026c9931782df9d8b61ab791dd49890d8917",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/data_CNV-genes_ALL-organoids.csv",
+      "Filename": "data_CNV-genes_ALL-organoids.csv",
+      "Bytes": 233836,
+      "SHA256": "811af3ba71e1c86cb56b88c2e49b2fb46c9ac9b5b79b99592f6e56581ec506fe",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/data_covariates_ALL-organoids.csv",
+      "Filename": "data_covariates_ALL-organoids.csv",
+      "Bytes": 7770,
+      "SHA256": "e57603e0ae26780ef112cbdbf063818dd17837858353894ba29e75f6936e9f64",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/data_RNAseq_ALL-organoids.csv",
+      "Filename": "data_RNAseq_ALL-organoids.csv",
+      "Bytes": 65275850,
+      "SHA256": "92859e18417c3737956236e6990f8001a0d2cc352890b9355b7ed9603b6a6b1e",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/model_dataset_availability_20260727.csv",
+      "Filename": "model_dataset_availability_20260727.csv",
+      "Bytes": 305142,
+      "SHA256": "4fc3a65df0c48f1ea6a01ff87fc5d77c20eb83e90b148a857c4c1cadd6c28159",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/model_list_20261013.csv",
+      "Filename": "model_list_20261013.csv",
+      "Bytes": 953924,
+      "SHA256": "5e2868d7c063dfd83b8965cbab60f7531f5089968107999e316a2a38e07da6d9",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/sanger_organoids/Organoids_fitness_scores_20260723.zip",
+      "Filename": "Organoids_fitness_scores_20260723.zip",
+      "Bytes": 21460577,
+      "SHA256": "7d44232fef08a39750861037886a1924f9780043685f5e78e1f08682c566c6e2",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/Subtype_Immune_Model_Based.txt.gz",
+      "Filename": "Subtype_Immune_Model_Based.txt.gz",
+      "Bytes": 51855,
+      "SHA256": "d8c6da1fd2f73ed1c5c0639c66c3928679026dcacd85b52edf3265c65eff6aa5",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/Survival_SupplementalTable_S1_20171025_xena_sp",
+      "Filename": "Survival_SupplementalTable_S1_20171025_xena_sp",
+      "Bytes": 2419504,
+      "SHA256": "a5e704158bb5c51cded8a368accd999dfb259d428e88bbb0c4386078c5df9617",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
+      "Relative_Path_In_Data": "external/TCGA.HRD_withSampleID.txt.gz",
+      "Filename": "TCGA.HRD_withSampleID.txt.gz",
+      "Bytes": 60850,
+      "SHA256": "6b5b7b79f6ab89c7ac28ae4bac6b3f1a6a4e1f1ceaa56587c1f67b43df77079f",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    },
+    {
+      "Dataset_Group": "Locked_Cohort_Partitions",
+      "Relative_Path_In_Data": "partitions/cohort_lock_manifest.json",
+      "Filename": "cohort_lock_manifest.json",
+      "Bytes": 32624,
+      "SHA256": "78f2bb9c9d3a1d6c12e29dfdf52b6b8080b72da8a1d95d461afe94a4deb241c1",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED"
+    }
+  ],
+  "blocked_external_endpoints": {
+    "https://depmap.org/portal/download/api/downloads": {
+      "http_status": 200,
+      "server": "nginx/1.28.3 (Ubuntu)",
+      "body_len": 4844,
+      "blocked": true
+    },
+    "https://depmap.org/portal/api/download/files": {
+      "http_status": 200,
+      "server": "nginx/1.28.3 (Ubuntu)",
+      "body_len": 4840,
+      "blocked": true
+    },
+    "https://depmap.org/portal/data_page/?tab=allData": {
+      "http_status": 200,
+      "server": "nginx/1.28.3 (Ubuntu)",
+      "body_len": 4844,
+      "blocked": true
+    }
+  },
+  "note": "Large DepMap/PRISM/Sanger CSVs live outside git in data/raw/ and data/external/; verified via exact SHA-256 above."
+}

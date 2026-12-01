@@ -1,0 +1,53 @@
+{
+  "evaluated_utc": "2026-12-01T15:23:11Z",
+  "frozen_protocol_sha256": "82c319a45385beae1731c508329256eb7af57500b5e177a9cae21babd781df3d",
+  "han_files_provenance": {
+    "MOESM4": {
+      "filename": "41586_2020_2099_MOESM4_ESM.xlsx",
+      "path": "data\\external\\han_2020_pmc7368463\\41586_2020_2099_MOESM4_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM4_ESM.xlsx",
+      "bytes": 9795,
+      "sha256": "afdaf7cc669f09f877d44f17aa89e20ee069bce94f9917e7a632a022d1f3fb94"
+    },
+    "MOESM5": {
+      "filename": "41586_2020_2099_MOESM5_ESM.xlsx",
+      "path": "data\\external\\han_2020_pmc7368463\\41586_2020_2099_MOESM5_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM5_ESM.xlsx",
+      "bytes": 910548,
+      "sha256": "cc22d683553bac7614505cffd5c8d0a662479c27d5bb5e2447637025167fb4d5"
+    },
+    "MOESM7": {
+      "filename": "41586_2020_2099_MOESM7_ESM.xlsx",
+      "path": "data\\external\\han_2020_pmc7368463\\41586_2020_2099_MOESM7_ESM.xlsx",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM7_ESM.xlsx",
+      "bytes": 473047,
+      "sha256": "b889c628df8c96593d78a51037dcfc93dc9a59940a00d4c4eafbd12ed5827df5"
+    }
+  },
+  "standard_qc_metrics": {
+    "moesm7_21raw_nnmd_min": -0.20269022314640428,
+    "moesm7_21raw_nnmd_mean": 0.5334758760806997,
+    "moesm5_h23_2d_nnmd": 1.1151266619923912,
+    "moesm5_h23_3d_nnmd": 0.8497997362217004
+  },
+  "w1_prespecified_gate_evaluation": {
+    "raw_21_format_accuracy": 0.47619047619047616,
+    "valid_3d_false_exclusion_rate": 1.0,
+    "w1_clears_prespecified_methods_manuscript_gate": false
+  },
+  "w2_post_benchmark_prototype_metrics": {
+    "raw_21_format_accuracy": 1.0,
+    "derived_15_rejected": 15,
+    "valid_3d_false_exclusion_rate": 0.0,
+    "within_study_repeats_caught": 11,
+    "exploratory_donor_overlaps_caught": 4,
+    "depmap_donor_overlaps_caught": 10,
+    "paired_diff_fdr05_hits": 2,
+    "unpaired_diff_fdr05_hits": 0,
+    "paired_3d_selective_nominal_hits": 9,
+    "unpaired_3d_selective_nominal_hits": 2,
+    "paired_9line_3d2d_vs_h23_invivo_gain_r": 0.2647912821648803,
+    "paired_9line_3d2d_vs_h23_invivo_gain_p": 4.41306293802522e-16
+  },
+  "SUBMISSION_VERDICT": "RECOMMEND_NARROWER_REPRODUCIBILITY_CASE_STUDY"
+}

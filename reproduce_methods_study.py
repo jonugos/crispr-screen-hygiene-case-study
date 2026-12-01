@@ -1,0 +1,124 @@
+"""Single entry-point reproduction script for the Methods Audit & External Benchmark study."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+MAN_PATH = ROOT / "manifests" / "data_manifest_sha256.json"
+PROTO_JSON = ROOT / "manifests" / "frozen_external_benchmark_protocol.json"
+PROTO_SHA = ROOT / "manifests" / "frozen_external_benchmark_protocol.sha256"
+EXPECTED_PROTO_SHA = "82c319a45385beae1731c508329256eb7af57500b5e177a9cae21babd781df3d"
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(8 * 1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def verify_inputs(data_dir: Path, allow_han_download: bool) -> None:
+    if not MAN_PATH.exists():
+        raise FileNotFoundError(f"Missing data manifest: {MAN_PATH}")
+    man = json.loads(MAN_PATH.read_text(encoding="utf-8"))
+    checked = 0
+    for rec in man["files"]:
+        rel = rec["Relative_Path_In_Data"]
+        p = data_dir / rel
+        if not p.exists():
+            if allow_han_download and rel.startswith("external/han_2020_pmc7368463/"):
+                print(f"[INFO] External Han et al. file missing locally ({rel}); Step 03 will fetch and verify it.")
+                continue
+            raise FileNotFoundError(f"Required input missing under --data-source ({data_dir}): {rel}")
+        # Verify lightweight and medium files strictly; verify full manifest via exact size + SHA for non-cached or <150MB files,
+        # and verify size match + SHA256 for all files so clean-checkout verification is cryptographic yet fast.
+        actual_size = p.stat().st_size
+        if actual_size != int(rec["Bytes"]):
+            raise RuntimeError(f"Byte-size mismatch for {rel}: actual={actual_size}, expected={rec['Bytes']}")
+        actual_sha = sha256_file(p)
+        if actual_sha != rec["SHA256"]:
+            raise RuntimeError(f"SHA-256 mismatch for {rel}: actual={actual_sha}, expected={rec['SHA256']}")
+        checked += 1
+    print(f"[VERIFIED] {checked} input/partition files matched exact byte sizes & SHA-256 checksums under {data_dir}")
+
+
+def clean_methods_outputs() -> None:
+    out_dir = ROOT / "results" / "methods_study"
+    if not out_dir.exists():
+        return
+    removed = 0
+    for p in out_dir.iterdir():
+        if p.is_file() and p.suffix.lower() in {".csv", ".json"}:
+            p.unlink()
+            removed += 1
+    print(f"[CLEAN] Removed {removed} generated CSV/JSON files from {out_dir} (manifests/ left untouched).")
+
+
+def run_step(script_rel: str, env: dict[str, str]) -> None:
+    script = ROOT / script_rel
+    print(f"\n>>> Running {script_rel} ...")
+    res = subprocess.run([sys.executable, str(script)], cwd=str(ROOT), env=env)
+    if res.returncode != 0:
+        raise RuntimeError(f"Step failed with exit code {res.returncode}: {script_rel}")
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Reproduce the Reproducibility Case Study & External Screen-Hygiene Benchmark.")
+    parser.add_argument(
+        "--data-source",
+        type=Path,
+        default=ROOT / "data",
+        help="Path to directory containing raw/, external/, and partitions/ subdirectories (default: ./data).",
+    )
+    parser.add_argument(
+        "--clean-output",
+        action="store_true",
+        help="Clear generated results/methods_study/*.csv and *.json outputs before running.",
+    )
+    args = parser.parse_args(argv)
+
+    data_dir = args.data_source.resolve()
+    if not data_dir.exists():
+        raise FileNotFoundError(f"--data-source directory does not exist: {data_dir}")
+
+    # Assert pre-frozen external protocol was never overwritten
+    proto_sha_actual = sha256_file(PROTO_JSON)
+    proto_sha_file = PROTO_SHA.read_text(encoding="utf-8").splitlines()[0].split()[0].strip()
+    assert proto_sha_actual == proto_sha_file == EXPECTED_PROTO_SHA, (
+        f"Frozen protocol integrity failure: {proto_sha_actual} != {EXPECTED_PROTO_SHA}"
+    )
+    print(f"[VERIFIED] Frozen external benchmark protocol intact ({proto_sha_actual[:16]}...).")
+
+    verify_inputs(data_dir, allow_han_download=True)
+
+    if args.clean_output:
+        clean_methods_outputs()
+
+    env = os.environ.copy()
+    env["OGC_DATA_DIR"] = str(data_dir)
+    env["PYTHONUTF8"] = "1"
+
+    steps = [
+        "src/methods_study/01_reconcile_record_and_evidence.py",
+        "src/methods_study/03_run_external_benchmark_han2020.py",
+        "src/methods_study/04_build_master_claims_and_manifests.py",
+        "src/methods_study/05_plot_methods_figure.py",
+        "src/methods_study/06_verify_methods_study.py",
+    ]
+    for s in steps:
+        run_step(s, env)
+
+    print("\n[SUCCESS] Methods study reproduction & verification completed cleanly (exit 0).")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
