@@ -25,7 +25,8 @@ ADV = RES / "adversarial"
 SEL = RES / "selectivity_pharmacology"
 FIG = ROOT / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
-ART = Path(r"<LOCAL_PATH_REDACTED>")
+_art_env = os.environ.get("OGC_ARTIFACT_DIR", "").strip()
+ART = Path(_art_env) if _art_env else None
 
 # Okabe-Ito colorblind-safe palette
 OI = {
@@ -63,7 +64,7 @@ def save_fig(fig: plt.Figure, stem: str) -> None:
     fig.savefig(png_path, dpi=300, bbox_inches="tight", facecolor="white")
     fig.savefig(pdf_path, bbox_inches="tight", facecolor="white")
     plt.close(fig)
-    if ART.exists():
+    if ART is not None and ART.exists():
         shutil.copy2(png_path, ART / png_path.name)
     print(f"Saved {png_path.name} and {pdf_path.name}")
 

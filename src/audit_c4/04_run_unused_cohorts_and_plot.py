@@ -34,7 +34,8 @@ EXT = ROOT / "data" / "external"
 RES = ROOT / "results"
 OUT = RES / "audit_c4"
 FIG = ROOT / "figures"
-ART = Path(r"<LOCAL_PATH_REDACTED>")
+_art_env = os.environ.get("OGC_ARTIFACT_DIR", "").strip()
+ART = Path(_art_env) if _art_env else None
 EXT.mkdir(parents=True, exist_ok=True)
 FIG.mkdir(parents=True, exist_ok=True)
 
@@ -319,7 +320,7 @@ def make_audit_figure(all_effects_df: pd.DataFrame) -> None:
         fp = FIG / f"audit_c4_cohort_effect_sizes{ext}"
         fig.savefig(fp, dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
-    if ART.exists():
+    if ART is not None and ART.exists():
         shutil.copy2(FIG / "audit_c4_cohort_effect_sizes.png", ART / "audit_c4_cohort_effect_sizes.png")
     print("Saved figures/audit_c4_cohort_effect_sizes.png/.pdf and copied PNG to artifact directory.")
 

@@ -2,7 +2,7 @@
 
 ## 1. Environment, Determinism, & Security Constraints
 - **Python Runtime:** Signed WindowsApps Python 3.13.12 (`uv`-managed virtual environment `.venv/`), pinned in `.python-version` to prevent unsigned-binary blocks (`WinError 4551`) under Windows Application Control.
-- **Blocked Binary Mitigation:** Two compiled C-extension `.pyd` modules (`statsmodels.tsa._innovations` and `sklearn.metrics._dist_metrics`) and `jupyter-nbconvert.exe` triggered OS App Control policy blocks. Every statistical estimator (HC3 OLS, Huber IRLS, DerSimonian–Laird random-effects meta-analysis, logistic propensity score, AIPW ATE, 1,000-replicate stratified bootstrap, VanderWeele E-values) was implemented cleanly in pure `numpy` + `scipy` inside `src/stats_utils.py` with exact unit verification, and Jupyter execution ran via `python -m nbconvert`.
+- **Blocked Binary Mitigation:** Two compiled C-extension `.pyd` modules (`statsmodels.tsa._innovations` and `sklearn.metrics._dist_metrics`) and `jupyter-nbconvert.exe` triggered OS App Control policy blocks. Every statistical estimator (HC3 OLS, Huber IRLS, DerSimonian–Laird random-effects meta-analysis, logistic propensity score, AIPW ATE, 1,000-replicate stratified bootstrap, VanderWeele E-values) was implemented cleanly in pure `numpy` + `scipy` inside [src/stats_utils.py](../src/stats_utils.py) with exact unit verification, and Jupyter execution ran via `python -m nbconvert`.
 - **Random Seed:** Fixed global `SEED = 20261130` for patient-grouped train/holdout splits and AIPW bootstraps.
 
 ## 2. Data Provenance & Zero-Leakage Cohort Partitioning (`src/01_fetch_and_partition.py`)

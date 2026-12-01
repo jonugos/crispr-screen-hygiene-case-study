@@ -1,8 +1,8 @@
 {
-  "lock_version": "v1.0.0",
-  "generated_utc": "2026-12-01T15:23:12Z",
+  "lock_version": "v1.1.0",
+  "generated_utc": "2026-12-01T15:56:10Z",
   "python_version": "3.13.14",
-  "python_executable": "./.venv\\Scripts\\python.exe",
+  "python_executable_name": "python.exe",
   "platform": "Windows-AMD64",
   "uv_version": "uv 0.13.9 (6b2d39dcc 2026-11-17 x86_64-pc-windows-msvc)",
   "pyproject_sha256": "ee83b09b3217534f2a4891f38fba96c2a71be562af544c94b5aea785c5b0a058",

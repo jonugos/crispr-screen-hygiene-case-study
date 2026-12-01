@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import shutil
 from pathlib import Path
 
@@ -14,7 +15,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "results" / "go_nogo_audit"
 FIG = ROOT / "figures"
-ART = Path(r"<LOCAL_PATH_REDACTED>")
+_art_env = os.environ.get("OGC_ARTIFACT_DIR", "").strip()
+ART = Path(_art_env) if _art_env else None
 FIG.mkdir(parents=True, exist_ok=True)
 
 OI = {
@@ -205,7 +207,7 @@ def main() -> None:
     for ext in (".png", ".pdf"):
         fig.savefig(FIG / f"go_nogo_c3_c2_audit{ext}", dpi=300, bbox_inches="tight", facecolor="white")
     plt.close(fig)
-    if ART.exists():
+    if ART is not None and ART.exists():
         shutil.copy2(FIG / "go_nogo_c3_c2_audit.png", ART / "go_nogo_c3_c2_audit.png")
     print("[OK] Saved figures/go_nogo_c3_c2_audit.png/.pdf and copied PNG to artifact dir.")
 

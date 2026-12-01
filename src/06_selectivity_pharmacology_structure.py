@@ -17,7 +17,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-ARTIFACT_DIR = Path(r"<LOCAL_PATH_REDACTED>")
+ARTIFACT_DIR = Path(os.environ.get("OGC_ARTIFACT_DIR", str(ROOT / "figures")))
 STRUCT_DIR = ARTIFACT_DIR / "structures"
 OUT_DIR = ROOT / "results" / "selectivity_pharmacology"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -27,7 +27,7 @@ PY = str(ROOT / ".venv" / "Scripts" / "python.exe")
 ENV = os.environ.copy()
 ENV["POLITE_HTTP_LOCK_DIR"] = str(ROOT / ".locks")
 
-SKILLS = Path(r"<LOCAL_PATH_REDACTED>")
+SKILLS = Path(os.environ.get("OGC_SKILLS_DIR", str(ROOT / "plugins")))
 GTEX_CLI = str(SKILLS / "genomics" / "skills" / "gtex_database" / "scripts" / "gtex_cli.py")
 HPA_CLI = str(SKILLS / "structural-biology" / "skills" / "human_protein_atlas_database" / "scripts" / "hpa_cli.py")
 OT_CLI = str(SKILLS / "genomics" / "skills" / "opentargets_database" / "scripts" / "query_opentargets.py")

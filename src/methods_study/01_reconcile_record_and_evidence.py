@@ -237,23 +237,40 @@ def run_1045_vs_1086_sensitivity(man: dict) -> pd.DataFrame:
 
 
 def build_protocol_timing_audit() -> pd.DataFrame:
-    def row(name: str, proto_p: Path | None, sha_p: Path | None, out_p: Path, prereq_raw: list[Path], note: str, wording: str) -> dict:
+    def git_has_commit(commit_hash: str) -> bool:
+        if not (ROOT / ".git").exists():
+            return False
+        res = subprocess.run(["git", "cat-file", "-e", f"{commit_hash}^{{commit}}"], cwd=str(ROOT), capture_output=True)
+        return res.returncode == 0
+
+    def row(
+        name: str,
+        proto_p: Path | None,
+        sha_p: Path | None,
+        out_p: Path,
+        prereq_desc: str,
+        git_commit: str | None,
+        note: str,
+        wording: str,
+    ) -> dict:
         proto_exists = proto_p is not None and proto_p.exists()
         proto_sha = sha256_file(proto_p) if proto_exists else ""
         rec_sha = sha_p.read_text(encoding="utf-8").splitlines()[0].split()[0].strip() if (sha_p and sha_p.exists()) else ""
-        raw_earlier = any(p.exists() and proto_exists and p.stat().st_mtime < proto_p.stat().st_mtime for p in prereq_raw)
-        predates_out = bool(proto_exists and out_p.exists() and proto_p.stat().st_mtime < out_p.stat().st_mtime)
+        git_verified = bool(git_commit and git_has_commit(git_commit))
         return {
             "Analysis_Protocol": name,
-            "Protocol_File": str(proto_p.relative_to(ROOT)) if proto_p and proto_p.exists() else "NONE",
-            "Protocol_mtime_UTC": iso_mtime(proto_p) if proto_exists else "NA",
-            "Recorded_or_Computed_SHA256": proto_sha[:16] if proto_sha else "NA",
+            "Protocol_File": str(proto_p.relative_to(ROOT)).replace("\\", "/") if proto_p and proto_p.exists() else "NONE",
+            "SHA256_Prefix": proto_sha[:16] if proto_sha else "NA",
             "SHA_Lock_Valid": (proto_sha == rec_sha) if (proto_sha and rec_sha) else False,
-            "Outcome_File": str(out_p.relative_to(ROOT)),
-            "Outcome_mtime_UTC": iso_mtime(out_p) if out_p.exists() else "MISSING",
-            "Local_Protocol_Predates_Outcome": predates_out,
-            "Raw_Inputs_Already_Cached_Prior_To_Lock": raw_earlier,
-            "External_Timestamp_Or_Git_Before_Run": "None (0 git commits prior to 2026-12-01T15Z methods freeze)",
+            "Outcome_File": str(out_p.relative_to(ROOT)).replace("\\", "/"),
+            "Prior_Input_State": prereq_desc,
+            "Git_PreDownload_Commit": git_commit or "None (0 git commits prior to methods freeze)",
+            "Git_PreDownload_Commit_Verified": git_verified,
+            "Outside_Reviewer_Timing_Verifiability": (
+                "GIT_VERIFIABLE_PRE_DOWNLOAD"
+                if git_verified
+                else "HOST_FILESYSTEM_ONLY_UNVERIFIABLE_FROM_FRESH_CLONE"
+            ),
             "Required_Timing_Classification": wording,
             "Notes": note,
         }
@@ -264,7 +281,8 @@ def build_protocol_timing_audit() -> pd.DataFrame:
             RES / "locked_confirmatory_protocol.json",
             None,
             RES / "confirmatory_functional_replication.csv",
-            [RAW / "CRISPRGeneEffect.csv", RES / "exploratory_broad2d_all_results.csv"],
+            "Exploratory & DepMap matrices already analyzed before Phase E split lock",
+            None,
             "src/03 overwrites locked_confirmatory_protocol.json on rerun; C4 (HMGCS1/SQLE->FDPS) was added after Exploratory Reactome scan.",
             "Retrospective / post-exploratory confirmation (not externally preregistered; protocol overwritten on rerun)",
         ),
@@ -273,17 +291,19 @@ def build_protocol_timing_audit() -> pd.DataFrame:
             AUDIT_C4 / "frozen_unused_cohort_protocol.json",
             AUDIT_C4 / "frozen_unused_cohort_protocol.sha256",
             AUDIT_C4 / "unused_cohorts_prospective_results.csv",
-            [RAW / "sanger_gene_effect.csv", DATA_DIR / "external" / "demeter2_unused106_fdps.csv"],
-            "Frozen 2026-12-01T11:40:42Z; outcomes saved 11:53:51Z. However, raw files were already cached on local disk with 0 git commits.",
-            "Internal pre-evaluation checksum lock (locally predates outcome CSV, externally unverified)",
+            "Sanger KY & CMP/DEMETER2 files already cached on host disk before 11:40:42Z lock",
+            None,
+            "Original host recorded lock 2026-12-01T11:40:42Z vs output 11:53:51Z, with 0 git commits; timing relies on original host filesystem metadata.",
+            "Internal pre-evaluation checksum lock (SHA-256 intact; timing unverifiable from fresh git clone)",
         ),
         row(
             "C4_Sanger_3D_Organoids_Dedup_N155",
             None,
             None,
             AUDIT_GNG / "authentic_organoid_pipeline_resolution.csv",
-            [EXT_ORG / "Organoids_fitness_scores_20260723.zip", EXT_ORG / "data_RNAseq_ALL-organoids.csv"],
-            "Evaluated at 13:01:14Z during Go/No-Go audit after Sanger organoids were downloaded; not included in the 11:40:42Z C4 frozen protocol.",
+            "Sanger organoid files downloaded during Go/No-Go audit before 13:01:14Z run",
+            None,
+            "Evaluated during Go/No-Go audit after C4 audit verdict; not part of the 11:40:42Z C4 frozen protocol.",
             "Retrospective post-verdict supplementary 3D check",
         ),
         row(
@@ -291,9 +311,20 @@ def build_protocol_timing_audit() -> pd.DataFrame:
             AUDIT_GNG / "frozen_c3_protocol.json",
             AUDIT_GNG / "frozen_c3_protocol.sha256",
             AUDIT_GNG / "c3_full_cohort_and_prospective_results.csv",
-            [EXT_ORG / "Organoids_fitness_scores_20260723.zip", EXT_ORG / "data_RNAseq_ALL-organoids.csv"],
-            "Frozen 12:56:52Z (weights/MUI from Exploratory N=567); outcomes saved 13:01:08Z. Organoid files cached at 12:54Z for coverage check.",
-            "Internal pre-evaluation checksum lock (locally predates outcome CSV, externally unverified)",
+            "CMP & Sanger organoid matrices cached before 12:56:52Z lock for outcome-blind coverage verification",
+            None,
+            "Original host recorded lock 12:56:52Z vs output 13:01:08Z with 0 git commits; weights frozen on Exploratory N=567.",
+            "Internal pre-evaluation checksum lock (SHA-256 intact; timing unverifiable from fresh git clone)",
+        ),
+        row(
+            "External_Benchmark_Han2020_Freeze",
+            ROOT / "manifests" / "frozen_external_benchmark_protocol.json",
+            ROOT / "manifests" / "frozen_external_benchmark_protocol.sha256",
+            OUT / "external_benchmark_han2020_summary.json",
+            "Han et al. (PMC7368463) MOESM4/5/7 files absent from repo (han_files_downloaded_before_freeze=false) at commit 451ac838",
+            "451ac83894d0aa63f54d90b061bad422d5db258b",
+            "Protocol SHA-256 82c319a45385 committed to git BEFORE downloading Springer Nature MOESM4/5/7 files.",
+            "Git-committed pre-download freeze (verifiable from git history on fresh checkout)",
         ),
     ]
     df_t = pd.DataFrame(p_rows)

@@ -68,7 +68,7 @@ def download_han_files(proto: dict) -> dict[str, dict]:
             dst.write_bytes(r.content)
         prov[key] = {
             "filename": fname,
-            "path": str(dst.relative_to(ROOT)) if dst.is_relative_to(ROOT) else str(dst),
+            "path": f"external/han_2020_pmc7368463/{fname}",
             "url": url,
             "bytes": int(dst.stat().st_size),
             "sha256": sha256_file(dst),
@@ -167,10 +167,29 @@ def main() -> None:
         w0_catches_exp = bool(short.upper() in exp_raw_names)
 
         # W1 (unmodified src/pipeline_hygiene.py)
-        # Raw string check: match exact raw uppercase token to CellLineName; Mapped ID check: calls verify_screen_growth_format
+        # Raw string check: match exact raw uppercase token to CellLineName (only 'a549' matches!).
         w1_raw_match = model_df.loc[model_df["CellLineName"].astype(str).str.upper() == short.upper(), "ModelID"].tolist() if is_raw else []
-        w1_raw_comp = mid_to_comp.get(w1_raw_match[0], "") if w1_raw_match else ""
+        w1_raw_mid = w1_raw_match[0] if w1_raw_match else ""
+        w1_raw_comp = mid_to_comp.get(w1_raw_mid, "") if w1_raw_mid else ""
         w1_raw_catches_exp = bool(w1_raw_comp and (w1_raw_comp in exp_comps))
+        w1_raw_3d_rejected = False
+        if true_fmt == "3D_Spheroid":
+            if w1_raw_mid:
+                try:
+                    verify_screen_growth_format("Han2020_W1_Raw", [w1_raw_mid], "3D_Organoid", model_df, ng3d_meta, screen_map, qc_df)
+                    w1_raw_fmt = "3D_Spheroid"
+                except AssertionError:
+                    w1_raw_fmt = "REJECTED_TRADITIONAL_2D"
+                    w1_raw_3d_rejected = True
+            else:
+                w1_raw_fmt = "UNRESOLVED_RAW_NAME_REJECTED"
+                w1_raw_3d_rejected = True
+        elif true_fmt == "InVivo_Xenograft":
+            w1_raw_fmt = "UNRESOLVED_RAW_NAME_REJECTED"
+        elif is_raw:
+            w1_raw_fmt = "2D_Monolayer" if w1_raw_mid else "UNRESOLVED_RAW_NAME"
+        else:
+            w1_raw_fmt = "NOT_DETECTED_AS_DERIVED"
 
         w1_mapped_3d_rejected = False
         if true_fmt == "3D_Spheroid" and true_mid:
@@ -186,7 +205,7 @@ def main() -> None:
             w1_mapped_fmt = "2D_Monolayer" if is_raw else "NOT_DETECTED_AS_DERIVED"
         w1_mapped_catches_exp = bool(true_mid and (mid_to_comp.get(true_mid, "") in exp_comps))
 
-        # W2 (post-benchmark refined)
+        # W2 (same-benchmark refined screen-level classifier)
         w2_rec = w2_map[col]
         w2_fmt = w2_rec["W2_Screen_Format"]
         w2_comp = w2_rec["Resolved_Donor_Component"]
@@ -205,6 +224,8 @@ def main() -> None:
             "QC_Pass": std_qc_pass,
             "W0_Format_Call": w0_fmt,
             "W0_Catches_Exploratory_Overlap": w0_catches_exp,
+            "W1_Raw_Format_Call": w1_raw_fmt,
+            "W1_Raw_Falsely_Excludes_3D": w1_raw_3d_rejected,
             "W1_Raw_Catches_Exploratory_Overlap": w1_raw_catches_exp,
             "W1_Mapped_Format_Call": w1_mapped_fmt,
             "W1_Mapped_Falsely_Excludes_3D": w1_mapped_3d_rejected,
@@ -224,71 +245,81 @@ def main() -> None:
     raw_sub = aud_df[aud_df["Is_Raw_Screen"]]
     der_sub = aud_df[~aud_df["Is_Raw_Screen"]]
     raw_3d_sub = aud_df[aud_df["Reference_True_Format"] == "3D_Spheroid"]
-
-    # Unique repeated donor pairs within raw 21 screens: 21 raw screens come from 10 unique donors -> 11 repeat screens
-    n_unique_donors_true = 10
-    n_repeated_within_true = len(raw_sub) - n_unique_donors_true
+    w1_raw_acc = float((raw_sub["W1_Raw_Format_Call"] == raw_sub["Reference_True_Format"]).mean())
+    w1_raw_acc_hits = int((raw_sub["W1_Raw_Format_Call"] == raw_sub["Reference_True_Format"]).sum())
+    w1_mapped_acc = float((raw_sub["W1_Mapped_Format_Call"] == raw_sub["Reference_True_Format"]).mean())
+    w1_mapped_acc_hits = int((raw_sub["W1_Mapped_Format_Call"] == raw_sub["Reference_True_Format"]).sum())
 
     wf_rows = [
         {
             "Workflow": "Standard_Screen_QC",
-            "Eval_Status": "BASELINE_QC",
-            "Raw_21_Format_Accuracy": 0.0,
+            "Eval_Status": "REAGENT_ESSENTIALITY_QC_BASELINE",
+            "Format_Classification_Scope": "OUT_OF_SCOPE_REAGENT_QC",
+            "Raw_21_Format_Accuracy": np.nan,
+            "Raw_21_Format_Summary": "N/A (outside NNMD QC scope)",
             "Raw_Format_Errors_Caught_of_11": 0,
             "Derived_15_Cols_Rejected": 0,
             "Valid_3D_Screens_Falsely_Excluded_of_10": 0,
             "Within_Study_Repeated_Donor_Screens_Caught_of_11": 0,
             "Exploratory_Donor_Overlaps_Caught_of_4": 0,
             "All_DepMap_Donor_Overlaps_Caught_of_10": 0,
-            "Notes": f"MOESM7 mean NNMD={raw_sub['QC_NNMD_Core50'].mean():.2f}; MOESM5 H23 2D NNMD={h23_2d_qc['nnmd']:.2f}, 3D NNMD={h23_3d_qc['nnmd']:.2f}. Confirms high reagent QC across all 21 raw screens; blind to format & overlap.",
+            "Notes": f"MOESM7 mean NNMD={raw_sub['QC_NNMD_Core50'].mean():.2f}; MOESM5 H23 2D NNMD={h23_2d_qc['nnmd']:.2f}, 3D NNMD={h23_3d_qc['nnmd']:.2f}. Measures reagent separation only; screen format & donor overlap are outside NNMD scope.",
         },
         {
             "Workflow": "W0_Original_PreAudit",
             "Eval_Status": "PRE_AUDIT_BASELINE",
+            "Format_Classification_Scope": "IN_SCOPE_MODEL_CATALOG_NEGATIVE_FILTER",
             "Raw_21_Format_Accuracy": float((raw_sub["W0_Format_Call"] == raw_sub["Reference_True_Format"]).mean()),
+            "Raw_21_Format_Summary": f"{int((raw_sub['W0_Format_Call'] == raw_sub['Reference_True_Format']).sum())}/21 ({100.0*(raw_sub['W0_Format_Call'] == raw_sub['Reference_True_Format']).mean():.1f}%)",
             "Raw_Format_Errors_Caught_of_11": 0,
             "Derived_15_Cols_Rejected": 0,
             "Valid_3D_Screens_Falsely_Excluded_of_10": 0,
             "Within_Study_Repeated_Donor_Screens_Caught_of_11": 0,
-            "Exploratory_Donor_Overlaps_Caught_of_4": int(raw_sub.loc[raw_sub["True_Overlaps_Exploratory_Donor"], "W0_Catches_Exploratory_Overlap"].sum() > 0),
-            "All_DepMap_Donor_Overlaps_Caught_of_10": 1,  # Only A549 exact string match
-            "Notes": "Model.csv GrowthPattern=='Adherent' causes 10/10 3D + 1/1 in-vivo mislabeling into '2D'; only exact 'A549' matches DepMap (misses H1437/H1792/H2009 prefix and JHU-028 sibling).",
+            "Exploratory_Donor_Overlaps_Caught_of_4": 0,
+            "All_DepMap_Donor_Overlaps_Caught_of_10": 1,
+            "Notes": "Model.csv GrowthPattern=='Adherent' causes 10/10 3D + 1/1 in-vivo mislabeling into '2D', 0/15 derived summary cols rejected, and 0/4 Exploratory overlaps caught without NCIH-prefix/PatientID resolution.",
         },
         {
             "Workflow": "W1_Audit_v1_Unmodified_RawString",
-            "Eval_Status": "PRESPECIFIED_PRIMARY",
-            "Raw_21_Format_Accuracy": 0.0,
+            "Eval_Status": "PRESPECIFIED_PRIMARY_UNMAPPED_RAW_NAMES",
+            "Format_Classification_Scope": "IN_SCOPE_MODEL_HISTORY_UNMAPPED",
+            "Raw_21_Format_Accuracy": w1_raw_acc,
+            "Raw_21_Format_Summary": f"{w1_raw_acc_hits}/21 ({100.0*w1_raw_acc:.1f}%; a549_2d only)",
             "Raw_Format_Errors_Caught_of_11": 0,
             "Derived_15_Cols_Rejected": 0,
-            "Valid_3D_Screens_Falsely_Excluded_of_10": 10,
-            "Within_Study_Repeated_Donor_Screens_Caught_of_11": 1,  # only A549 2D+3D by identical uppercase A549
-            "Exploratory_Donor_Overlaps_Caught_of_4": 1,  # only A549 -> PT-cqv92I -> JHU-028
+            "Valid_3D_Screens_Falsely_Excluded_of_10": int(raw_3d_sub["W1_Raw_Falsely_Excludes_3D"].sum()),
+            "Within_Study_Repeated_Donor_Screens_Caught_of_11": 1,
+            "Exploratory_Donor_Overlaps_Caught_of_4": int(raw_sub.loc[raw_sub["True_Overlaps_Exploratory_Donor"]].groupby("True_Donor_Component")["W1_Raw_Catches_Exploratory_Overlap"].any().sum()),
             "All_DepMap_Donor_Overlaps_Caught_of_10": 1,
-            "Notes": "Without manual NCIH-prefix mapping, raw strings only resolve A549 (catching A549<->JHU-028); verify_screen_growth_format requires IsNextGen==True so rejects 10/10 3D spheroid screens.",
+            "Notes": "Unmapped raw-name run resolves only A549 (catching 1/4 Exploratory overlap A549<->PT-cqv92I<->JHU-028, 1/11 repeat, 1/21 format match a549_2d; 0/21 if ACH IDs required), rejects 0/15 derived cols, and excludes 10/10 3D spheroid screens.",
         },
         {
             "Workflow": "W1_Audit_v1_Unmodified_MappedID",
             "Eval_Status": "PRESPECIFIED_PRIMARY_WITH_MANUAL_ID_MAP",
-            "Raw_21_Format_Accuracy": float((raw_sub["W1_Mapped_Format_Call"] == raw_sub["Reference_True_Format"]).mean()),
-            "Raw_Format_Errors_Caught_of_11": 1,  # flags in vivo or mismatches, but falsely rejects 3D spheroids too
+            "Format_Classification_Scope": "IN_SCOPE_MODEL_HISTORY_MAPPED",
+            "Raw_21_Format_Accuracy": w1_mapped_acc,
+            "Raw_21_Format_Summary": f"{w1_mapped_acc_hits}/21 ({100.0*w1_mapped_acc:.1f}%)",
+            "Raw_Format_Errors_Caught_of_11": 1,
             "Derived_15_Cols_Rejected": 0,
             "Valid_3D_Screens_Falsely_Excluded_of_10": int(raw_3d_sub["W1_Mapped_Falsely_Excludes_3D"].sum()),
             "Within_Study_Repeated_Donor_Screens_Caught_of_11": 11,
             "Exploratory_Donor_Overlaps_Caught_of_4": int(raw_sub.loc[raw_sub["True_Overlaps_Exploratory_Donor"]].groupby("True_Donor_Component")["W1_Mapped_Catches_Exploratory_Overlap"].any().sum()),
             "All_DepMap_Donor_Overlaps_Caught_of_10": int(raw_sub.loc[raw_sub["True_Overlaps_Any_DepMap_Donor"], "True_Donor_Component"].nunique()),
-            "Notes": "FAILS prespecified benchmark criterion: build_donor_derivative_components catches 4/4 Exploratory (10/10 DepMap, 11/11 within-study repeats) once ModelIDs are supplied, BUT verify_screen_growth_format rejects ALL 10/10 genuine 3D spheroid screens because host cell lines have IsTraditional2D==True!",
+            "Notes": "With the manual 10-line han_short_to_depmap_id map, W1 catches 4/4 Exploratory (10/10 DepMap, 11/11 repeats), STILL rejects 0/15 derived summary columns, and falsely excludes ALL 10/10 valid 3D spheroids (host lines are IsTraditional2D==True).",
         },
         {
             "Workflow": "W2_Refined_ScreenLevel",
-            "Eval_Status": "POST_BENCHMARK_PROTOTYPE",
+            "Eval_Status": "SAME_BENCHMARK_REFINEMENT_IN_SAMPLE",
+            "Format_Classification_Scope": "IN_SCOPE_SCREEN_LABELS_SAME_BENCHMARK_REFINED",
             "Raw_21_Format_Accuracy": float((raw_sub["W2_Format_Call"] == raw_sub["Reference_True_Format"]).mean()),
+            "Raw_21_Format_Summary": "21/21 (100.0%, same-benchmark refinement)",
             "Raw_Format_Errors_Caught_of_11": 11,
             "Derived_15_Cols_Rejected": int((der_sub["W2_Format_Call"] == "Derived_Summary_Contrast").sum()),
             "Valid_3D_Screens_Falsely_Excluded_of_10": 0,
             "Within_Study_Repeated_Donor_Screens_Caught_of_11": int(len(raw_sub) - len(w2_comp_screens)),
             "Exploratory_Donor_Overlaps_Caught_of_4": int(raw_sub.loc[raw_sub["True_Overlaps_Exploratory_Donor"]].groupby("True_Donor_Component")["W2_Catches_Exploratory_Overlap"].any().sum()),
-            "All_DepMap_Donor_Overlaps_Caught_of_10": 0,  # set accurately right below via w2_ov_depmap
-            "Notes": "Post-benchmark screen_hygiene_v2 separates assay culture format from cell-line origin, rejects all 15/15 derived columns, resolves H####<->NCIH#### & A549<->JHU-028, and preserves 10/10 3D spheroid screens.",
+            "All_DepMap_Donor_Overlaps_Caught_of_10": 0,
+            "Notes": "Post-benchmark refinement on Han et al.: uses screen-column suffix rules + H####->NCIH#### token harmonization; achieves 21/21 format, 15/15 derived rejection, 0/10 3D exclusion, and 4/4 Exploratory overlap on THIS same benchmark (untested on external data).",
         },
     ]
     w2_ov_depmap = len(set(w2_df["Resolved_Donor_Component"]) & all_depmap_paired_comps)
@@ -392,8 +423,10 @@ def main() -> None:
     down_df.to_csv(OUT / "external_benchmark_downstream_impact.csv", index=False)
 
     # Apply prespecified submission decision rule honestly on W1_Audit_v1_Unmodified!
-    w1_acc = float(wf_df.loc[wf_df["Workflow"] == "W1_Audit_v1_Unmodified_MappedID", "Raw_21_Format_Accuracy"].iloc[0])
-    w1_false_excl_rate = float(wf_df.loc[wf_df["Workflow"] == "W1_Audit_v1_Unmodified_MappedID", "Valid_3D_Screens_Falsely_Excluded_of_10"].iloc[0] / 10.0)
+    w1_raw_row = wf_df.loc[wf_df["Workflow"] == "W1_Audit_v1_Unmodified_RawString"].iloc[0]
+    w1_map_row = wf_df.loc[wf_df["Workflow"] == "W1_Audit_v1_Unmodified_MappedID"].iloc[0]
+    w1_acc = float(w1_map_row["Raw_21_Format_Accuracy"])
+    w1_false_excl_rate = float(w1_map_row["Valid_3D_Screens_Falsely_Excluded_of_10"] / 10.0)
     w1_clears = bool(w1_acc >= 0.90 and w1_false_excl_rate <= 0.05)
     verdict_str = "RECOMMEND_METHODS_MANUSCRIPT_WITH_EXTERNAL_BENCHMARK" if w1_clears else "RECOMMEND_NARROWER_REPRODUCIBILITY_CASE_STUDY"
 
@@ -402,17 +435,32 @@ def main() -> None:
         "frozen_protocol_sha256": (MAN_DIR / "frozen_external_benchmark_protocol.sha256").read_text(encoding="utf-8").splitlines()[0].split()[0],
         "han_files_provenance": prov,
         "standard_qc_metrics": {
+            "format_classification_scope": "OUT_OF_SCOPE_REAGENT_QC",
             "moesm7_21raw_nnmd_min": float(raw_sub["QC_NNMD_Core50"].min()),
             "moesm7_21raw_nnmd_mean": float(raw_sub["QC_NNMD_Core50"].mean()),
             "moesm5_h23_2d_nnmd": h23_2d_qc["nnmd"],
             "moesm5_h23_3d_nnmd": h23_3d_qc["nnmd"],
         },
-        "w1_prespecified_gate_evaluation": {
+        "w1_unmapped_raw_name_evaluation": {
+            "raw_21_format_accuracy": float(w1_raw_row["Raw_21_Format_Accuracy"]),
+            "derived_15_rejected": int(w1_raw_row["Derived_15_Cols_Rejected"]),
+            "valid_3d_false_exclusion_rate": float(w1_raw_row["Valid_3D_Screens_Falsely_Excluded_of_10"] / 10.0),
+            "within_study_repeats_caught_of_11": int(w1_raw_row["Within_Study_Repeated_Donor_Screens_Caught_of_11"]),
+            "exploratory_donor_overlaps_caught_of_4": int(w1_raw_row["Exploratory_Donor_Overlaps_Caught_of_4"]),
+            "depmap_donor_overlaps_caught_of_10": int(w1_raw_row["All_DepMap_Donor_Overlaps_Caught_of_10"]),
+        },
+        "w1_manual_mapped_id_evaluation": {
             "raw_21_format_accuracy": w1_acc,
+            "derived_15_rejected": int(w1_map_row["Derived_15_Cols_Rejected"]),
             "valid_3d_false_exclusion_rate": w1_false_excl_rate,
+            "within_study_repeats_caught_of_11": int(w1_map_row["Within_Study_Repeated_Donor_Screens_Caught_of_11"]),
+            "exploratory_donor_overlaps_caught_of_4": int(w1_map_row["Exploratory_Donor_Overlaps_Caught_of_4"]),
+            "depmap_donor_overlaps_caught_of_10": int(w1_map_row["All_DepMap_Donor_Overlaps_Caught_of_10"]),
             "w1_clears_prespecified_methods_manuscript_gate": w1_clears,
         },
-        "w2_post_benchmark_prototype_metrics": {
+        "w2_same_benchmark_refinement_metrics": {
+            "same_benchmark_refinement_only": True,
+            "independent_out_of_sample_validation": False,
             "raw_21_format_accuracy": 1.0,
             "derived_15_rejected": 15,
             "valid_3d_false_exclusion_rate": 0.0,
@@ -430,7 +478,7 @@ def main() -> None:
     }
     (OUT / "external_benchmark_han2020_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print("\n=== EXTERNAL BENCHMARK SUMMARY (Han et al. PMC7368463) ===")
-    print(wf_df[["Workflow", "Raw_21_Format_Accuracy", "Derived_15_Cols_Rejected", "Valid_3D_Screens_Falsely_Excluded_of_10", "Within_Study_Repeated_Donor_Screens_Caught_of_11", "Exploratory_Donor_Overlaps_Caught_of_4", "All_DepMap_Donor_Overlaps_Caught_of_10"]].to_string(index=False))
+    print(wf_df[["Workflow", "Raw_21_Format_Summary", "Derived_15_Cols_Rejected", "Valid_3D_Screens_Falsely_Excluded_of_10", "Within_Study_Repeated_Donor_Screens_Caught_of_11", "Exploratory_Donor_Overlaps_Caught_of_4", "All_DepMap_Donor_Overlaps_Caught_of_10"]].to_string(index=False))
     print("\n=== DOWNSTREAM IMPACT ===")
     print(down_df[["Workflow_Comparison", "Valid_3D_Screens_Available", "Diff_2D_vs_3D_FDR_lt_005", "3D_Selective_Genes_Nominal_p_lt_005"]].to_string(index=False))
     print("\nSUBMISSION VERDICT:", verdict_str)

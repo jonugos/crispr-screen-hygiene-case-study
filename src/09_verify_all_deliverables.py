@@ -3,13 +3,15 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
 import nbformat
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-ART = Path(r"<LOCAL_PATH_REDACTED>")
+ART_ENV = os.environ.get("OGC_ARTIFACT_DIR", "").strip()
+ART = Path(ART_ENV) if ART_ENV else None
 
 
 def main() -> None:
@@ -56,12 +58,14 @@ def main() -> None:
         for ext in [".png", ".pdf"]:
             fp = ROOT / "figures" / f"{stem}{ext}"
             assert fp.exists() and fp.stat().st_size > 10000, f"Missing figure: {fp}"
-        ap = ART / f"{stem}.png"
-        assert ap.exists() and ap.stat().st_size > 10000, f"Missing artifact PNG: {ap}"
-    for afn in ["grand_challenge_master_report.md", "scientific_manuscript_draft.md", "structures/pdb_00005kjz.cif"]:
-        ap = ART / afn
-        assert ap.exists() and ap.stat().st_size > 200, f"Missing artifact file: {ap}"
-    print("[OK] All 4 figures (PNG+PDF), artifact PNGs, structure CIF, and markdown artifacts verified")
+        if ART is not None and ART.exists():
+            ap = ART / f"{stem}.png"
+            assert ap.exists() and ap.stat().st_size > 10000, f"Missing artifact PNG: {ap}"
+    if ART is not None and ART.exists():
+        for afn in ["grand_challenge_master_report.md", "scientific_manuscript_draft.md", "structures/pdb_00005kjz.cif"]:
+            ap = ART / afn
+            assert ap.exists() and ap.stat().st_size > 200, f"Missing artifact file: {ap}"
+    print("[OK] All 4 figures (PNG+PDF) verified" + (" (+ artifact copies)." if (ART is not None and ART.exists()) else "."))
 
     # 5. Verify executed Jupyter notebook
     nb = nbformat.read(ROOT / "notebooks" / "cancer_discovery_walkthrough.ipynb", as_version=4)

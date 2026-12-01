@@ -11,8 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 NOV = ROOT / "results" / "novelty"
 NOV.mkdir(parents=True, exist_ok=True)
 PY = str(ROOT / ".venv" / "Scripts" / "python.exe")
-CT_SCRIPT = r"<LOCAL_PATH_REDACTED>"
-EPMC_SCRIPT = r"<LOCAL_PATH_REDACTED>"
+SKILLS = Path(os.environ.get("OGC_SKILLS_DIR", str(ROOT / "plugins")))
+CT_SCRIPT = str(SKILLS / "scientific-literature" / "skills" / "clinical_trials_database" / "scripts" / "clinical_trials_api.py")
+EPMC_SCRIPT = str(SKILLS / "scientific-literature" / "skills" / "literature_search_europepmc" / "scripts" / "europepmc_api.py")
 
 ENV = os.environ.copy()
 ENV["POLITE_HTTP_LOCK_DIR"] = str(ROOT / ".locks")

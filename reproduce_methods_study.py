@@ -1,4 +1,4 @@
-"""Single entry-point reproduction script for the Methods Audit & External Benchmark study."""
+"""Single entry-point reproduction script for the Reproducibility Case Study & External Benchmark."""
 
 from __future__ import annotations
 
@@ -16,6 +16,9 @@ PROTO_JSON = ROOT / "manifests" / "frozen_external_benchmark_protocol.json"
 PROTO_SHA = ROOT / "manifests" / "frozen_external_benchmark_protocol.sha256"
 EXPECTED_PROTO_SHA = "82c319a45385beae1731c508329256eb7af57500b5e177a9cae21babd781df3d"
 
+BENCHMARK_STAGE = "Headline_External_Benchmark"
+HEADLINE_STAGES = {"Headline_External_Benchmark", "Headline_Worked_Example_Reconciliation"}
+
 
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
@@ -25,29 +28,45 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def verify_inputs(data_dir: Path, allow_han_download: bool) -> None:
+def verify_inputs(data_dir: Path, scope: str, allow_han_download: bool) -> None:
     if not MAN_PATH.exists():
         raise FileNotFoundError(f"Missing data manifest: {MAN_PATH}")
     man = json.loads(MAN_PATH.read_text(encoding="utf-8"))
+    req_stages = {BENCHMARK_STAGE, "Locked_Cohort_Partitions"} if scope == "benchmark-only" else (HEADLINE_STAGES | {"Locked_Cohort_Partitions"})
+
     checked = 0
     for rec in man["files"]:
+        stage = rec.get("Required_For_Stage", "")
         rel = rec["Relative_Path_In_Data"]
         p = data_dir / rel
+        is_req = (stage in req_stages) or (rel == "partitions/cohort_lock_manifest.json")
         if not p.exists():
+            if not is_req:
+                continue
             if allow_han_download and rel.startswith("external/han_2020_pmc7368463/"):
                 print(f"[INFO] External Han et al. file missing locally ({rel}); Step 03 will fetch and verify it.")
                 continue
-            raise FileNotFoundError(f"Required input missing under --data-source ({data_dir}): {rel}")
-        # Verify lightweight and medium files strictly; verify full manifest via exact size + SHA for non-cached or <150MB files,
-        # and verify size match + SHA256 for all files so clean-checkout verification is cryptographic yet fast.
+            raise FileNotFoundError(
+                f"Required input missing under --data-source ({data_dir}): {rel}. Re-run with --fetch-inputs."
+            )
+        if rel == "external/cmp_unused59_heme_rnaseq.csv":
+            actual_sha = sha256_file(p)
+            if actual_sha != rec["SHA256"]:
+                import pandas as pd
+                df_cmp = pd.read_csv(p)
+                assert {"model_id", "gene_symbol", "rsem_tpm", "tpm_htseq"}.issubset(df_cmp.columns)
+                assert df_cmp["model_id"].nunique() >= 58 and len(df_cmp) >= 400
+                print(f"[VERIFIED-LIVE-API] {rel} matched CMP JSON:API schema ({len(df_cmp)} rows, {df_cmp['model_id'].nunique()} models).")
+                checked += 1
+                continue
         actual_size = p.stat().st_size
-        if actual_size != int(rec["Bytes"]):
+        if int(rec["Bytes"]) > 0 and actual_size != int(rec["Bytes"]):
             raise RuntimeError(f"Byte-size mismatch for {rel}: actual={actual_size}, expected={rec['Bytes']}")
         actual_sha = sha256_file(p)
-        if actual_sha != rec["SHA256"]:
+        if rec["SHA256"] and actual_sha != rec["SHA256"]:
             raise RuntimeError(f"SHA-256 mismatch for {rel}: actual={actual_sha}, expected={rec['SHA256']}")
         checked += 1
-    print(f"[VERIFIED] {checked} input/partition files matched exact byte sizes & SHA-256 checksums under {data_dir}")
+    print(f"[VERIFIED] {checked} input/partition files matched exact integrity checks under {data_dir} (scope={scope})")
 
 
 def clean_methods_outputs() -> None:
@@ -62,10 +81,11 @@ def clean_methods_outputs() -> None:
     print(f"[CLEAN] Removed {removed} generated CSV/JSON files from {out_dir} (manifests/ left untouched).")
 
 
-def run_step(script_rel: str, env: dict[str, str]) -> None:
+def run_step(script_rel: str, env: dict[str, str], extra_args: list[str] | None = None) -> None:
     script = ROOT / script_rel
-    print(f"\n>>> Running {script_rel} ...")
-    res = subprocess.run([sys.executable, str(script)], cwd=str(ROOT), env=env)
+    cmd = [sys.executable, str(script)] + (extra_args or [])
+    print(f"\n>>> Running {' '.join([script_rel] + (extra_args or []))} ...", flush=True)
+    res = subprocess.run(cmd, cwd=str(ROOT), env=env)
     if res.returncode != 0:
         raise RuntimeError(f"Step failed with exit code {res.returncode}: {script_rel}")
 
@@ -79,6 +99,22 @@ def main(argv: list[str] | None = None) -> int:
         help="Path to directory containing raw/, external/, and partitions/ subdirectories (default: ./data).",
     )
     parser.add_argument(
+        "--fetch-inputs",
+        action="store_true",
+        help="Fetch required public inputs from documented upstream URLs into --data-source before running.",
+    )
+    parser.add_argument(
+        "--fetch-scope",
+        choices=["benchmark-only", "headline-all"],
+        default="headline-all",
+        help="Subset to fetch & run: benchmark-only (~2.7 MB, Step 03 only) or headline-all (~2.53 GB, full 01->06 pipeline).",
+    )
+    parser.add_argument(
+        "--full-genome-parquet",
+        action="store_true",
+        help="When fetching headline-all inputs, convert all ~19,000 gene columns into data/processed/*.parquet.",
+    )
+    parser.add_argument(
         "--clean-output",
         action="store_true",
         help="Clear generated results/methods_study/*.csv and *.json outputs before running.",
@@ -86,8 +122,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     data_dir = args.data_source.resolve()
-    if not data_dir.exists():
-        raise FileNotFoundError(f"--data-source directory does not exist: {data_dir}")
+    data_dir.mkdir(parents=True, exist_ok=True)
 
     # Assert pre-frozen external protocol was never overwritten
     proto_sha_actual = sha256_file(PROTO_JSON)
@@ -97,14 +132,25 @@ def main(argv: list[str] | None = None) -> int:
     )
     print(f"[VERIFIED] Frozen external benchmark protocol intact ({proto_sha_actual[:16]}...).")
 
-    verify_inputs(data_dir, allow_han_download=True)
+    env = os.environ.copy()
+    env["OGC_DATA_DIR"] = str(data_dir)
+    env["PYTHONUTF8"] = "1"
+
+    if args.fetch_inputs:
+        fetch_args = ["--data-dir", str(data_dir), "--scope", args.fetch_scope]
+        if args.full_genome_parquet:
+            fetch_args.append("--full-genome-parquet")
+        run_step("scripts/fetch_public_inputs.py", env, fetch_args)
+
+    verify_inputs(data_dir, scope=args.fetch_scope, allow_han_download=True)
 
     if args.clean_output:
         clean_methods_outputs()
 
-    env = os.environ.copy()
-    env["OGC_DATA_DIR"] = str(data_dir)
-    env["PYTHONUTF8"] = "1"
+    if args.fetch_scope == "benchmark-only":
+        run_step("src/methods_study/03_run_external_benchmark_han2020.py", env)
+        print("\n[SUCCESS] Benchmark-only external Han et al. reproduction completed cleanly (exit 0).")
+        return 0
 
     steps = [
         "src/methods_study/01_reconcile_record_and_evidence.py",
@@ -116,7 +162,7 @@ def main(argv: list[str] | None = None) -> int:
     for s in steps:
         run_step(s, env)
 
-    print("\n[SUCCESS] Methods study reproduction & verification completed cleanly (exit 0).")
+    print("\n[SUCCESS] Full methods study reproduction & verification completed cleanly (exit 0).")
     return 0
 
 

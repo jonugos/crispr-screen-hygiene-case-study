@@ -1,8 +1,8 @@
 # Structured Research Operating Log
 
 **Project:** Grand Challenge — Discovering Novel Mechanisms and Therapeutic Vulnerabilities in Cancer  
-**Workspace:** `./`  
-**Artifact Directory:** `<LOCAL_PATH_REDACTED>`  
+**Workspace:** Repository root (`oncology-grand-challenge`)  
+**Figures Directory:** `figures/` (optional mirror via `OGC_ARTIFACT_DIR`)  
 **Random Seed (Partitioning & Bootstrap):** `20261130`
 
 ---
