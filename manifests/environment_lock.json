@@ -1,11 +1,11 @@
 {
   "lock_version": "v1.2.0",
-  "generated_utc": "2026-12-01T16:43:44Z",
+  "generated_utc": "2026-12-01T21:09:31Z",
   "python_version": "3.13.14",
   "python_executable_name": "python.exe",
   "platform": "Windows-AMD64",
   "uv_version": "uv 0.13.9 (6b2d39dcc 2026-11-17 x86_64-pc-windows-msvc)",
-  "pyproject_sha256": "ee83b09b3217534f2a4891f38fba96c2a71be562af544c94b5aea785c5b0a058",
+  "pyproject_sha256": "cdea17677c5152c4088e330d21f1b23aeb4f60f5b7c918e480367406074bd6f8",
   "uv_lock_sha256": "254e6a0eeb02b80a8e53321c16d3a2bd5cd89c0060ce9850e0e4fa55cece6e02",
   "seed": 20261130,
   "n_installed_packages": 126,

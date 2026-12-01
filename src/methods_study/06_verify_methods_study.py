@@ -227,19 +227,21 @@ def main() -> None:
             assert round(dpi[0]) == 300 and round(dpi[1]) == 300, f"Unexpected DPI in {tif_p}: {dpi}"
     print("[OK] PLOS One manuscript framing, verified GitHub URLs, and 300-DPI RGB TIFF figures verified.")
 
-    # 8. Assert ZERO local host paths or file-URI links across all tracked files + newly added submission files
+    # 8. Assert ZERO local host paths, secondary email, or file-URI links across tracked text/TOML & submission files
     local_pat = re.compile(
-        r"(" + "users" + r"\\" + "[a-z0-9._-]+" + r"|" + "users" + "/" + "[a-z0-9._-]+" + r"|" + "file:" + r"///" + r")",
+        r"([a-z]:" + r"\\" + r"users" + r"\\" + r"[a-z0-9._-]+|(?<![a-z0-9./:])/users/[a-z0-9._-]+|(?<![a-z0-9./:])/home/[a-z0-9._-]+|" + "file:" + r"///)",
         re.I,
     )
+    secondary_email = "jonugos" + "@" + "hotmail.com"
     scan_paths: list[Path] = []
     if (ROOT / ".git").exists():
         ls = subprocess.run(["git", "ls-files"], cwd=str(ROOT), capture_output=True, text=True, check=True)
         scan_paths.extend(ROOT / line for line in ls.stdout.splitlines() if line.strip())
     scan_paths.extend(p for p in SUB.rglob("*.md"))
-    scan_paths.extend([ROOT / "scripts" / "fetch_public_inputs.py", ROOT / "README.md"])
+    scan_paths.extend([ROOT / "pyproject.toml", ROOT / "scripts" / "fetch_public_inputs.py", ROOT / "README.md"])
     seen = set()
     offenders = []
+    email_offenders = []
     for p in scan_paths:
         rp = p.resolve()
         if rp in seen or not rp.exists() or rp.suffix.lower() in {".png", ".pdf", ".tif", ".tiff", ".parquet", ".zip", ".xlsx", ".csv"}:
@@ -248,8 +250,11 @@ def main() -> None:
         txt = rp.read_text(encoding="utf-8", errors="ignore")
         if local_pat.search(txt):
             offenders.append(str(p.relative_to(ROOT)))
+        if secondary_email in txt.lower():
+            email_offenders.append(str(p.relative_to(ROOT)))
     assert not offenders, f"Found local machine paths or file-URI links in repo files: {offenders}"
-    print(f"[OK] Zero local machine paths or file-URI links across {len(seen)} scanned repository files.")
+    assert not email_offenders, f"Found secondary personal email in repo files: {email_offenders}"
+    print(f"[OK] Zero local machine paths, secondary email, or file-URI links across {len(seen)} scanned repository files.")
 
 
 if __name__ == "__main__":

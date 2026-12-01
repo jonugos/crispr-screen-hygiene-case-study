@@ -1,9 +1,9 @@
 [project]
 name = "oncology-grand-challenge"
 version = "0.1.0"
-description = "Add your description here"
+description = "Reproducibility case study with a prespecified benchmark of CRISPR screen-format and donor-overlap hygiene"
 authors = [
-    { name = "jonugos", email = "248502828+jonugos@users.noreply.github.com" }
+    { name = "João Rocha-Gomes" }
 ]
 requires-python = ">=3.13"
 dependencies = [
