@@ -69,16 +69,18 @@ def verify_inputs(data_dir: Path, scope: str, allow_han_download: bool) -> None:
     print(f"[VERIFIED] {checked} input/partition files matched exact integrity checks under {data_dir} (scope={scope})")
 
 
-def clean_methods_outputs() -> None:
+def clean_methods_outputs(scope: str = "headline-all") -> None:
     out_dir = ROOT / "results" / "methods_study"
     if not out_dir.exists():
         return
     removed = 0
     for p in out_dir.iterdir():
         if p.is_file() and p.suffix.lower() in {".csv", ".json"}:
+            if scope == "benchmark-only" and not p.name.startswith("external_benchmark_"):
+                continue
             p.unlink()
             removed += 1
-    print(f"[CLEAN] Removed {removed} generated CSV/JSON files from {out_dir} (manifests/ left untouched).")
+    print(f"[CLEAN] Removed {removed} generated CSV/JSON files from {out_dir} (scope={scope}; manifests/ left untouched).")
 
 
 def run_step(script_rel: str, env: dict[str, str], extra_args: list[str] | None = None) -> None:
@@ -145,7 +147,7 @@ def main(argv: list[str] | None = None) -> int:
     verify_inputs(data_dir, scope=args.fetch_scope, allow_han_download=True)
 
     if args.clean_output:
-        clean_methods_outputs()
+        clean_methods_outputs(scope=args.fetch_scope)
 
     if args.fetch_scope == "benchmark-only":
         run_step("src/methods_study/03_run_external_benchmark_han2020.py", env)
