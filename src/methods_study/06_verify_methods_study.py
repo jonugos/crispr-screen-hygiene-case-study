@@ -10,6 +10,7 @@ import subprocess
 from pathlib import Path
 
 import pandas as pd
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = Path(os.environ.get("OGC_DATA_DIR", str(ROOT / "data")))
@@ -26,6 +27,7 @@ EXPECTED_FREEZE_COMMIT = "451ac83894d0aa63f54d90b061bad422d5db258b"
 
 def main() -> None:
     # 1. Required deliverables check (no dependence on original host artifact dir unless OGC_ARTIFACT_DIR set)
+    PLOS = SUB / "plos_one"
     required = [
         RES / "model_count_reconciliation.json",
         RES / "dropped_17_duplicate_models_detail.csv",
@@ -48,11 +50,31 @@ def main() -> None:
         FIG / "fig_methods_audit_and_external_benchmark.pdf",
         ROOT / "reproduce_methods_study.py",
         ROOT / "scripts" / "fetch_public_inputs.py",
+        ROOT / "src" / "methods_study" / "07_package_plos_one_submission.py",
         ROOT / "README.md",
         SUB / "MANUSCRIPT_REPRODUCIBILITY_CASE_STUDY.md",
         SUB / "COVER_LETTER.md",
         SUB / "DATA_AND_CODE_AVAILABILITY.md",
         SUB / "REVIEWER_REPRODUCTION_INSTRUCTIONS.md",
+        PLOS / "Manuscript_PLOS_One.md",
+        PLOS / "Cover_Letter_PLOS_One.md",
+        PLOS / "Author_Approval_Checklist_and_Declarations.md",
+        PLOS / "Fig1.tif",
+        PLOS / "Fig1.png",
+        PLOS / "Fig1.pdf",
+        PLOS / "S1_Fig_C3_C2_GoNoGo_Audit.tif",
+        PLOS / "S1_Fig_C3_C2_GoNoGo_Audit.png",
+        PLOS / "S2_Fig_C4_Cohort_Effect_Sizes.tif",
+        PLOS / "S2_Fig_C4_Cohort_Effect_Sizes.png",
+        PLOS / "S1_Table_Headline_Claims_Master_v1_2.csv",
+        PLOS / "S2_Table_External_Benchmark_Workflow_Comparison.csv",
+        PLOS / "S3_Table_External_Benchmark_Screen_Audit.csv",
+        PLOS / "S4_Table_External_Benchmark_Downstream_Impact.csv",
+        PLOS / "S5_Table_Protocol_Timing_Audit.csv",
+        PLOS / "S6_Table_All2D_1045_vs_1086_Sensitivity.csv",
+        PLOS / "S7_Table_ALAS1_Heme6_Cohort_Comparison.csv",
+        PLOS / "S1_File_Frozen_External_Benchmark_Protocol.json",
+        PLOS / "S2_File_Data_Manifest_SHA256.csv",
         ROOT / "docs" / "12_scientific_manuscript_draft.md",
         ROOT / "docs" / "methods_reproducibility_manuscript_v1.md",
         ROOT / "docs" / "go_nogo_final_audit.md",
@@ -79,9 +101,10 @@ def main() -> None:
     assert rec["arithmetic_identity_1045_plus_41_plus_17_eq_1103"] is True
     print("[OK] Exact DepMap 24Q4 model conservation verified (567+238+240+41+17 == 1,103; 1,045+41 == 1,086).")
 
-    # 3. Master claims table: 19 rows (v1.1.0), 0 nulls/NAs
+    # 3. Master claims table: 19 rows (v1.2.0), 0 nulls/NAs
     claims = pd.read_csv(RES / "headline_claims_master_v1.csv")
     assert len(claims) == 19, f"Expected 19 headline claims, got {len(claims)}"
+    assert (claims["Table_Version"].astype(str) == "v1.2.0").all(), "Expected Table_Version == v1.2.0 for all rows"
     for col in [
         "Claim_ID", "Cohort", "Input_Files_and_SHA256", "Supporting_Script",
         "Effect_Estimate", "CI95_Low", "CI95_High", "Reproduction_Status_From_Fresh_Checkout",
@@ -89,7 +112,7 @@ def main() -> None:
         assert claims[col].notna().all(), f"Null entry in claims col {col}"
         assert not (claims[col].astype(str) == "NA").any(), f"NA entry in claims col {col}"
     assert not claims["Input_Files_and_SHA256"].astype(str).str.contains("sha256:NA", regex=False).any()
-    print("[OK] headline_claims_master_v1.csv (v1.1.0) verified (19 rows, 0 nulls/NAs).")
+    print("[OK] headline_claims_master_v1.csv (v1.2.0) verified (19 rows, 0 nulls/NAs).")
 
     # 4. Pre-benchmark freeze SHA256 & git history check + protocol timing portability
     actual_sha = hashlib.sha256((MAN / "frozen_external_benchmark_protocol.json").read_bytes()).hexdigest()
@@ -146,21 +169,63 @@ def main() -> None:
             assert token in txt, f"Updated C4 verdict {p} missing token '{token}'"
     print(f"[OK] Updated C4 verdicts verified ({len(c4_docs)} files).")
 
-    # 7. Check manuscript, README, submission docs for required reconciliations and zero banned slogans
+    # 7. Check manuscript, README, submission docs for required reconciliations, PLOS One framing, verified GitHub URLs, and zero banned slogans
     check_docs = [
         ROOT / "docs" / "12_scientific_manuscript_draft.md",
         ROOT / "docs" / "methods_reproducibility_manuscript_v1.md",
         SUB / "MANUSCRIPT_REPRODUCIBILITY_CASE_STUDY.md",
+        SUB / "COVER_LETTER.md",
+        SUB / "DATA_AND_CODE_AVAILABILITY.md",
+        SUB / "REVIEWER_REPRODUCTION_INSTRUCTIONS.md",
+        PLOS / "Manuscript_PLOS_One.md",
+        PLOS / "Cover_Letter_PLOS_One.md",
+        PLOS / "Author_Approval_Checklist_and_Declarations.md",
         ROOT / "docs" / "go_nogo_final_audit.md",
         ROOT / "README.md",
     ]
     for p in check_docs:
         low = p.read_text(encoding="utf-8").lower()
-        for phrase in ["zero-leakage", "zero leakage", "synchronizes alas1", "culture synchronizes", "doubles alas1"]:
+        for phrase in [
+            "zero-leakage",
+            "zero leakage",
+            "synchronizes alas1",
+            "culture synchronizes",
+            "doubles alas1",
+            "registered benchmark post-mortem",
+            "<repo_url_or_path>",
+        ]:
             assert phrase not in low, f"Found disallowed phrase '{phrase}' in {p}"
     ms_low = (SUB / "MANUSCRIPT_REPRODUCIBILITY_CASE_STUDY.md").read_text(encoding="utf-8").lower()
-    for req_tok in ["0/15", "15/15", "1/4", "4/4", "outside", "same benchmark"]:
-        assert req_tok in ms_low, f"Manuscript missing required reconciliation token '{req_tok}'"
+    for req_tok in ["0/15", "15/15", "1/4", "4/4", "outside", "same benchmark", "reproducibility case study with a prespecified benchmark", "plos one"]:
+        assert req_tok in ms_low, f"Manuscript missing required token '{req_tok}'"
+    cl_low = (SUB / "COVER_LETTER.md").read_text(encoding="utf-8").lower()
+    for req_tok in ["reproducibility case study with a prespecified benchmark", "plos one"]:
+        assert req_tok in cl_low, f"Cover letter missing required token '{req_tok}'"
+
+    repo_url = "https://github.com/jonugos/crispr-screen-hygiene-case-study"
+    rel_tag = "v1.2.0-plos-one-submission"
+    for p in [
+        ROOT / "README.md",
+        SUB / "MANUSCRIPT_REPRODUCIBILITY_CASE_STUDY.md",
+        SUB / "COVER_LETTER.md",
+        SUB / "DATA_AND_CODE_AVAILABILITY.md",
+        SUB / "REVIEWER_REPRODUCTION_INSTRUCTIONS.md",
+        PLOS / "Manuscript_PLOS_One.md",
+        PLOS / "Cover_Letter_PLOS_One.md",
+    ]:
+        txt = p.read_text(encoding="utf-8")
+        assert repo_url in txt and rel_tag in txt, f"Missing verified GitHub URL or {rel_tag} in {p}"
+
+    for tif_p in (
+        PLOS / "Fig1.tif",
+        PLOS / "S1_Fig_C3_C2_GoNoGo_Audit.tif",
+        PLOS / "S2_Fig_C4_Cohort_Effect_Sizes.tif",
+    ):
+        with Image.open(tif_p) as im:
+            assert im.format == "TIFF" and im.mode == "RGB", f"Unexpected TIFF format/mode in {tif_p}: {im.format}/{im.mode}"
+            dpi = im.info.get("dpi", (0, 0))
+            assert round(dpi[0]) == 300 and round(dpi[1]) == 300, f"Unexpected DPI in {tif_p}: {dpi}"
+    print("[OK] PLOS One manuscript framing, verified GitHub URLs, and 300-DPI RGB TIFF figures verified.")
 
     # 8. Assert ZERO local host paths or file-URI links across all tracked files + newly added submission files
     local_pat = re.compile(
@@ -171,13 +236,13 @@ def main() -> None:
     if (ROOT / ".git").exists():
         ls = subprocess.run(["git", "ls-files"], cwd=str(ROOT), capture_output=True, text=True, check=True)
         scan_paths.extend(ROOT / line for line in ls.stdout.splitlines() if line.strip())
-    scan_paths.extend(p for p in SUB.glob("*.md"))
+    scan_paths.extend(p for p in SUB.rglob("*.md"))
     scan_paths.extend([ROOT / "scripts" / "fetch_public_inputs.py", ROOT / "README.md"])
     seen = set()
     offenders = []
     for p in scan_paths:
         rp = p.resolve()
-        if rp in seen or not rp.exists() or rp.suffix.lower() in {".png", ".pdf", ".parquet", ".zip", ".xlsx", ".csv"}:
+        if rp in seen or not rp.exists() or rp.suffix.lower() in {".png", ".pdf", ".tif", ".tiff", ".parquet", ".zip", ".xlsx", ".csv"}:
             continue
         seen.add(rp)
         txt = rp.read_text(encoding="utf-8", errors="ignore")

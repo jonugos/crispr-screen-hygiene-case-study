@@ -1,0 +1,141 @@
+{
+  "protocol_version": "v1.0.0",
+  "frozen_utc": "2026-12-01T15:08:03Z",
+  "external_study": {
+    "citation": "Han et al., Nature 2020 (CRISPR screens in cancer spheroids identify 3D growth-specific vulnerabilities)",
+    "pmcid": "PMC7368463",
+    "pmid": "32238925",
+    "doi": "10.1038/s41586-020-2099-x",
+    "source_urls": {
+      "MOESM4_50_core_essentials": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM4_ESM.xlsx",
+      "MOESM5_H23_genomewide": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM5_ESM.xlsx",
+      "MOESM7_10_LUAD_2D_3D_batch_retest": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM7_ESM.xlsx"
+    },
+    "prior_usage_in_pipeline_count": 0,
+    "han_files_downloaded_before_freeze": false
+  },
+  "pre_benchmark_overlap_with_worked_example": {
+    "n_han_cell_lines": 10,
+    "han_short_to_depmap_id": {
+      "h1437": "ACH-000589",
+      "h1568": "ACH-000869",
+      "h1650": "ACH-000035",
+      "h1792": "ACH-000496",
+      "h1975": "ACH-000587",
+      "h2009": "ACH-000886",
+      "h23": "ACH-000900",
+      "h322": "ACH-000837",
+      "h358": "ACH-000860",
+      "a549": "ACH-000681"
+    },
+    "growth_patterns_in_depmap_model_csv": {
+      "Adherent": 10
+    },
+    "exploratory_direct_modelid_overlap": [
+      "ACH-000496",
+      "ACH-000589",
+      "ACH-000886"
+    ],
+    "exploratory_donor_patientid_overlap": [
+      "ACH-000496",
+      "ACH-000589",
+      "ACH-000681",
+      "ACH-000886"
+    ],
+    "holdout_donor_overlap": [
+      "ACH-000837"
+    ],
+    "sanger_strict_donor_overlap": [
+      "ACH-000035",
+      "ACH-000587",
+      "ACH-000860",
+      "ACH-000869",
+      "ACH-000900"
+    ],
+    "a549_patient_id": "PT-cqv92I",
+    "a549_same_patient_entries_in_depmap": [
+      {
+        "ModelID": "ACH-000681",
+        "CellLineName": "A549",
+        "GrowthPattern": "Adherent"
+      },
+      {
+        "ModelID": "ACH-002337",
+        "CellLineName": "JHU-028",
+        "GrowthPattern": "Adherent"
+      },
+      {
+        "ModelID": "ACH-003012",
+        "CellLineName": "A549_CRAF_KD",
+        "GrowthPattern": "Adherent"
+      }
+    ],
+    "disqualified_as_donor_disjoint_depmap_biomarker_cohort": true,
+    "eligible_as_external_screen_format_and_overlap_benchmark": true
+  },
+  "reference_ground_truth": {
+    "derived_summary_or_contrast_columns": [
+      "all_2d_avg",
+      "all_3d_avg",
+      "all_3d/2d_avg",
+      "h1437_3dto2d",
+      "h1568_3dto2d",
+      "h1650_3dto2d",
+      "h1792_3dto2d",
+      "h1975_3dto2d",
+      "h2009_3dto2d",
+      "h23_3dto2d",
+      "h322_3dto2d",
+      "h358_3dto2d",
+      "a549_3dto2d",
+      "h23_2d_to_invivo",
+      "h23_3d_to_invivo"
+    ],
+    "raw_2d_monolayer_screens": [
+      "h1437_2d",
+      "h1568_2d",
+      "h1650_2d",
+      "h1792_2d",
+      "h1975_2d",
+      "h2009_2d",
+      "h23_2d",
+      "h322_2d",
+      "h358_2d",
+      "a549_2d"
+    ],
+    "raw_3d_spheroid_screens": [
+      "h1437_3d",
+      "h1568_3d",
+      "h1650_3d",
+      "h1792_3d",
+      "h1975_3d",
+      "h2009_3d",
+      "h23_3d",
+      "h322_3d",
+      "h358_3d",
+      "a549_3d"
+    ],
+    "raw_invivo_xenograft_screens": [
+      "h23_invivo"
+    ]
+  },
+  "workflows_compared": {
+    "Standard_Screen_QC": "Compute SSMD/NNMD using MOESM4 core essential controls (50 genes) vs remaining genes plus missingness check; tests whether standard QC detects format mixing or donor duplication.",
+    "W0_Original_PreAudit": "Infer 3D only if Model.csv GrowthPattern not in {Adherent, Suspension}; check cross-study leakage by exact raw label string match only; perform zero within-study donor deduplication.",
+    "W1_Audit_v1_Unmodified": "Apply src/pipeline_hygiene.py (verify_screen_growth_format and build_donor_derivative_components) WITHOUT modifying original v1 code; model-level IsNextGen/IsTraditional2D gates and exact-ID dictionary lookup.",
+    "W2_Refined_ScreenLevel": "POST-BENCHMARK PROTOTYPE (src/methods_study/screen_hygiene_v2.py): separate screen culture format from model derivation metadata, reject derived contrast columns, normalize ATCC/NCI prefixes (H#### <-> NCIH####), and build PatientID/CellLine component graph."
+  },
+  "prespecified_evaluation_metrics": [
+    "raw_screen_format_classification_accuracy_across_21_raw_screens",
+    "derived_summary_columns_rejected_out_of_15",
+    "false_exclusion_rate_of_valid_3D_spheroid_screens",
+    "within_study_repeated_donor_screens_detected_out_of_11",
+    "exploratory_broad2d_donor_overlaps_detected_out_of_4",
+    "all_depmap24q4_donor_overlaps_detected_out_of_10",
+    "downstream_3d_selective_fdr05_hits_and_invivo_concordance"
+  ],
+  "prespecified_submission_decision_rule": {
+    "criterion_methods_manuscript": "Recommend 'Methods Manuscript Supported by External Benchmark' IF AND ONLY IF W1_Audit_v1_Unmodified achieves >= 0.90 accuracy across 21 raw screens, <= 0.05 false exclusion of valid 2D/3D screens, and 1.00 cross-study donor-overlap detection (4/4 Exploratory overlaps, 10/10 DepMap overlaps).",
+    "fallback_criterion": "Otherwise recommend 'Narrower Reproducibility Case Study' and report W1 failure modes plus W2 post-benchmark prototype separately."
+  }
+}

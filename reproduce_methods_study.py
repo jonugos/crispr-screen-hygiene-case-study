@@ -157,6 +157,7 @@ def main(argv: list[str] | None = None) -> int:
         "src/methods_study/03_run_external_benchmark_han2020.py",
         "src/methods_study/04_build_master_claims_and_manifests.py",
         "src/methods_study/05_plot_methods_figure.py",
+        "src/methods_study/07_package_plos_one_submission.py",
         "src/methods_study/06_verify_methods_study.py",
     ]
     for s in steps:

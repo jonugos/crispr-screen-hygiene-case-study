@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import subprocess
 from pathlib import Path
 
 import pandas as pd
@@ -15,6 +16,17 @@ RES = ROOT / "results"
 FIG = ROOT / "figures"
 ART_ENV = os.environ.get("OGC_ARTIFACT_DIR", "").strip()
 ART = Path(ART_ENV) if ART_ENV else None
+
+
+def _is_clean_git_tracked(root: Path, *paths: Path) -> bool:
+    if not (root / ".git").exists():
+        return False
+    rels = [str(p.relative_to(root)).replace("\\", "/") for p in paths]
+    ls = subprocess.run(["git", "ls-files", "--error-unmatch", *rels], cwd=str(root), capture_output=True, text=True)
+    if ls.returncode != 0:
+        return False
+    st = subprocess.run(["git", "status", "--porcelain", "--", *rels], cwd=str(root), capture_output=True, text=True)
+    return st.returncode == 0 and not st.stdout.strip()
 
 
 def main() -> None:
@@ -58,9 +70,15 @@ def main() -> None:
     assert actual_sha == recorded_sha == "6538c3791ccb34adef7461cb411640348b0d97838b40236d15c60ea61b881f89", (
         f"SHA mismatch: actual={actual_sha}, recorded={recorded_sha}"
     )
-    assert os.stat(sha_file).st_mtime <= os.stat(c3_res).st_mtime, "frozen_c3_protocol.sha256 must not postdate c3 results!"
-    assert os.stat(sha_file).st_mtime <= os.stat(c3_oos).st_mtime, "frozen_c3_protocol.sha256 must not postdate c3 OOS results!"
-    print(f"[OK] Frozen C3 protocol SHA-256 ({actual_sha[:12]}) intact and mtime order valid (<= outcome).")
+    sha_mtime = os.stat(sha_file).st_mtime
+    res_mtime = os.stat(c3_res).st_mtime
+    oos_mtime = os.stat(c3_oos).st_mtime
+    if _is_clean_git_tracked(ROOT, sha_file, c3_res, c3_oos) and max(abs(sha_mtime - res_mtime), abs(sha_mtime - oos_mtime)) < 30.0:
+        print(f"[OK] Frozen C3 protocol SHA-256 ({actual_sha[:12]}) intact (clean git checkout mtime order; pre-git host mtime audited in protocol_timing_audit.csv).")
+    else:
+        assert sha_mtime <= res_mtime, "frozen_c3_protocol.sha256 must not postdate c3 results!"
+        assert sha_mtime <= oos_mtime, "frozen_c3_protocol.sha256 must not postdate c3 OOS results!"
+        print(f"[OK] Frozen C3 protocol SHA-256 ({actual_sha[:12]}) intact and mtime order valid (<= outcome).")
 
     # 2. Verify zero donor/derivative overlaps across all 4 mutually exclusive 2D cohorts
     hyg = pd.read_csv(RES / "cohort_overlap_hygiene.csv")

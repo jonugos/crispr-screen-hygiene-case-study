@@ -1,7 +1,7 @@
-# Screen-Level Format Verification Prevents False Exclusion of Valid 3D Spheroid CRISPR Screens: Reproducibility Case Study & External Benchmark
+# Screen-Level Format Verification Prevents False Exclusion of Valid 3D Spheroid CRISPR Screens: Reproducibility Case Study with a Prespecified Benchmark
 
-- **Release Baseline & Submission Tag:** Baseline `v1.0.0-methods-audit` $\to$ Submission release **`v1.1.0-case-study-submission`**
-- **Submission Decision:** **`RECOMMEND_NARROWER_REPRODUCIBILITY_CASE_STUDY`** — pre-frozen external testing on **Han et al. (*Nature* 2020, `PMC7368463`)** exposed an uncompensated failure in our own audit classifier (`W1`, `src/pipeline_hygiene.py`), which falsely excluded **`10/10` (`100%`) valid 3D spheroid screens** because host LUAD cell lines carry `IsTraditional2D == True` in `Model.csv`. A revised screen-level classifier (`W2`, `src/methods_study/screen_hygiene_v2.py`) recovers all `10/10` 3D screens (`21/21` format accuracy, `15/15` derived summary columns rejected) **on the same Han et al. benchmark used to refine it** and awaits independent out-of-sample testing in a future study.
+- **Public GitHub Repository & Submission Release:** [`https://github.com/jonugos/crispr-screen-hygiene-case-study`](https://github.com/jonugos/crispr-screen-hygiene-case-study) · ***PLOS One* Submission Release:** **`v1.2.0-plos-one-submission`** ([`releases/tag/v1.2.0-plos-one-submission`](https://github.com/jonugos/crispr-screen-hygiene-case-study/releases/tag/v1.2.0-plos-one-submission)) · Prior Human-Verified Benchmark Tag: `v1.1.0-case-study-submission` · Audit Baseline Tag: `v1.0.0-methods-audit`
+- **Target Journal & Submission Framing:** *PLOS One* Research Article — **Reproducibility case study with a prespecified benchmark** (`RECOMMEND_NARROWER_REPRODUCIBILITY_CASE_STUDY`). Pre-frozen external testing (`451ac838`, `SHA-256: 82c319a4`) on **Han et al. (*Nature* 2020, `PMC7368463`)** exposed an uncompensated failure in our own audit classifier (`W1`, `src/pipeline_hygiene.py`), which falsely excluded **`10/10` (`100%`) valid 3D spheroid screens** because host LUAD cell lines carry `IsTraditional2D == True` in `Model.csv`. A revised screen-level classifier (`W2`, `src/methods_study/screen_hygiene_v2.py`) recovers all `10/10` 3D screens (`21/21` format accuracy, `15/15` derived summary columns rejected) **on the same Han et al. benchmark used to refine it** and awaits independent out-of-sample testing in a future study.
 - **Worked-Example Leads Status (Unchanged):** **`C2` (`HLA-LOH / 6p21.3 -> TUBB4B`) and `C3` (`ALAS1 -> UROD`) remain CLOSED (`NO-GO`)**, and **`C4` (`HMGCS1 -> FDPS`) remains ON HOLD** per directive.
 
 ---
@@ -21,19 +21,23 @@
 ## Single-Command Reproduction for Outside Reviewers (Zero Local Cache Required)
 
 ```bash
-# 1. Fast benchmark-only reproduction (~2.7 MB, fetches Han et al. + DepMap/NextGen metadata):
+git clone https://github.com/jonugos/crispr-screen-hygiene-case-study.git
+cd crispr-screen-hygiene-case-study
+git checkout v1.2.0-plos-one-submission
+
+# 1. Fast benchmark-only reproduction (~2.7 MB, fetches Han et al. + DepMap/NextGen metadata; independently verified by human author):
 uv run --frozen python reproduce_methods_study.py --fetch-inputs --fetch-scope benchmark-only --clean-output
 
 # 2. Full zero-cache headline reproduction (~2.53 GB, fetches DepMap 24Q4 + Sanger SCORE + Sanger 3D Organoids + live CMP JSON:API):
 uv run --frozen python reproduce_methods_study.py --fetch-inputs --clean-output
 ```
 
-See detailed instructions, license terms, and exact reproduced-vs-cached boundaries in:
-- [`submission/MANUSCRIPT_REPRODUCIBILITY_CASE_STUDY.md`](submission/MANUSCRIPT_REPRODUCIBILITY_CASE_STUDY.md) · [`docs/methods_reproducibility_manuscript_v1.md`](docs/methods_reproducibility_manuscript_v1.md)
-- [`submission/COVER_LETTER.md`](submission/COVER_LETTER.md)
-- [`submission/DATA_AND_CODE_AVAILABILITY.md`](submission/DATA_AND_CODE_AVAILABILITY.md)
-- [`submission/REVIEWER_REPRODUCTION_INSTRUCTIONS.md`](submission/REVIEWER_REPRODUCTION_INSTRUCTIONS.md)
-- [`manifests/data_manifest_sha256.csv`](manifests/data_manifest_sha256.csv) (`47` tracked entries) · [`results/methods_study/headline_claims_master_v1.csv`](results/methods_study/headline_claims_master_v1.csv) (`19` claims, `v1.1.0`)
+See detailed instructions, *PLOS One* submission files, license terms, and exact reproduced-vs-cached boundaries in:
+- [`submission/MANUSCRIPT_REPRODUCIBILITY_CASE_STUDY.md`](submission/MANUSCRIPT_REPRODUCIBILITY_CASE_STUDY.md) · [`submission/plos_one/Manuscript_PLOS_One.md`](submission/plos_one/Manuscript_PLOS_One.md)
+- [`submission/COVER_LETTER.md`](submission/COVER_LETTER.md) · [`submission/plos_one/Cover_Letter_PLOS_One.md`](submission/plos_one/Cover_Letter_PLOS_One.md)
+- [`submission/plos_one/Author_Approval_Checklist_and_Declarations.md`](submission/plos_one/Author_Approval_Checklist_and_Declarations.md)
+- [`submission/DATA_AND_CODE_AVAILABILITY.md`](submission/DATA_AND_CODE_AVAILABILITY.md) · [`submission/REVIEWER_REPRODUCTION_INSTRUCTIONS.md`](submission/REVIEWER_REPRODUCTION_INSTRUCTIONS.md)
+- [`manifests/data_manifest_sha256.csv`](manifests/data_manifest_sha256.csv) (`47` tracked entries) · [`results/methods_study/headline_claims_master_v1.csv`](results/methods_study/headline_claims_master_v1.csv) (`19` claims, `v1.2.0`)
 
 ## Automated Verifiers (All Exit `0`)
 

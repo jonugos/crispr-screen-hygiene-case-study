@@ -184,7 +184,7 @@ def build_data_manifest() -> tuple[dict, dict[str, str]]:
 
     data_mode = "repo_local_data" if DATA_DIR.resolve() == (ROOT / "data").resolve() else "external_data_source"
     manifest = {
-        "manifest_version": "v1.1.0",
+        "manifest_version": "v1.2.0",
         "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "data_dir_mode": data_mode,
         "n_files": len(rows),
@@ -214,7 +214,7 @@ def build_environment_lock() -> dict:
     uv_lock = ROOT / "uv.lock"
     pyproj = ROOT / "pyproject.toml"
     env_info = {
-        "lock_version": "v1.1.0",
+        "lock_version": "v1.2.0",
         "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "python_version": sys.version,
         "python_executable_name": Path(sys.executable).name,
@@ -288,7 +288,7 @@ def build_master_claims_table(sha_lookup: dict[str, str]) -> pd.DataFrame:
         status: str,
     ) -> None:
         claims.append({
-            "Table_Version": "v1.1.0",
+            "Table_Version": "v1.2.0",
             "Claim_ID": cid,
             "Topic_or_Lead": lead,
             "Headline_Claim": claim,
@@ -546,7 +546,7 @@ def build_master_claims_table(sha_lookup: dict[str, str]) -> pd.DataFrame:
         "Valid_3D_False_Exclusion_Rate (Wilson 95% CI; Acc=1/21, DerivedRej=0/15, ExpOv=1/4)",
         float(w1_raw["Valid_3D_Screens_Falsely_Excluded_of_10"]) / 10.0, lo_w1r, hi_w1r, np.nan,
         "PreFrozen_External_Benchmark", REPRO_RAW,
-        f"Git pre-download freeze 451ac838 (SHA {han_sum['frozen_protocol_sha256'][:12]}). Raw strings match only exact CellLineName 'A549' (1/4 Exp overlap, 1/21 format, 0/15 derived rejected).",
+        f"Git pre-download freeze 451ac838 (SHA {han_sum['frozen_protocol_sha256'][:12]}). Raw strings match only exact CellLineName 'A549' (1/4 Exp overlap, 1/21 format, 0/15 derived rejected). Reproduced line-for-line by human author from fresh v1.1.0 clone (--fetch-scope benchmark-only).",
         "W1_UNMAPPED_FAILS_FORMAT_AND_OVERLAP",
     )
     add_claim(
@@ -558,7 +558,7 @@ def build_master_claims_table(sha_lookup: dict[str, str]) -> pd.DataFrame:
         "Valid_3D_False_Exclusion_Rate (Wilson 95% CI; Acc=10/21, DerivedRej=0/15, ExpOv=4/4)",
         float(w1_map["Valid_3D_Screens_Falsely_Excluded_of_10"]) / 10.0, lo_w1m, hi_w1m, np.nan,
         "PreFrozen_External_Benchmark", REPRO_RAW,
-        "Fails prespecified <=5% false-exclusion & >=90% accuracy criteria solely from cell-line IsTraditional2D==True history, motivating the narrower reproducibility case study.",
+        "Fails prespecified <=5% false-exclusion & >=90% accuracy criteria solely from cell-line IsTraditional2D==True history. Reproduced line-for-line by human author from fresh v1.1.0 clone (--fetch-scope benchmark-only).",
         "W1_MAPPED_FAILS_EXTERNAL_FORMAT_GATE",
     )
 
@@ -576,7 +576,7 @@ def build_master_claims_table(sha_lookup: dict[str, str]) -> pd.DataFrame:
         "Pearson_r_9line_3D2D_vs_H23_inVivo_gain (Fisher-z 95% CI, N=911)",
         r_invivo, r_ci_lo, r_ci_hi, w2_met["paired_9line_3d2d_vs_h23_invivo_gain_p"],
         "Same_Benchmark_Refinement_InSample", REPRO_RAW,
-        f"In-sample refinement on Han et al.: 0/10 false 3D exclusions, 21/21 format accuracy, 15/15 derived rejected ({w2_m['Raw_21_Format_Summary']}). Requires fresh multi-format dataset for out-of-sample validation.",
+        f"In-sample refinement on Han et al.: 0/10 false 3D exclusions, 21/21 format accuracy, 15/15 derived rejected ({w2_m['Raw_21_Format_Summary']}). Human author reproduced workflow comparison CSV line-for-line on clean v1.1.0 clone; requires fresh multi-format dataset for OOS validation.",
         "SAME_BENCHMARK_REFINEMENT_UNVALIDATED_OOS",
     )
 
@@ -591,7 +591,7 @@ def main() -> None:
     df_claims = build_master_claims_table(sha_lookup)
     print(f"[OK] Built data manifest: {manifest['n_files']} files ({manifest['n_verified_in_current_checkout']} verified locally) -> manifests/data_manifest_sha256.json/.csv")
     print(f"[OK] Built environment lock: {env_info['n_installed_packages']} packages -> manifests/environment_lock.json")
-    print(f"[OK] Built headline_claims_master_v1.csv: {len(df_claims)} versioned headline claims (v1.1.0)")
+    print(f"[OK] Built headline_claims_master_v1.csv: {len(df_claims)} versioned headline claims (v1.2.0)")
 
 
 if __name__ == "__main__":
