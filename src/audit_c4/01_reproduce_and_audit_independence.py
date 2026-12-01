@@ -115,8 +115,8 @@ def main() -> None:
         })
 
     sw_prov = {
-        "python_version": sys.version,
-        "platform": platform.platform(),
+        "python_version": sys.version.split()[0],
+        "platform": f"{platform.system()}-{platform.machine()}",
         "git_head": git_res.stdout.strip() if git_res.returncode == 0 else "NO_COMMITS_ON_MASTER",
         "git_untracked_or_dirty_count": len(git_stat.stdout.splitlines()),
         "packages": pkgs,

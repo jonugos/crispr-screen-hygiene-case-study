@@ -216,9 +216,9 @@ def build_environment_lock() -> dict:
     env_info = {
         "lock_version": "v1.2.0",
         "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "python_version": sys.version,
+        "python_version": sys.version.split()[0],
         "python_executable_name": Path(sys.executable).name,
-        "platform": platform.platform(),
+        "platform": f"{platform.system()}-{platform.machine()}",
         "uv_version": uv_ver,
         "pyproject_sha256": sha256_file(pyproj) if pyproj.exists() else "",
         "uv_lock_sha256": sha256_file(uv_lock) if uv_lock.exists() else "",
