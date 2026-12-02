@@ -326,6 +326,16 @@ def build_protocol_timing_audit() -> pd.DataFrame:
             "Protocol SHA-256 82c319a45385 committed to git BEFORE downloading Springer Nature MOESM4/5/7 files.",
             "Git-committed pre-download freeze (verifiable from git history on fresh checkout)",
         ),
+        row(
+            "Prospective_Benchmark_Zimmerman2025_W3_Freeze",
+            ROOT / "manifests" / "frozen_prospective_zimmerman2025_protocol.json",
+            ROOT / "manifests" / "frozen_prospective_zimmerman2025_protocol.sha256",
+            OUT / "multicohort_benchmark_summary.json",
+            "Zimmerman et al. (PMC11885535) MOESM3/4/5 files absent from repo (zimmerman_files_downloaded_before_freeze=false) at commit 2daf627b",
+            "2daf627b420851bc2cb016acb3501f5cc343e551",
+            "Protocol SHA-256 f931ab13273e and untouched screen_hygiene_v3.py (SHA-256 80ed68aed1e7) committed to git BEFORE downloading MOESM3/4/5.",
+            "Git-committed pre-download prospective W3 freeze (verifiable from git history on fresh checkout)",
+        ),
     ]
     df_t = pd.DataFrame(p_rows)
     df_t.to_csv(OUT / "protocol_timing_audit.csv", index=False)

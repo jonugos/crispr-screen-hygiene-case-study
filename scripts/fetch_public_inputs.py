@@ -1,11 +1,11 @@
 """Public Input Fetcher & Parquet Preprocessor for Outside Reviewer Reproduction.
 
 Downloads all publicly hosted raw inputs required for either:
-  - benchmark-only (7 files, ~2.7 MB): Han et al. PMC7368463 MOESM4/5/7 + DepMap 24Q4/NextGen metadata
-  - headline-all   (16 public files + git-tracked cohort_lock_manifest.json, ~2.53 GB): adds DepMap 24Q4 & Sanger SCORE/3D Organoid matrices + live Sanger CMP JSON:API RNA-seq
+  - benchmark-only (12 files, ~3.4 MB): Han et al. PMC7368463 MOESM4/5/7 + Neiswender et al. ng3d minipool + Zimmerman et al. PMC11885535 MOESM3/4/5 + DepMap/NextGen metadata
+  - headline-all   (21 public files + git-tracked cohort_lock_manifest.json, ~2.53 GB): adds DepMap 24Q4 & Sanger SCORE/3D Organoid matrices + live Sanger CMP JSON:API RNA-seq
 
 Also converts the downloaded CSVs into data/processed/*.parquet so reproduce_methods_study.py
-recomputes HC-01, HC-11, HC-17, HC-18, and HC-19 directly from raw public downloads with zero
+recomputes HC-01, HC-11, and HC-17 through HC-21 directly from raw public downloads with zero
 dependency on the original local cache.
 """
 
@@ -43,6 +43,8 @@ DIRECT_URLS: dict[str, str] = {
     "raw/ng3d_model_metadata.csv": "https://ndownloader.figshare.com/files/64494438",
     "raw/CRISPRScreenMap.csv": "https://ndownloader.figshare.com/files/51065159",
     "raw/AchillesScreenQCReport.csv": "https://ndownloader.figshare.com/files/51063569",
+    "raw/ng3d_minipool_chronos.csv": "https://ndownloader.figshare.com/files/64494480",
+    "raw/ng3d_minipool_serum_tests.csv": "https://ndownloader.figshare.com/files/64494498",
     "raw/CRISPRInferredModelGrowthRate.csv": "https://ndownloader.figshare.com/files/51065027",
     "raw/CRISPRInferredModelEfficacy.csv": "https://ndownloader.figshare.com/files/51064994",
     "raw/CRISPRGeneEffect.csv": "https://ndownloader.figshare.com/files/51064667",
@@ -52,6 +54,9 @@ DIRECT_URLS: dict[str, str] = {
     "external/han_2020_pmc7368463/41586_2020_2099_MOESM4_ESM.xlsx": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM4_ESM.xlsx",
     "external/han_2020_pmc7368463/41586_2020_2099_MOESM5_ESM.xlsx": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM5_ESM.xlsx",
     "external/han_2020_pmc7368463/41586_2020_2099_MOESM7_ESM.xlsx": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM7_ESM.xlsx",
+    "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM3_ESM.xlsx": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM3_ESM.xlsx",
+    "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM4_ESM.xlsx": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM4_ESM.xlsx",
+    "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM5_ESM.xlsx": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM5_ESM.xlsx",
     "external/sanger_organoids/data_CNV-genes_ALL-organoids.csv": "https://ndownloader.figshare.com/files/63130930",
     "external/sanger_organoids/data_RNAseq_ALL-organoids.csv": "https://ndownloader.figshare.com/files/63130957",
     "external/sanger_organoids/Organoids_fitness_scores_20260723.zip": "https://cog.sanger.ac.uk/cmp/download/Organoids_fitness_scores_20260723.zip",
@@ -62,9 +67,14 @@ BENCHMARK_RELS = [
     "raw/ng3d_model_metadata.csv",
     "raw/CRISPRScreenMap.csv",
     "raw/AchillesScreenQCReport.csv",
+    "raw/ng3d_minipool_chronos.csv",
+    "raw/ng3d_minipool_serum_tests.csv",
     "external/han_2020_pmc7368463/41586_2020_2099_MOESM4_ESM.xlsx",
     "external/han_2020_pmc7368463/41586_2020_2099_MOESM5_ESM.xlsx",
     "external/han_2020_pmc7368463/41586_2020_2099_MOESM7_ESM.xlsx",
+    "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM3_ESM.xlsx",
+    "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM4_ESM.xlsx",
+    "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM5_ESM.xlsx",
 ]
 
 HEADLINE_EXTRA_RELS = [

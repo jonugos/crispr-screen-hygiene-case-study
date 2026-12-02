@@ -1,0 +1,66 @@
+{
+  "benchmark_version": "v2.0.0",
+  "frozen_protocols": {
+    "B1_Han2020_protocol_sha256": "82c319a45385beae1731c508329256eb7af57500b5e177a9cae21babd781df3d",
+    "B3_Zimmerman2025_protocol_sha256": "f931ab13273eaeefba05baf97217caa9e849a39f1299159719fa138e23679ea7",
+    "W3_screen_hygiene_v3_sha256_verified_unmodified": "80ed68aed1e7c534bec1bb96f7cb8a5e47234fbd21a8a367b15bfc31eda9137e",
+    "Zimmerman2025_files_downloaded_before_freeze": false,
+    "git_pre_download_freeze_commits_present": {
+      "B1_Han2020_451ac838": true,
+      "B3_Zimmerman2025_2daf627b": true
+    }
+  },
+  "B1_Han2020_LUAD": {
+    "n_raw": 21,
+    "n_derived": 15,
+    "W3_format_hits": "21/21",
+    "W3_derived_rejected": "15/15",
+    "W3_depmap_overlaps": "10/10 (4/4 Exploratory)",
+    "paired_fdr05_hits": 2,
+    "h23_3d2d_vs_invivo_r": 0.2647912821648803,
+    "h23_3d2d_vs_invivo_p": 4.41306293802522e-16
+  },
+  "B2_Neiswender2026_2x2": {
+    "n_raw": 18,
+    "W0_format_hits": "7/18 (38.9%; 7/7 Adh_Dome + 4/4 Org_Plastic bidirectional error)",
+    "W1_Mapped_format_hits": "7/18 (38.9%; rejects 7/7 Adh_Dome + 3052 + 2/2 Org_Plastic)",
+    "W2_format_hits": "0/18 (0.0%; complete out-of-sample collapse)",
+    "W3_format_hits": "18/18 (100.0%; 11 Dome + 7 Plastic)",
+    "W3_donors_resolved": "7/7 (4/4 DepMap 24Q4, 6/6 cataloged ACH IDs, 1/1 Exploratory ACH-000178)",
+    "W0_Org_vs_Adh_spurious_FDR05": 4,
+    "W0_vs_true_Dome_Plastic_corr_r": -0.11512077877436662,
+    "SQLE_W0_contrast": -1.0055374259499998,
+    "SQLE_W0_FDR": 0.03186158855591023,
+    "SQLE_true_Dome_Plastic_contrast": -0.2645632207142857,
+    "SQLE_true_Dome_Plastic_p": 0.142040435248458,
+    "SQLE_serum_free_vs_serum_FDR": 0.03940413,
+    "SQLE_serum_free_minus_serum": -0.975359367
+  },
+  "B3_Zimmerman2025_PDAC_Prospective": {
+    "n_raw": 60,
+    "n_genes": 132,
+    "mean_positive_control_NNMD": 1.34859962986299,
+    "W3_autonomous_xlsx_tables_parsed_blank_A1": 0,
+    "W0_format_hits": "20/60 (33.3%; 40/40 Male/Female xenografts mislabeled 2D)",
+    "W1_Mapped_format_hits": "20/60 (33.3%; 40/40 xenografts rejected)",
+    "W2_format_hits": "0/60 (0.0%; complete OOS failure)",
+    "W3_HeaderOnly_depmap_overlaps": "5/5 (100% across all 60 cols)",
+    "W3_HeaderOnly_format_hits": "0/60 (0.0% recall, 0/40 false-2D contamination; exposes InVitro1 boundary & Male/Female host-sex headers)",
+    "W3_WithSampleMeta_format_hits": "60/60 (100.0%; 20 InVitro=2D + 40 Male/Female=InVivo via MOESM4 TimePt/tumor map)",
+    "blocked_InVivo_vs_InVitro_FDR05_hits": 17,
+    "AP2S1_InVitro_Mean": -1.4827951758703048,
+    "AP2S1_InVivo_Mean": 0.501157577046804,
+    "AP2S1_Delta_Blocked": 1.9839527529171082,
+    "AP2S1_FDR_Blocked": 5.463372244141516e-09,
+    "AP2S1_W0_Pooled_Mean": -0.16016000725889887,
+    "AP2M1_InVitro_Mean": -1.3995772109548645,
+    "AP2M1_InVivo_Mean": 0.41255094667015024,
+    "AP2M1_Delta_Blocked": 1.8121281576250143,
+    "AP2M1_FDR_Blocked": 5.463372244141516e-09,
+    "AP2M1_W0_Pooled_Mean": -0.19149177253818792,
+    "PTEN_InVitro_Mean": -0.4943331754794745,
+    "PTEN_InVivo_Mean": 1.1642517289159646,
+    "PTEN_Delta_Blocked": 1.6585849043954388,
+    "PTEN_FDR_Blocked": 9.764442351897621e-05
+  }
+}

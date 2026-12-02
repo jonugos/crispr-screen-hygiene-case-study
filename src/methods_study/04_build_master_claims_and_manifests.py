@@ -1,4 +1,4 @@
-"""Methods Study Step 4: Build versioned headline_claims_master_v1.csv (v1.1.0), 47-file data_manifest_sha256.*, and environment_lock.*"""
+"""Methods Study Step 4: Build versioned headline_claims_master_v1.csv (v2.0.0), 50-file data_manifest_sha256.*, and environment_lock.*"""
 
 from __future__ import annotations
 
@@ -40,9 +40,14 @@ def public_route_metadata(rel: str) -> tuple[str, str, str]:
         "raw/ng3d_model_metadata.csv": "Figshare Article 29472362 (https://ndownloader.figshare.com/files/64494438)",
         "raw/CRISPRScreenMap.csv": "Figshare Plus DOI 10.25452/figshare.plus.27993248 (https://ndownloader.figshare.com/files/51065159)",
         "raw/AchillesScreenQCReport.csv": "Figshare Plus DOI 10.25452/figshare.plus.27993248 (https://ndownloader.figshare.com/files/51063569)",
+        "raw/ng3d_minipool_chronos.csv": "Figshare Article 29472362 (https://ndownloader.figshare.com/files/64494480)",
+        "raw/ng3d_minipool_serum_tests.csv": "Figshare Article 29472362 (https://ndownloader.figshare.com/files/64494498)",
         "external/han_2020_pmc7368463/41586_2020_2099_MOESM4_ESM.xlsx": "Springer Nature OA PMC7368463 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM4_ESM.xlsx)",
         "external/han_2020_pmc7368463/41586_2020_2099_MOESM5_ESM.xlsx": "Springer Nature OA PMC7368463 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM5_ESM.xlsx)",
         "external/han_2020_pmc7368463/41586_2020_2099_MOESM7_ESM.xlsx": "Springer Nature OA PMC7368463 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-020-2099-x/MediaObjects/41586_2020_2099_MOESM7_ESM.xlsx)",
+        "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM3_ESM.xlsx": "Springer Nature OA PMC11885535 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM3_ESM.xlsx)",
+        "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM4_ESM.xlsx": "Springer Nature OA PMC11885535 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM4_ESM.xlsx)",
+        "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM5_ESM.xlsx": "Springer Nature OA PMC11885535 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM5_ESM.xlsx)",
     }
     worked_example_raw = {
         "raw/CRISPRGeneEffect.csv": "Figshare Plus DOI 10.25452/figshare.plus.27993248 (https://ndownloader.figshare.com/files/51064667)",
@@ -100,6 +105,8 @@ def public_route_metadata(rel: str) -> tuple[str, str, str]:
 
     if "han_2020_pmc7368463" in rel:
         lic = "CC BY 4.0 (Nature OA ESM; fetch from Springer Nature URL)"
+    elif "zimmerman_2025_pmc11885535" in rel:
+        lic = "CC BY 4.0 (Nature Communications OA ESM; fetch from Springer Nature URL)"
     elif "sanger_organoids" in rel or "cmp_" in rel or "sanger_" in rel:
         lic = "CC BY 4.0 (Wellcome Sanger CMP / Figshare 28339340 & 14461980; fetch from upstream, not mirrored in git)"
     elif "msk_" in rel:
@@ -184,7 +191,7 @@ def build_data_manifest() -> tuple[dict, dict[str, str]]:
 
     data_mode = "repo_local_data" if DATA_DIR.resolve() == (ROOT / "data").resolve() else "external_data_source"
     manifest = {
-        "manifest_version": "v1.2.0",
+        "manifest_version": "v2.0.0",
         "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "data_dir_mode": data_mode,
         "n_files": len(rows),
@@ -192,7 +199,7 @@ def build_data_manifest() -> tuple[dict, dict[str, str]]:
         "files": rows,
         "blocked_external_endpoints": blocked_endpoints,
         "note": (
-            "Authoritative 47-file catalog with exact byte sizes, SHA-256 checksums, public acquisition URLs, and license terms. "
+            "Authoritative 50-file catalog with exact byte sizes, SHA-256 checksums, public acquisition URLs, and license terms. "
             "Large DepMap/PRISM/Sanger matrices are fetched on demand from upstream DOIs via scripts/fetch_public_inputs.py."
         ),
     }
@@ -214,7 +221,7 @@ def build_environment_lock() -> dict:
     uv_lock = ROOT / "uv.lock"
     pyproj = ROOT / "pyproject.toml"
     env_info = {
-        "lock_version": "v1.2.0",
+        "lock_version": "v2.0.0",
         "generated_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "python_version": sys.version.split()[0],
         "python_executable_name": Path(sys.executable).name,
@@ -288,7 +295,7 @@ def build_master_claims_table(sha_lookup: dict[str, str]) -> pd.DataFrame:
         status: str,
     ) -> None:
         claims.append({
-            "Table_Version": "v1.2.0",
+            "Table_Version": "v2.0.0",
             "Claim_ID": cid,
             "Topic_or_Lead": lead,
             "Headline_Claim": claim,
@@ -576,8 +583,41 @@ def build_master_claims_table(sha_lookup: dict[str, str]) -> pd.DataFrame:
         "Pearson_r_9line_3D2D_vs_H23_inVivo_gain (Fisher-z 95% CI, N=911)",
         r_invivo, r_ci_lo, r_ci_hi, w2_met["paired_9line_3d2d_vs_h23_invivo_gain_p"],
         "Same_Benchmark_Refinement_InSample", REPRO_RAW,
-        f"In-sample refinement on Han et al.: 0/10 false 3D exclusions, 21/21 format accuracy, 15/15 derived rejected ({w2_m['Raw_21_Format_Summary']}). Human author reproduced workflow comparison CSV line-for-line on clean v1.1.0 clone; requires fresh multi-format dataset for OOS validation.",
+        f"In-sample refinement on Han et al.: 0/10 false 3D exclusions, 21/21 format accuracy, 15/15 derived rejected ({w2_m['Raw_21_Format_Summary']}). W3 matches 21/21 & 15/15 on B1 automatically.",
         "SAME_BENCHMARK_REFINEMENT_UNVALIDATED_OOS",
+    )
+
+    # 8. Multi-Cohort Extension: B2 (Neiswender 2026 2x2 Crossover) & Pre-Frozen Prospective B3 (Zimmerman 2025 PDAC)
+    mc_sum = json.loads((OUT / "multicohort_benchmark_summary.json").read_text(encoding="utf-8"))
+    b2_s = mc_sum["B2_Neiswender2026_2x2"]
+    b3_s = mc_sum["B3_Zimmerman2025_PDAC_Prospective"]
+
+    lo_w3b2, hi_w3b2 = wilson_ci95(18.0, 18.0)
+    add_claim(
+        "HC-20", "Multicohort_Benchmark_B2_Neiswender2026",
+        "On Neiswender 2026 2x2 Plastic/Dome crossover (18 screens), Han-tuned W2 collapses to 0/18 (0.0%), model-origin W0 errors bidirectionally (7/18=38.9%) fabricating 4 FDR<0.05 artifacts (RPS4X, SQLE, r=-0.115), and W3 routes 18/18 (100%).",
+        "B2_Neiswender2026_2x2 (18 screens; 1,000 genes)", 18,
+        s_tag("ng3d_minipool_chronos.csv", "ng3d_minipool_serum_tests.csv", "ng3d_model_metadata.csv", "Model.csv"),
+        "src/methods_study/08_run_multicohort_benchmark.py; src/methods_study/screen_hygiene_v3.py",
+        "W3_Raw_18Screen_Format_Accuracy (Wilson 95% CI; W2=0/18, W0=7/18)",
+        1.0, lo_w3b2, hi_w3b2, np.nan,
+        "External_MultiCohort_2x2_Evaluation", REPRO_RAW,
+        f"W0 Org-vs-Adh grouping erases 7/7 Adh_Dome + 4/4 Org_Plastic and produces spurious SQLE (Delta={b2_s['SQLE_W0_contrast']:+.2f}, FDR={b2_s['SQLE_W0_FDR']:.3f}) actually driven by serum-free media (FDR={b2_s['SQLE_serum_free_vs_serum_FDR']:.3f}; true Dome-Plastic p={b2_s['SQLE_true_Dome_Plastic_p']:.3f}).",
+        "BIDIRECTIONAL_FAILURE_PROVEN_W3_CURES",
+    )
+
+    lo_w3b3, hi_w3b3 = wilson_ci95(40.0, 40.0)
+    add_claim(
+        "HC-21", "Prospective_Benchmark_B3_Zimmerman2025",
+        "Unmodified W3 (frozen pre-download in git 2daf627b) resolves 5/5 PDAC DepMap donors & avoids 40/40 false-2D xenograft calls on Zimmerman 2025 (60 screens); exposes blank-A1 + Male/Female header-only abstention (0/60) vs 60/60 with MOESM4 metadata recovering AP2S1/AP2M1/PTEN.",
+        "B3_Zimmerman2025_PDAC (60 screens; 132 genes)", 60,
+        s_tag("41467_2025_57521_MOESM5_ESM.xlsx", "41467_2025_57521_MOESM3_ESM.xlsx", "41467_2025_57521_MOESM4_ESM.xlsx", "Model.csv"),
+        "src/methods_study/08_run_multicohort_benchmark.py; src/methods_study/screen_hygiene_v3.py",
+        "Valid_InVivo_Retention_WithSampleMeta (40/40; AP2S1 Delta=+1.984, PTEN Delta=+1.659)",
+        1.0, lo_w3b3, hi_w3b3, b3_s["AP2S1_FDR_Blocked"],
+        "Git_PreDownload_Prospective_Freeze_2daf627b", REPRO_RAW,
+        f"Pre-frozen W3 SHA {mc_sum['frozen_protocols']['W3_screen_hygiene_v3_sha256_verified_unmodified'][:12]} unmodified post-download. Header-only W3 resolves 5/5 DepMap donors & makes 0/40 false-2D calls (abstaining 60/60 due to InVitro1 + Male/Female headers & blank A1); with MOESM4 sample_meta_map recovers 17 FDR<0.05 genes (AP2S1 FDR={b3_s['AP2S1_FDR_Blocked']:.2e}, AP2M1 FDR={b3_s['AP2M1_FDR_Blocked']:.2e}, PTEN FDR={b3_s['PTEN_FDR_Blocked']:.2e}).",
+        "PROSPECTIVE_VALIDATION_PROVES_SAMPLE_META_NEED",
     )
 
     df_claims = pd.DataFrame(claims)
@@ -591,7 +631,7 @@ def main() -> None:
     df_claims = build_master_claims_table(sha_lookup)
     print(f"[OK] Built data manifest: {manifest['n_files']} files ({manifest['n_verified_in_current_checkout']} verified locally) -> manifests/data_manifest_sha256.json/.csv")
     print(f"[OK] Built environment lock: {env_info['n_installed_packages']} packages -> manifests/environment_lock.json")
-    print(f"[OK] Built headline_claims_master_v1.csv: {len(df_claims)} versioned headline claims (v1.2.0)")
+    print(f"[OK] Built headline_claims_master_v1.csv: {len(df_claims)} versioned headline claims (v2.0.0)")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,52 @@
+{
+  "protocol_version": "v2.0.0",
+  "frozen_utc": "2026-12-02T16:22:00Z",
+  "prospective_study": {
+    "citation": "Zimmerman, DeGraw & Counter, Nature Communications 2025 (Loss of the clathrin adaptor AP-2 mediates a context-dependent switch from in vitro essentiality to in vivo tumor suppression)",
+    "pmcid": "PMC11885535",
+    "pmid": "40050266",
+    "doi": "10.1038/s41467-025-57521-2",
+    "source_urls": {
+      "MOESM3_ESM_sgRNA_library": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM3_ESM.xlsx",
+      "MOESM4_ESM_sample_barcodes": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM4_ESM.xlsx",
+      "MOESM5_ESM_pdac_crispr_screen_scores": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM5_ESM.xlsx"
+    },
+    "prior_usage_in_pipeline_count": 0,
+    "zimmerman_files_downloaded_before_freeze": false
+  },
+  "pre_freeze_depmap_overlap_check": {
+    "n_pdac_cell_lines": 5,
+    "pdac_cell_line_to_depmap_id": {
+      "HPAF-II": "ACH-000094",
+      "CFPAC-1": "ACH-000138",
+      "PANC-1": "ACH-000164",
+      "BxPC-3": "ACH-000535",
+      "MIA PaCa-2": "ACH-000601"
+    },
+    "growth_patterns_in_depmap_model_csv": {
+      "Adherent": 5
+    },
+    "partition_memberships": {
+      "Holdout_Broad2D": ["ACH-000138", "ACH-000164"],
+      "Confirm_Sanger_StrictDisjoint": ["ACH-000094", "ACH-000535", "ACH-000601"]
+    },
+    "expected_model_history_trap": "All 5 PDAC cell lines have GrowthPattern=='Adherent' and IsTraditional2D==True in Model.csv, so W0 conflates in vivo xenograft screens with in vitro culture screens while W1 falsely excludes in vivo screens."
+  },
+  "classifier_frozen_prior_to_download": "src/methods_study/screen_hygiene_v3.py",
+  "workflows_compared_without_postdownload_edits": [
+    "Standard_Screen_QC",
+    "W0_Original_PreAudit",
+    "W1_Audit_v1_Unmodified_RawString",
+    "W1_Audit_v1_Unmodified_MappedID",
+    "W2_Refined_ScreenLevel_Han2020_Tuned",
+    "W3_General_Ontology_PreFrozen"
+  ],
+  "prespecified_prospective_metrics": [
+    "raw_screen_assay_format_accuracy_in_vitro_vs_in_vivo",
+    "valid_in_vivo_screen_retention_rate",
+    "derived_statistical_or_contrast_column_rejection_rate",
+    "cross_study_depmap_donor_overlap_detected_out_of_5",
+    "downstream_paired_in_vivo_minus_in_vitro_recovery_PTEN_and_AP2_complex"
+  ],
+  "note": "W3 (src/methods_study/screen_hygiene_v3.py) and this protocol JSON/SHA-256 are committed to git BEFORE downloading 41467_2025_57521_MOESM3/4/5_ESM.xlsx. W3 code MUST NOT be modified after downloading MOESM3/4/5."
+}

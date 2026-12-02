@@ -1,9 +1,9 @@
 {
-  "manifest_version": "v1.2.0",
-  "generated_utc": "2026-12-01T21:09:31Z",
+  "manifest_version": "v2.0.0",
+  "generated_utc": "2026-12-02T16:39:48Z",
   "data_dir_mode": "repo_local_data",
-  "n_files": 47,
-  "n_verified_in_current_checkout": 47,
+  "n_files": 50,
+  "n_verified_in_current_checkout": 50,
   "files": [
     {
       "Dataset_Group": "External_Organoids_CMP_DEMETER2_MSK_TCGA_Reactome_Han2020",
@@ -294,6 +294,42 @@
       "License_and_Redistribution": "CC BY 4.0 (Wellcome Sanger CMP / Figshare 28339340 & 14461980; fetch from upstream, not mirrored in git)"
     },
     {
+      "Dataset_Group": "Headline_External_Benchmark",
+      "Required_For_Stage": "Headline_External_Benchmark",
+      "Relative_Path_In_Data": "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM3_ESM.xlsx",
+      "Filename": "41467_2025_57521_MOESM3_ESM.xlsx",
+      "Bytes": 22700,
+      "SHA256": "0ecd754769643b1ca4e1ce5bdec8231af78e418ad56c00df42bd763a91dad352",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED",
+      "Verified_In_Current_Checkout": true,
+      "Public_Acquisition_Route": "Springer Nature OA PMC11885535 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM3_ESM.xlsx)",
+      "License_and_Redistribution": "CC BY 4.0 (Nature Communications OA ESM; fetch from Springer Nature URL)"
+    },
+    {
+      "Dataset_Group": "Headline_External_Benchmark",
+      "Required_For_Stage": "Headline_External_Benchmark",
+      "Relative_Path_In_Data": "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM4_ESM.xlsx",
+      "Filename": "41467_2025_57521_MOESM4_ESM.xlsx",
+      "Bytes": 15123,
+      "SHA256": "d9387dfffa5f6b6b5a263bb6decd6e6b68a7d6c94a27123b676d5ef6393ee1ab",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED",
+      "Verified_In_Current_Checkout": true,
+      "Public_Acquisition_Route": "Springer Nature OA PMC11885535 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM4_ESM.xlsx)",
+      "License_and_Redistribution": "CC BY 4.0 (Nature Communications OA ESM; fetch from Springer Nature URL)"
+    },
+    {
+      "Dataset_Group": "Headline_External_Benchmark",
+      "Required_For_Stage": "Headline_External_Benchmark",
+      "Relative_Path_In_Data": "external/zimmerman_2025_pmc11885535/41467_2025_57521_MOESM5_ESM.xlsx",
+      "Filename": "41467_2025_57521_MOESM5_ESM.xlsx",
+      "Bytes": 122217,
+      "SHA256": "cca2590a42b1947394572bd05775635a440c94109804f4cc207631f6b9877ebd",
+      "Access_Status": "DOWNLOADED_AND_VERIFIED",
+      "Verified_In_Current_Checkout": true,
+      "Public_Acquisition_Route": "Springer Nature OA PMC11885535 (https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-57521-2/MediaObjects/41467_2025_57521_MOESM5_ESM.xlsx)",
+      "License_and_Redistribution": "CC BY 4.0 (Nature Communications OA ESM; fetch from Springer Nature URL)"
+    },
+    {
       "Dataset_Group": "Locked_Cohort_Partitions",
       "Required_For_Stage": "Headline_Worked_Example_Reconciliation",
       "Relative_Path_In_Data": "partitions/cohort_lock_manifest.json",
@@ -439,7 +475,7 @@
     },
     {
       "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
-      "Required_For_Stage": "Upstream_Historical_Phase_A_to_G_Only",
+      "Required_For_Stage": "Headline_External_Benchmark",
       "Relative_Path_In_Data": "raw/ng3d_minipool_chronos.csv",
       "Filename": "ng3d_minipool_chronos.csv",
       "Bytes": 231483,
@@ -451,7 +487,7 @@
     },
     {
       "Dataset_Group": "DepMap24Q4_NextGen3DSummary_SangerSCORE_PRISM24Q2",
-      "Required_For_Stage": "Upstream_Historical_Phase_A_to_G_Only",
+      "Required_For_Stage": "Headline_External_Benchmark",
       "Relative_Path_In_Data": "raw/ng3d_minipool_serum_tests.csv",
       "Filename": "ng3d_minipool_serum_tests.csv",
       "Bytes": 20125,
@@ -590,5 +626,5 @@
       "blocked": true
     }
   },
-  "note": "Authoritative 47-file catalog with exact byte sizes, SHA-256 checksums, public acquisition URLs, and license terms. Large DepMap/PRISM/Sanger matrices are fetched on demand from upstream DOIs via scripts/fetch_public_inputs.py."
+  "note": "Authoritative 50-file catalog with exact byte sizes, SHA-256 checksums, public acquisition URLs, and license terms. Large DepMap/PRISM/Sanger matrices are fetched on demand from upstream DOIs via scripts/fetch_public_inputs.py."
 }

@@ -1,0 +1,12 @@
+Cohort,Workflow,Valid_Non2D_Screens,Differential_Hits_FDR05,Exemplar_Biology_Outcome
+B1_Han2020_LUAD,W0_Original_PreAudit,0,0,Pools 10 2D + 10 3D into '2D'; 0 3D-vs-2D contrasts testable.
+B1_Han2020_LUAD,W1_Audit_v1_Unmodified_MappedID,0,0,Excludes 10/10 3D & 1/1 in vivo; misses TLN1/NHEJ1 3D-selective dependencies.
+B1_Han2020_LUAD,Naive_Unpaired_2D_vs_3D,10,0,Recovers 0 FDR<0.05 differential hits and only 2 vs 9 nominal 3D-selective hits by ignoring 10-donor pairing.
+B1_Han2020_LUAD,W3_PreFrozen_WithSampleMeta,11,2,"Recovers 2 FDR<0.05 differential genes (TLN1=+4.61, NHEJ1=+2.38) & 9 nominal 3D-selective hits; 9-line 3D-2D predicts H23 in vivo gain (r=+0.265, p=4.41e-16)."
+B2_Neiswender2026_2x2,W0_Original_PreAudit,4,4,"False Org-vs-Adh grouping fabricates 4 spurious FDR<0.05 '3D' hits (RPS4X=+1.43, SQLE=-1.01, PPP2CA, NEUROD2) driven by donor/serum-free confounding (r=-0.115 vs true Dome-Plastic)."
+B2_Neiswender2026_2x2,W2_Refined_ScreenLevel,0,0,Han-tuned parser labels 18/18 screens Unknown_Format (complete out-of-sample collapse).
+B2_Neiswender2026_2x2,W3_PreFrozen_HeaderOnly,11,0,"Matched Dome-Plastic across 7 donor+media pairs eliminates RPS4X (p=0.631) & SQLE serum artifact (p=0.142; top nominal shifts BIRC5=-0.49, p=0.0062)."
+B3_Zimmerman2025_PDAC,W0_Original_PreAudit,0,0,Silently pools all 60 screens into '2D'; cancels AP2S1 (pooled mean -0.160) and AP2M1 (-0.191) sign inversions.
+B3_Zimmerman2025_PDAC,W1_Audit_v1_Unmodified_MappedID,0,0,Excludes all 40 valid PDAC xenograft tumour screens due to Model.csv IsTraditional2D==True.
+B3_Zimmerman2025_PDAC,W3_PreFrozen_HeaderOnly,0,0,"Catches 5/5 PDAC DepMap donors & makes 0/40 false-2D calls, but abstains 60/60 (blank A1 + InVitro1 + Male/Female headers)."
+B3_Zimmerman2025_PDAC,W3_PreFrozen_WithSampleMeta,40,17,"With MOESM4 TimePt/tumor metadata recovers 17 FDR<0.05 genes led by AP2S1 (Delta=+1.984, FDR=5.46e-09), AP2M1 (Delta=+1.812, FDR=5.46e-09), and PTEN (Delta=+1.659, FDR=9.76e-05)."
